@@ -1,1 +1,4 @@
 node_modules/
+
+# graphify knowledge graph: local only, never committed
+/graphify-out/
