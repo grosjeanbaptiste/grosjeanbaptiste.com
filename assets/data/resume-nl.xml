@@ -365,7 +365,7 @@
     <tel>+32496289705</tel>
     <timeline>
       <title>Tijdlijn</title>
-      <months>207</months>
+      <months>208</months>
       <legend>
         <evening>avondonderwijs</evening>
       </legend>
@@ -2351,71 +2351,71 @@
       <ticks>
         <tick>
           <label>2010</label>
-          <left>1.93%</left>
+          <left>1.92%</left>
         </tick>
         <tick>
           <label>2011</label>
-          <left>7.73%</left>
+          <left>7.69%</left>
         </tick>
         <tick>
           <label>2012</label>
-          <left>13.53%</left>
+          <left>13.46%</left>
         </tick>
         <tick>
           <label>2013</label>
-          <left>19.32%</left>
+          <left>19.23%</left>
         </tick>
         <tick>
           <label>2014</label>
-          <left>25.12%</left>
+          <left>25%</left>
         </tick>
         <tick>
           <label>2015</label>
-          <left>30.92%</left>
+          <left>30.77%</left>
         </tick>
         <tick>
           <label>2016</label>
-          <left>36.71%</left>
+          <left>36.54%</left>
         </tick>
         <tick>
           <label>2017</label>
-          <left>42.51%</left>
+          <left>42.31%</left>
         </tick>
         <tick>
           <label>2018</label>
-          <left>48.31%</left>
+          <left>48.08%</left>
         </tick>
         <tick>
           <label>2019</label>
-          <left>54.11%</left>
+          <left>53.85%</left>
         </tick>
         <tick>
           <label>2020</label>
-          <left>59.9%</left>
+          <left>59.62%</left>
         </tick>
         <tick>
           <label>2021</label>
-          <left>65.7%</left>
+          <left>65.38%</left>
         </tick>
         <tick>
           <label>2022</label>
-          <left>71.5%</left>
+          <left>71.15%</left>
         </tick>
         <tick>
           <label>2023</label>
-          <left>77.29%</left>
+          <left>76.92%</left>
         </tick>
         <tick>
           <label>2024</label>
-          <left>83.09%</left>
+          <left>82.69%</left>
         </tick>
         <tick>
           <label>2025</label>
-          <left>88.89%</left>
+          <left>88.46%</left>
         </tick>
         <tick>
           <label>2026</label>
-          <left>94.69%</left>
+          <left>94.23%</left>
         </tick>
       </ticks>
       <lanes>
@@ -2427,8 +2427,8 @@
           <foldRows>15</foldRows>
           <groups>
             <group>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2438,8 +2438,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>76.81%</left>
-              <width>3.37%</width>
+              <left>76.44%</left>
+              <width>3.35%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2449,8 +2449,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>81.16%</left>
-              <width>1.92%</width>
+              <left>80.77%</left>
+              <width>1.91%</width>
               <employer>false</employer>
               <row>1</row>
               <rows>2</rows>
@@ -2460,8 +2460,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>83.09%</left>
-              <width>3.48%</width>
+              <left>82.69%</left>
+              <width>3.46%</width>
               <employer>false</employer>
               <row>1</row>
               <rows>2</rows>
@@ -2471,8 +2471,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>84.06%</left>
-              <width>3.24%</width>
+              <left>83.65%</left>
+              <width>3.22%</width>
               <employer>false</employer>
               <row>3</row>
               <rows>2</rows>
@@ -2482,8 +2482,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>87.44%</left>
-              <width>4.33%</width>
+              <left>87.02%</left>
+              <width>4.31%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2493,8 +2493,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>88.41%</left>
-              <width>3.37%</width>
+              <left>87.98%</left>
+              <width>3.35%</width>
               <employer>false</employer>
               <row>2</row>
               <rows>2</rows>
@@ -2504,8 +2504,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>91.79%</left>
-              <width>8.21%</width>
+              <left>91.35%</left>
+              <width>8.65%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>39</rows>
@@ -2515,8 +2515,8 @@
               <foldRows>12</foldRows>
             </group>
             <group>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <employer>false</employer>
               <row>39</row>
               <rows>3</rows>
@@ -2526,8 +2526,8 @@
               <foldRows>3</foldRows>
             </group>
             <group>
-              <left>46.38%</left>
-              <width>0.47%</width>
+              <left>46.15%</left>
+              <width>0.46%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>1</rows>
@@ -2537,8 +2537,8 @@
               <foldRows>1</foldRows>
             </group>
             <group>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2548,7 +2548,7 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>72.92%</left>
+              <left>72.57%</left>
               <width>0.02%</width>
               <employer>true</employer>
               <row>2</row>
@@ -2559,8 +2559,8 @@
               <foldRows>1</foldRows>
             </group>
             <group>
-              <left>72.95%</left>
-              <width>0.47%</width>
+              <left>72.6%</left>
+              <width>0.46%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>1</rows>
@@ -2570,8 +2570,8 @@
               <foldRows>1</foldRows>
             </group>
             <group>
-              <left>76.81%</left>
-              <width>3.37%</width>
+              <left>76.44%</left>
+              <width>3.35%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2581,8 +2581,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>80.99%</left>
-              <width>6.31%</width>
+              <left>80.6%</left>
+              <width>6.28%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>5</rows>
@@ -2592,8 +2592,8 @@
               <foldRows>5</foldRows>
             </group>
             <group>
-              <left>87.44%</left>
-              <width>4.33%</width>
+              <left>87.02%</left>
+              <width>4.31%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>4</rows>
@@ -2603,8 +2603,8 @@
               <foldRows>4</foldRows>
             </group>
             <group>
-              <left>91.79%</left>
-              <width>8.21%</width>
+              <left>91.35%</left>
+              <width>8.65%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>39</rows>
@@ -2614,8 +2614,8 @@
               <foldRows>12</foldRows>
             </group>
             <group>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <employer>true</employer>
               <row>39</row>
               <rows>3</rows>
@@ -2637,8 +2637,8 @@
               <period>sep 2017 – sep 2017</period>
               <summary>Studentenjob bij Quick, een fastfoodrestaurant.</summary>
               <label>Quick Restaurant — Studentenjob — sep 2017 – sep 2017</label>
-              <left>46.38%</left>
-              <width>0.47%</width>
+              <left>46.15%</left>
+              <width>0.46%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2655,8 +2655,8 @@
               <period>nov 2021 – mrt 2022</period>
               <summary>Ontwikkeling van WebMenu, een kassasysteem op basis van QR-codes voor horecazaken, met .NET en Flutter.</summary>
               <label>RESTOMAX — Full Stack Webontwikkelaar Stagiair — nov 2021 – mrt 2022</label>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2673,8 +2673,8 @@
               <summary>QR-code-gebaseerde kassa voor HoReCa-etablissementen (Hotel/Restaurant/Café).</summary>
               <skills>.NET · Flutter · SQL Server · QRCode</skills>
               <label>WebMenu — nov 2021 – mrt 2022</label>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2690,7 +2690,7 @@
               <period>mrt 2022 – mrt 2022</period>
               <summary>Studentenjob bij Les Auberges de Jeunesse.</summary>
               <label>Les Auberges de Jeunesse - Wallonie &amp; Bruxelles — Studentenjob — mrt 2022 – mrt 2022</label>
-              <left>72.92%</left>
+              <left>72.57%</left>
               <width>0.02%</width>
               <row>2</row>
               <printRow>2</printRow>
@@ -2707,8 +2707,8 @@
               <period>apr 2022 – apr 2022</period>
               <summary>Stage als full stack webontwikkelaar bij EDITx.</summary>
               <label>EDITx: IT Challenges, IT Jobs, Education in IT for X — Full Stack Webontwikkelaar Stagiair — apr 2022 – apr 2022</label>
-              <left>72.95%</left>
-              <width>0.47%</width>
+              <left>72.6%</left>
+              <width>0.46%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2727,8 +2727,8 @@
 De verlenging omvatte een introductie tot Business Intelligence en ETL-processen (Data Warehousing) met Microsoft-tools (SSIS, …).
 De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van databaseontwikkeling tot gebruikersinterface en backend.</summary>
               <label>Technofutur TIC — Full Stack Webontwikkelaar Stagiair — dec 2022 – jun 2023</label>
-              <left>76.81%</left>
-              <width>3.37%</width>
+              <left>76.44%</left>
+              <width>3.35%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2747,8 +2747,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Studieplanner voor studenten. Niet langer onderhouden; database en authenticatie zijn niet beschikbaar.</summary>
               <skills>Angular · JavaScript · TypeScript · Express.js · API</skills>
               <label>MyWay — Webapplicatie · Oprichter — Freelance — jan 2023 – jun 2023</label>
-              <left>77.29%</left>
-              <width>2.88%</width>
+              <left>76.92%</left>
+              <width>2.87%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2765,8 +2765,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>aug 2023 – sep 2024</period>
               <summary>Softwaremodernisering binnen de .NET-stack volgens DDD en clean code principes. Implementatie van Azure AI-services in een .NET-oplossing.</summary>
               <label>Xtrada — Software Crafter — aug 2023 – sep 2024</label>
-              <left>80.99%</left>
-              <width>6.31%</width>
+              <left>80.6%</left>
+              <width>6.28%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2783,8 +2783,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>sep 2023 – dec 2023</period>
               <summary>Ontwikkeling van de webapp in .NET / Blazor volgens DDD en clean code principes.</summary>
               <label>Xtrada — .NET / Blazor Software Crafter — sep 2023 – dec 2023</label>
-              <left>81.16%</left>
-              <width>1.92%</width>
+              <left>80.77%</left>
+              <width>1.91%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2801,8 +2801,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Enquêtebeheerder voor sportclubs en federaties.</summary>
               <skills>.NET · C# · Blazor · EntityFramework · xUnit</skills>
               <label>Kwalitijd — sep 2023 – dec 2023</label>
-              <left>81.16%</left>
-              <width>1.92%</width>
+              <left>80.77%</left>
+              <width>1.91%</width>
               <row>2</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -2819,8 +2819,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>jan 2024 – aug 2024</period>
               <summary>Ontwikkeling van VhAuctions, een wagenparkbeheerder voor veilingen, met .NET, React en Azure.</summary>
               <label>Xtrada — .NET / React Software Crafter — jan 2024 – aug 2024</label>
-              <left>83.09%</left>
-              <width>3.48%</width>
+              <left>82.69%</left>
+              <width>3.46%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2837,7 +2837,7 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Wagenparkbeheerder voor veilingen.</summary>
               <skills>.NET · C# · EntityFramework · React · TypeScript</skills>
               <label>VhAuctions — jan 2024 – feb 2024</label>
-              <left>83.09%</left>
+              <left>82.69%</left>
               <width>0.93%</width>
               <row>2</row>
               <printRow>2</printRow>
@@ -2855,8 +2855,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>mrt 2024 – sep 2024</period>
               <summary>Python-bibliotheken (SpaCy…) om benoemde entiteiten uit tekst te extraheren via NER-modeltraining en implementatie in .NET. Recall-score van het model: 87%.</summary>
               <label>Xtrada — Data Scientist — mrt 2024 – sep 2024</label>
-              <left>84.06%</left>
-              <width>3.24%</width>
+              <left>83.65%</left>
+              <width>3.22%</width>
               <row>3</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -2873,8 +2873,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Named Entity Recognition-model dat inventarisitems extraheert uit een audiotranscriptie.</summary>
               <skills>Python · SpaCy · Pandas · NumPy · .NET</skills>
               <label>VhAuctions NER Inventory Model — mrt 2024 – aug 2024</label>
-              <left>84.06%</left>
-              <width>2.51%</width>
+              <left>83.65%</left>
+              <width>2.5%</width>
               <row>4</row>
               <printRow>4</printRow>
               <foldRow>4</foldRow>
@@ -2891,8 +2891,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>okt 2024 – jun 2025</period>
               <summary>Bouwde de gezichtsherkenningspijplijn (DeepFace / Serengil, detectie + herkenning) en de sentimentanalyse-stack voor de door LLM gegenereerde fotobeschrijvingen.</summary>
               <label>Emvi.ai — AI Software Crafter — okt 2024 – jun 2025</label>
-              <left>87.44%</left>
-              <width>4.33%</width>
+              <left>87.02%</left>
+              <width>4.31%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2910,8 +2910,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Reminiscentie-applicatie voor mensen met cognitieve problemen.</summary>
               <skills>Python · FastAPI · OpenAI · Whisper · DeepFace</skills>
               <label>Remi — AI-applicatie — okt 2024 – jun 2025</label>
-              <left>87.44%</left>
-              <width>4.33%</width>
+              <left>87.02%</left>
+              <width>4.31%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2928,8 +2928,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>dec 2024 – jun 2025</period>
               <summary>Technische leiding en ontwikkeling van ontwerp tot oplevering: OCR-pijplijn, code-scans en aangepast Valhalla-routesysteem voor slechtzienden.</summary>
               <label>Emvi.ai — AI Software Crafter Lead — dec 2024 – jun 2025</label>
-              <left>88.41%</left>
-              <width>3.37%</width>
+              <left>87.98%</left>
+              <width>3.35%</width>
               <row>2</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -2947,8 +2947,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>AI-aangedreven visuele assistent voor slechtzienden.</summary>
               <skills>Flutter · Firebase · OpenAI · Valhalla · AI</skills>
               <label>Emvi App — Mobiele applicatie — dec 2024 – jun 2025</label>
-              <left>88.41%</left>
-              <width>3.37%</width>
+              <left>87.98%</left>
+              <width>3.35%</width>
               <row>3</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -2965,8 +2965,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>jul 2025 – Heden</period>
               <summary>Enige oprichter, architect en ontwikkelaar. Rust-backend + Flutter-mobile. De R&amp;D-laag diende als mijn masterthesis voor de master in de computerwetenschappen aan UMons.</summary>
               <label>Acteble — Oprichter — jul 2025 – Heden</label>
-              <left>91.79%</left>
-              <width>8.21%</width>
+              <left>91.35%</left>
+              <width>8.65%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2984,8 +2984,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Geolokaliseerd sociaal platform dat mensen samenbrengt rond gedeelde activiteiten: een Rust-backend, een offline-first Flutter-app en een React-website.</summary>
               <skills>Rust · Tokio · Axum · Tonic · gRPC</skills>
               <label>Acteble — Platform · Oprichter — apr 2025 – Heden</label>
-              <left>91.79%</left>
-              <width>8.21%</width>
+              <left>91.35%</left>
+              <width>8.65%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -3004,8 +3004,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Masterproef aan de UMONS — de R&amp;D van de planningsengine van Acteble.</summary>
               <skills>Python · Rust · LaTeX · MiniZinc · ORTools</skills>
               <label>Mémoire de master — Masterproef · Auteur — UMONS — nov 2025 – sep 2026</label>
-              <left>93.91%</left>
-              <width>4.69%</width>
+              <left>93.46%</left>
+              <width>4.66%</width>
               <row>2</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -3023,8 +3023,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Multi-sportdatabase en voorspellend modelleringsplatform dat wedstrijdresultaten in competities en toernooien evalueert via ensemble-ratingstrategieën.</summary>
               <skills>Python · Pandas · NumPy · SciPy · DuckDB</skills>
               <label>Actrack — Voorspellingsengine · Auteur — jun 2026 – Heden</label>
-              <left>97.54%</left>
-              <width>2.46%</width>
+              <left>97.07%</left>
+              <width>2.93%</width>
               <row>3</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -3042,8 +3042,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Shell-achtige CLI die je in gecontroleerd Engels bevraagt via pure symbolische AI — geen LLM in de lus.</summary>
               <skills>Rust · Prolog · LinkGrammar · SymbolicAI · NLP</skills>
               <label>Baba — CLI · Auteur — jul 2026 – Heden</label>
-              <left>97.6%</left>
-              <width>2.4%</width>
+              <left>97.13%</left>
+              <width>2.87%</width>
               <row>4</row>
               <printRow>4</printRow>
               <foldRow>4</foldRow>
@@ -3061,8 +3061,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Vocabulairetrainer met gespreide herhaling voor zes talen, waarbij elk woord wordt aangeleerd met een uitgelijnde voorbeeldzin in elke taal.</summary>
               <skills>Rust · Dioxus · Ratatui · SQLite · iOS</skills>
               <label>LL — Applicatie · Auteur — jul 2026 – Heden</label>
-              <left>97.62%</left>
-              <width>2.38%</width>
+              <left>97.15%</left>
+              <width>2.85%</width>
               <row>5</row>
               <printRow>5</printRow>
               <foldRow>5</foldRow>
@@ -3080,8 +3080,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Puur algoritmisch Rust-framework dat uitwisselbare onderdelen van een RAG-pipeline op BEIR benchmarkt en de best gemeten configuratie levert als vraag-antwoord-CLI met geciteerde bronnen.</summary>
               <skills>Rust · RAG · InformationRetrieval · LearningToRank · BEIR</skills>
               <label>KAG — Framework · Auteur — jul 2026 – Heden</label>
-              <left>97.65%</left>
-              <width>2.35%</width>
+              <left>97.18%</left>
+              <width>2.82%</width>
               <row>6</row>
               <printRow>6</printRow>
               <foldRow>6</foldRow>
@@ -3099,8 +3099,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Gecureerde index van externe databronnen, boeken en softwarepakketten, aangeboden via een openbare lees-API.</summary>
               <skills>Rust · CloudflareWorkers · WebAssembly · DurableObjects · TOML</skills>
               <label>Actindexer — API · Auteur — okt 2026 – Heden</label>
-              <left>99.11%</left>
-              <width>0.89%</width>
+              <left>98.64%</left>
+              <width>1.36%</width>
               <row>2</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -3118,8 +3118,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>AI-ondersteund platform voor mechanisch 3D-ontwerp dat opensource-engines voor geometrie, meshing en simulatie aanstuurt.</summary>
               <skills>Rust · Python · OpenCASCADE · Manifold · build123d</skills>
               <label>ActConverge — Platform · Auteur — okt 2026 – Heden</label>
-              <left>99.33%</left>
-              <width>0.67%</width>
+              <left>98.85%</left>
+              <width>1.15%</width>
               <row>7</row>
               <printRow>7</printRow>
               <foldRow>7</foldRow>
@@ -3137,8 +3137,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Desktopapplicatie en analytische engine voor wereldwijde financiële markten (aandelen, ETF's, obligaties, FX, crypto, indices) met gevectoriseerde analytische opslag en hexagonale architectuur in TDD.</summary>
               <skills>Rust · Dioxus · DuckDB · SQLite · Parquet</skills>
               <label>Actif — Desktopapplicatie · Auteur — okt 2026 – Heden</label>
-              <left>99.49%</left>
-              <width>0.51%</width>
+              <left>99.01%</left>
+              <width>0.99%</width>
               <row>8</row>
               <printRow>8</printRow>
               <foldRow>8</foldRow>
@@ -3156,8 +3156,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Universele orchestrator voor volledig server- en cloudbeheer (DNS-zones, TLS Let's Encrypt-certificaten, WireGuard-VPN's, OpenTofu, Ansible) met een reactieve REST-API die de Biorcrux-UI aanstuurt.</summary>
               <skills>Rust · Axum · OpenTofu · Ansible · WireGuard</skills>
               <label>Actserve — Orchestrator · Auteur — nov 2026 – Heden</label>
-              <left>99.52%</left>
-              <width>0.48%</width>
+              <left>99.04%</left>
+              <width>0.96%</width>
               <row>9</row>
               <printRow>9</printRow>
               <foldRow>9</foldRow>
@@ -3175,8 +3175,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>De familie van kleine open projecten rond Acteble: bibliotheken, CLI's, engines en kennisbanken, elk met één taak — zoals de microservices van een platform.</summary>
               <skills>Rust · OpenSource</skills>
               <label>OpenActe — Projectfamilie · Auteur — nov 2026 – Heden</label>
-              <left>99.53%</left>
-              <width>0.47%</width>
+              <left>99.05%</left>
+              <width>0.95%</width>
               <row>10</row>
               <printRow>10</printRow>
               <foldRow>10</foldRow>
@@ -3194,8 +3194,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Bibliotheek voor ingenieursstudies die elk getal en elke uitdrukking van uitgewerkte LaTeX-oplossingen berekent, niets met de hand ingetypt.</summary>
               <skills>Python · SymPy · NumPy · SciPy · LaTeX</skills>
               <label>Polytech — Bibliotheek · Auteur — nov 2026 – Heden</label>
-              <left>99.53%</left>
-              <width>0.47%</width>
+              <left>99.05%</left>
+              <width>0.95%</width>
               <row>11</row>
               <printRow>11</printRow>
               <foldRow>11</foldRow>
@@ -3213,8 +3213,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Modulaire systeemsupervisor en diagnostische suite (processen, geheugen, opslagvolumes, netwerktelemetrie, stroom) die CLI en Dioxus-desktopinterfaces aanstuurt.</summary>
               <skills>Rust · Dioxus · SystemsProgramming · Telemetry · CLI</skills>
               <label>Actos — Supervisor · Auteur — nov 2026 – Heden</label>
-              <left>99.53%</left>
-              <width>0.47%</width>
+              <left>99.05%</left>
+              <width>0.95%</width>
               <row>12</row>
               <printRow>12</printRow>
               <part>true</part>
@@ -3232,8 +3232,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Universele catalogiseringsengine en formaat-agnostisch extractiesysteem voor bestandsmetadata.</summary>
               <skills>Rust · FileEngine · Metadata · TDD</skills>
               <label>Actmorph — Engine · Auteur — nov 2026 – Heden</label>
-              <left>99.58%</left>
-              <width>0.42%</width>
+              <left>99.1%</left>
+              <width>0.9%</width>
               <row>13</row>
               <printRow>13</printRow>
               <part>true</part>
@@ -3251,8 +3251,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Rust-bibliotheek die de tools van repository-platformen aanstuurt (gh voor GitHub, glab voor GitLab), met een commando om een repository te hernoemen overal waar ernaar verwezen wordt.</summary>
               <skills>Rust · GitHub · GitLab · Automation · TDD</skills>
               <label>Actautoma — Bibliotheek · Auteur — nov 2026 – Heden</label>
-              <left>99.65%</left>
-              <width>0.35%</width>
+              <left>99.17%</left>
+              <width>0.83%</width>
               <row>14</row>
               <printRow>14</printRow>
               <part>true</part>
@@ -3270,8 +3270,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Beantwoordt “bestaat er al een tool voor deze behoefte?” alleen vanuit Actindexer en KAG: geen andere zoekmachine en geen LLM.</summary>
               <skills>Rust · InformationRetrieval · RAG · TDD</skills>
               <label>Actit — CLI · Auteur — nov 2026 – Heden</label>
-              <left>99.65%</left>
-              <width>0.35%</width>
+              <left>99.17%</left>
+              <width>0.83%</width>
               <row>15</row>
               <printRow>15</printRow>
               <part>true</part>
@@ -3289,8 +3289,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Deterministische, offline-first semantische naamgevingsengine voor projecten.</summary>
               <skills>Rust · NLP · Naming · TDD</skills>
               <label>Actname — CLI · Auteur — nov 2026 – Heden</label>
-              <left>99.65%</left>
-              <width>0.35%</width>
+              <left>99.17%</left>
+              <width>0.83%</width>
               <row>16</row>
               <printRow>16</printRow>
               <part>true</part>
@@ -3308,8 +3308,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Lokale detectie, sessie-inventarisatie en telemetrie voor AI-codeeragenten.</summary>
               <skills>Rust · Agents · Observability · Telemetry · TDD</skills>
               <label>Actsessions — CLI · Auteur — nov 2026 – Heden</label>
-              <left>99.66%</left>
-              <width>0.34%</width>
+              <left>99.18%</left>
+              <width>0.82%</width>
               <row>17</row>
               <printRow>17</printRow>
               <part>true</part>
@@ -3327,8 +3327,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>CLI-toolsuite voor semantische naamgeving, collisiedetectie en declaratieve scaffolding van Git/GitHub-repositories.</summary>
               <skills>Rust · CLI · Git · GitHub · Scaffolding</skills>
               <label>Actrepo — CLI · Auteur — nov 2026 – Heden</label>
-              <left>99.68%</left>
-              <width>0.32%</width>
+              <left>99.2%</left>
+              <width>0.8%</width>
               <row>18</row>
               <printRow>18</printRow>
               <part>true</part>
@@ -3346,8 +3346,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Realtime quotalogging en gebruiksvoorspelling voor AI-codeerassistenten.</summary>
               <skills>Rust · CLI · Forecasting · Observability · TDD</skills>
               <label>Actusext — CLI · Auteur — nov 2026 – Heden</label>
-              <left>99.68%</left>
-              <width>0.32%</width>
+              <left>99.2%</left>
+              <width>0.8%</width>
               <row>19</row>
               <printRow>19</printRow>
               <part>true</part>
@@ -3365,8 +3365,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Orchestrator van de multimedia- en downloadstack van het Acteble-ecosysteem: start, stopt en controleert de applicaties declaratief en reageert op wijzigingen in hun indexers.</summary>
               <skills>Rust · Orchestration · Media · Automation</skills>
               <label>Actcast — Orchestrator · Auteur — nov 2026 – Heden</label>
-              <left>99.68%</left>
-              <width>0.32%</width>
+              <left>99.2%</left>
+              <width>0.8%</width>
               <row>20</row>
               <printRow>20</printRow>
               <part>true</part>
@@ -3384,8 +3384,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Geaggregeerde repository van universitair cursusmateriaal, collegedictaten en opdrachten verzameld via Moodle-platformen en academische portalen, met exacte uitgewerkte oplossingen.</summary>
               <skills>Python · LaTeX · KnowledgeBase · Education · Solver</skills>
               <label>Corpus — Kennisbank · Auteur — nov 2026 – Heden</label>
-              <left>99.68%</left>
-              <width>0.32%</width>
+              <left>99.2%</left>
+              <width>0.8%</width>
               <row>21</row>
               <printRow>21</printRow>
               <part>true</part>
@@ -3403,8 +3403,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Modulaire bibliotheek met declaratieve UI-componenten, persistentie, grafieken en internationalisering voor multiplatform desktopapplicaties.</summary>
               <skills>Rust · Dioxus · UI · Desktop · i18n</skills>
               <label>Biorcrux — Bibliotheek · Auteur — nov 2026 – Heden</label>
-              <left>99.69%</left>
-              <width>0.31%</width>
+              <left>99.21%</left>
+              <width>0.79%</width>
               <row>22</row>
               <printRow>22</printRow>
               <part>true</part>
@@ -3422,8 +3422,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Universele graaf van rekenpakketten die wetenschappelijke disciplines zonder redundantie verbindt via het Rust-typesysteem.</summary>
               <skills>Rust · DAG · ScientificComputing · Mathematics · TypeSystem</skills>
               <label>Polymath — Bibliotheek · Auteur — nov 2026 – Heden</label>
-              <left>99.73%</left>
-              <width>0.27%</width>
+              <left>99.25%</left>
+              <width>0.75%</width>
               <row>23</row>
               <printRow>23</printRow>
               <part>true</part>
@@ -3441,8 +3441,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Wereldwijde graafgebaseerde mapping en visualisatie van academische trajecten in het hoger onderwijs, vereistevoorwaarden, cursustrajecten en diplomapaden.</summary>
               <skills>Rust · KnowledgeGraph · GraphTheory · Education · Visualization</skills>
               <label>Actedu — Kennisgraaf · Auteur — nov 2026 – Heden</label>
-              <left>99.74%</left>
-              <width>0.26%</width>
+              <left>99.26%</left>
+              <width>0.74%</width>
               <row>24</row>
               <printRow>24</printRow>
               <part>true</part>
@@ -3460,8 +3460,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Planner van acts voor agentische sessies: op basis van acts (werkeenheden van een agent met afhankelijkheden, prioriteit, deadline en tokenkosten) en sessies levert hij een plan op en meldt welke acts niet geplaatst konden worden en waarom.</summary>
               <skills>Rust · Scheduling · Agents · Optimization · TDD</skills>
               <label>Actempo — Bibliotheek · Auteur — nov 2026 – Heden</label>
-              <left>99.76%</left>
-              <width>0.24%</width>
+              <left>99.28%</left>
+              <width>0.72%</width>
               <row>25</row>
               <printRow>25</printRow>
               <part>true</part>
@@ -3479,8 +3479,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Geheimen, sleutels en wachtwoorden van de machine op één plek: elk geheim is een age-blob, de age-sleutel zit in de macOS-sleutelhanger en niets geheims reist over een opdrachtregel.</summary>
               <skills>Rust · Security · Age · Keychain · TDD</skills>
               <label>Actesskey — CLI · Auteur — nov 2026 – Heden</label>
-              <left>99.76%</left>
-              <width>0.24%</width>
+              <left>99.28%</left>
+              <width>0.72%</width>
               <row>26</row>
               <printRow>26</printRow>
               <part>true</part>
@@ -3498,8 +3498,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Zoeken in alleen-lezen modus in elke mailbox van een manifest, via IMAP of in gearchiveerde Maildirs: niets wordt als gelezen gemarkeerd, verplaatst of verwijderd.</summary>
               <skills>Rust · IMAP · Email · TDD</skills>
               <label>Actmail — CLI · Auteur — nov 2026 – Heden</label>
-              <left>99.76%</left>
-              <width>0.24%</width>
+              <left>99.28%</left>
+              <width>0.72%</width>
               <row>27</row>
               <printRow>27</printRow>
               <part>true</part>
@@ -3517,8 +3517,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Juridische redeneermotor, eerst het Belgische recht: vanuit een behoefte of een dossier vindt hij de toepasselijke teksten, redeneert over de toepassing en antwoordt met citaten.</summary>
               <skills>Rust · Law · RAG · InformationRetrieval · HexagonalArchitecture</skills>
               <label>Actart — Service · Auteur — nov 2026 – Heden</label>
-              <left>99.77%</left>
-              <width>0.23%</width>
+              <left>99.29%</left>
+              <width>0.71%</width>
               <row>28</row>
               <printRow>28</printRow>
               <part>true</part>
@@ -3536,8 +3536,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Houdt de met cargo geïnstalleerde binaries van lokale repositories op de laatste versie van hun repository.</summary>
               <skills>Rust · Cargo · Automation · TDD</skills>
               <label>Actinstall — CLI · Auteur — nov 2026 – Heden</label>
-              <left>99.77%</left>
-              <width>0.23%</width>
+              <left>99.29%</left>
+              <width>0.71%</width>
               <row>29</row>
               <printRow>29</printRow>
               <part>true</part>
@@ -3555,8 +3555,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Voert de CI/CD van elke repository uit: draait de poorten (lint, tests, builds), verdeelt ze in shards en kiest wat moet draaien.</summary>
               <skills>Rust · CI/CD · Automation · TDD</skills>
               <label>Actcdi — Bibliotheek · Auteur — nov 2026 – Heden</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>30</row>
               <printRow>30</printRow>
               <part>true</part>
@@ -3574,8 +3574,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Start of installeert een app (Flutter, Dioxus of elk project met een device-install-hook) op een iOS-simulator, een Android-toestel of de host.</summary>
               <skills>Rust · Flutter · Dioxus · iOS · Android</skills>
               <label>Actdevice — Bibliotheek · Auteur — nov 2026 – Heden</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>31</row>
               <printRow>31</printRow>
               <part>true</part>
@@ -3593,8 +3593,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Toont de gebruikslimieten van de codeeragents (Claude, Codex en de agents met een tokenbudget) op één regel per agent, snel genoeg voor een shell-prompt.</summary>
               <skills>Rust · Agents · Observability · TDD</skills>
               <label>Actlimit — CLI · Auteur — nov 2026 – Heden</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>32</row>
               <printRow>32</printRow>
               <part>true</part>
@@ -3612,8 +3612,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Beheert wachtrijen van taken (de wachtrij voor zware taken en haar rijstroken), samen met Actempo.</summary>
               <skills>Rust · Scheduling · Agents · TDD</skills>
               <label>Actqueue — CLI · Auteur — nov 2026 – Heden</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>33</row>
               <printRow>33</printRow>
               <part>true</part>
@@ -3631,8 +3631,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Bouwt een LaTeX-project: vindt het hoofdbestand en draait pdflatex, biber en makeglossaries.</summary>
               <skills>Rust · LaTeX · Build · TDD</skills>
               <label>Acttex — CLI · Auteur — nov 2026 – Heden</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>34</row>
               <printRow>34</printRow>
               <part>true</part>
@@ -3650,8 +3650,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Maakt van een project zijn artefact met één werkwoord, build; de aanroeper kiest de engine (LaTeX, HTML of Markdown, naar PDF afgedrukt).</summary>
               <skills>Rust · LaTeX · Build · TDD</skills>
               <label>Actmake — Bibliotheek · Auteur — nov 2026 – Heden</label>
-              <left>99.82%</left>
-              <width>0.18%</width>
+              <left>99.34%</left>
+              <width>0.66%</width>
               <row>35</row>
               <printRow>35</printRow>
               <part>true</part>
@@ -3669,8 +3669,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Alles rond paden: verwijzingen naar een hernoemde repository herschrijven, verplaatsingen, worktrees herstellen en cargo-installatiegegevens.</summary>
               <skills>Rust · Git · Automation · TDD</skills>
               <label>Actpath — Bibliotheek · Auteur — nov 2026 – Heden</label>
-              <left>99.82%</left>
-              <width>0.18%</width>
+              <left>99.34%</left>
+              <width>0.66%</width>
               <row>36</row>
               <printRow>36</printRow>
               <part>true</part>
@@ -3688,8 +3688,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Beheert de configuratie van een vloot van machines, volumes en servers, stap voor stap losgemaakt uit de dotfiles-repository.</summary>
               <skills>Rust · Configuration · Stow · TDD</skills>
               <label>Actconf — CLI · Auteur — nov 2026 – Heden</label>
-              <left>99.86%</left>
-              <width>0.14%</width>
+              <left>99.38%</left>
+              <width>0.62%</width>
               <row>37</row>
               <printRow>37</printRow>
               <part>true</part>
@@ -3707,8 +3707,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>SSH-client waarvan de sleutels en wachtwoorden uit Actesskey komen.</summary>
               <skills>Rust · SSH</skills>
               <label>Actessh — Bibliotheek · Auteur — nov 2026 – Heden</label>
-              <left>99.86%</left>
-              <width>0.14%</width>
+              <left>99.38%</left>
+              <width>0.62%</width>
               <row>38</row>
               <printRow>38</printRow>
               <part>true</part>
@@ -3725,8 +3725,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>nov 2025 – jun 2026</period>
               <summary>AI-onderzoek en engineering voor het Belgisch federaal Parlement. Ontwerp van een intern platform waarmee medewerkers de parlementaire archieven kunnen doorzoeken, verkennen en bevragen. Auteur van een open evaluatieprotocol dat retrieval-strategieën vergelijkt op het Senaat-corpus, met focus op tweetalige FR/NL-robuustheid.</summary>
               <label>Belgische Senaat — AI-onderzoeker — nov 2025 – jun 2026</label>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <row>39</row>
               <printRow>12</printRow>
               <foldRow>12</foldRow>
@@ -3744,8 +3744,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Intern platform van het Belgisch federaal Parlement om de parlementaire archieven te doorzoeken, verkennen en bevragen.</summary>
               <skills>Python · Java · Spring Boot · RAG · AI</skills>
               <label>Synergy — Platform · Auteur — nov 2025 – jun 2026</label>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <row>40</row>
               <printRow>13</printRow>
               <foldRow>13</foldRow>
@@ -3763,8 +3763,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <summary>Open evaluatieprotocol dat retrieval-strategieën vergelijkt op het corpus van de Belgische Senaat, met focus op tweetalige FR/NL-robuustheid.</summary>
               <skills>RAG · Python · Evaluation · Benchmark · OCR</skills>
               <label>fedrag-be — Onderzoek · Auteur — nov 2025 – jun 2026</label>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <row>41</row>
               <printRow>14</printRow>
               <foldRow>14</foldRow>
@@ -3779,8 +3779,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
           <foldRows>6</foldRows>
           <groups>
             <group>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>10</rows>
@@ -3790,8 +3790,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>52.64%</left>
-              <width>23.42%</width>
+              <left>52.39%</left>
+              <width>23.31%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>13</rows>
@@ -3801,8 +3801,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <foldRows>5</foldRows>
             </group>
             <group>
-              <left>76.06%</left>
-              <width>22.54%</width>
+              <left>75.7%</left>
+              <width>22.43%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>11</rows>
@@ -3824,8 +3824,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>sep 2009 – jun 2012</period>
               <label>Lycée Mater Dei — Algemene studies — Latijn en Grieks — sep 2009 – jun 2012</label>
               <schedule>day</schedule>
-              <left>0.47%</left>
-              <width>15.94%</width>
+              <left>0.46%</left>
+              <width>15.87%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -3841,8 +3841,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>sep 2012 – jun 2013</period>
               <label>Centre Scolaire Saint-Adrien - Val Duchesse — Technische overgang — Wetenschappen, Moderne talen — sep 2012 – jun 2013</label>
               <schedule>day</schedule>
-              <left>17.86%</left>
-              <width>4.35%</width>
+              <left>17.77%</left>
+              <width>4.33%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -3858,8 +3858,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>sep 2013 – jun 2015</period>
               <label>Centre Scolaire Saint-Adrien - Val Duchesse — C.E.S.S. — Algemene studies — Wiskunde, Moderne talen — sep 2013 – jun 2015</label>
               <schedule>day</schedule>
-              <left>23.66%</left>
-              <width>10.14%</width>
+              <left>23.54%</left>
+              <width>10.1%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -3875,8 +3875,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>sep 2014 – jun 2015</period>
               <label>UCLouvain - Université catholique de Louvain — Voorbereidende cursussen — Geneeskunde en tandheelkunde — sep 2014 – jun 2015</label>
               <schedule>day</schedule>
-              <left>29.45%</left>
-              <width>4.35%</width>
+              <left>29.31%</left>
+              <width>4.33%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -3892,8 +3892,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>sep 2016 – jun 2017</period>
               <label>Université Saint-Louis - Bruxelles — Bachelor in de politieke wetenschappen — Algemene oriëntatie — sep 2016 – jun 2017</label>
               <schedule>day</schedule>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -3907,8 +3907,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <period>sep 2016 – jun 2017</period>
               <label>16-17 — sep 2016 – jun 2017</label>
               <schedule>day</schedule>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -3923,8 +3923,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <uses>microeconomics competitivemarkets firmbehaviour marketfailure</uses>
               <period>sep 2016 – jun 2017</period>
               <label>Économie I — sep 2016 – jun 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -3938,8 +3938,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <uses>imperfectcompetition macroeconomics nationalincome monetarymarket</uses>
               <period>sep 2016 – jun 2017</period>
               <label>Économie II — sep 2016 – jun 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -3953,8 +3953,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <uses>politicalscience power state democracy</uses>
               <period>sep 2016 – jun 2017</period>
               <label>Science politique — sep 2016 – jun 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -3968,8 +3968,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <uses>epistemology durkheim weber marx</uses>
               <period>sep 2016 – jun 2017</period>
               <label>Séminaire : penser le social — sep 2016 – jun 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -3983,8 +3983,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <uses>academicwriting citation epistemology</uses>
               <period>sep 2016 – jun 2017</period>
               <label>Séminaire : principes et méthodes en sciences sociales — sep 2016 – jun 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -3998,8 +3998,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <uses>mediaeconomics advertising mediaregulation webeconomy</uses>
               <period>sep 2016 – jun 2017</period>
               <label>Socio-économie des médias — sep 2016 – jun 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>7</row>
               <part>true</part>
             </bar>
@@ -4013,8 +4013,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <uses>english</uses>
               <period>sep 2016 – jun 2017</period>
               <label>Anglais I (Saint-Louis) — sep 2016 – jun 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>8</row>
               <part>true</part>
             </bar>
@@ -4028,8 +4028,8 @@ De opleiding behandelde SQL Server, Node.js, Express.js, React en Angular, van d
               <uses>dutch</uses>
               <period>sep 2016 – jun 2017</period>
               <label>Néerlandais I — sep 2016 – jun 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>9</row>
               <part>true</part>
             </bar>
@@ -4050,8 +4050,8 @@ TFE: WebMenu 2.0
 Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele databanken, e-business en geïntegreerde beheersoftware (ERP), netwerken en IT-projectbeheer.</summary>
               <label>Ecole Pratique Hautes Etudes Commerciales (EPHEC-EPS) — Professionele bachelor — Bedrijfsinformatica — sep 2018 – okt 2022 — avondonderwijs</label>
               <schedule>evening</schedule>
-              <left>52.64%</left>
-              <width>23.42%</width>
+              <left>52.39%</left>
+              <width>23.31%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -4066,8 +4066,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>sep 2018 – sep 2019</period>
               <label>18-19 — sep 2018 – sep 2019 — avondonderwijs</label>
               <schedule>evening</schedule>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4082,8 +4082,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>sep 2019 – sep 2020</period>
               <label>19-20 — sep 2019 – sep 2020 — avondonderwijs</label>
               <schedule>evening</schedule>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4098,8 +4098,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>sep 2020 – sep 2021</period>
               <label>20-21 — sep 2020 – sep 2021 — avondonderwijs</label>
               <schedule>evening</schedule>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4114,8 +4114,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>sep 2021 – okt 2022</period>
               <label>21-22 — sep 2021 – okt 2022 — avondonderwijs</label>
               <schedule>evening</schedule>
-              <left>69.77%</left>
-              <width>6.29%</width>
+              <left>69.44%</left>
+              <width>6.26%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4130,8 +4130,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>computerarchitecture binary hexadecimal hardware</uses>
               <period>sep 2018 – sep 2019</period>
               <label>Structure des ordinateurs — sep 2018 – sep 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4145,8 +4145,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>operatingsystems shellscripting systemadministration</uses>
               <period>sep 2018 – sep 2019</period>
               <label>Informatique - Système d'exploitation — sep 2018 – sep 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4160,8 +4160,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>linearalgebra graphtheory settheory relationalalgebra mathematicallogic cryptography</uses>
               <period>sep 2018 – sep 2019</period>
               <label>Mathématique appliquée à l'informatique — sep 2018 – sep 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4175,8 +4175,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>algorithms datatypes controlflow programming</uses>
               <period>sep 2018 – sep 2019</period>
               <label>Principes algorithmiques et programmation — sep 2018 – sep 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4190,8 +4190,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>uml entityrelationship systemsanalysis</uses>
               <period>sep 2018 – sep 2019</period>
               <label>Principes d'analyse informatique — sep 2018 – sep 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4205,8 +4205,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>ethernet mac tcp-ip networking</uses>
               <period>sep 2019 – sep 2020</period>
               <label>Bases des réseaux — sep 2019 – sep 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4220,8 +4220,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>triggers storedprocedures datawarehouse queryoptimization</uses>
               <period>sep 2019 – sep 2020</period>
               <label>Gestion et exploitation de bases de données — sep 2019 – sep 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4235,8 +4235,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>professionalcommunication</uses>
               <period>sep 2019 – sep 2020</period>
               <label>Information et communication professionnelles — sep 2019 – sep 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4250,8 +4250,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>sql relationalmodel joins indexing</uses>
               <period>sep 2019 – sep 2020</period>
               <label>Initiation aux bases de données — sep 2019 – sep 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4265,8 +4265,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>ebusiness</uses>
               <period>sep 2019 – sep 2020</period>
               <label>Notions de e-business — sep 2019 – sep 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4280,8 +4280,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>systemsanalysis softwaredesign modelling</uses>
               <period>sep 2019 – sep 2020</period>
               <label>Projet d'analyse et de conception — sep 2019 – sep 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>7</row>
               <part>true</part>
             </bar>
@@ -4295,8 +4295,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>projectmanagement</uses>
               <period>sep 2019 – sep 2020</period>
               <label>Techniques de gestion de projet — sep 2019 – sep 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>8</row>
               <part>true</part>
             </bar>
@@ -4310,8 +4310,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>html css url dns webhosting</uses>
               <period>sep 2019 – sep 2020</period>
               <label>Web : principes de base — sep 2019 – sep 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>9</row>
               <part>true</part>
             </bar>
@@ -4325,8 +4325,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>statistics</uses>
               <period>sep 2020 – sep 2021</period>
               <label>Éléments de statistique — sep 2020 – sep 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4340,8 +4340,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>management</uses>
               <period>sep 2020 – sep 2021</period>
               <label>Organisation des entreprises et éléments de management — sep 2020 – sep 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4355,8 +4355,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>erp</uses>
               <period>sep 2020 – sep 2021</period>
               <label>Produits logiciels de gestion intégrés — sep 2020 – sep 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4370,8 +4370,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>oop inheritance polymorphism encapsulation overloading</uses>
               <period>sep 2020 – sep 2021</period>
               <label>Programmation orientée objet — sep 2020 – sep 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4385,8 +4385,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>dataaccesslayer transactions databaseprogramming debugging</uses>
               <period>sep 2020 – sep 2021</period>
               <label>Projet de développement SGBD — sep 2020 – sep 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4400,8 +4400,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>javascript ajax json xml clientsidescripting</uses>
               <period>sep 2020 – sep 2021</period>
               <label>Projet de développement web — sep 2020 – sep 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>7</row>
               <part>true</part>
             </bar>
@@ -4415,8 +4415,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>networkadministration networksecurity applicationserver</uses>
               <period>sep 2021 – okt 2022</period>
               <label>Administration, gestion et sécurisation des réseaux — sep 2021 – okt 2022</label>
-              <left>69.77%</left>
-              <width>6.29%</width>
+              <left>69.44%</left>
+              <width>6.26%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4430,8 +4430,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>ajax json xml sqlinjection xss caching urlrewriting</uses>
               <period>sep 2021 – okt 2022</period>
               <label>Projet d'intégration de développement — sep 2021 – okt 2022</label>
-              <left>69.77%</left>
-              <width>6.29%</width>
+              <left>69.44%</left>
+              <width>6.26%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4445,8 +4445,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>techwatch</uses>
               <period>sep 2021 – okt 2022</period>
               <label>Veille technologique — sep 2021 – okt 2022</label>
-              <left>69.77%</left>
-              <width>6.29%</width>
+              <left>69.44%</left>
+              <width>6.26%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4461,8 +4461,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>sep 2019 – okt 2022</period>
               <summary>Gekozen studentenvertegenwoordiger van de bachelorgroep aan de EPHEC.</summary>
               <label>Studentenvertegenwoordiger — EPHEC École Supérieure de Promotion Sociale — sep 2019 – okt 2022</label>
-              <left>58.44%</left>
-              <width>17.63%</width>
+              <left>58.16%</left>
+              <width>17.54%</width>
               <row>10</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -4478,8 +4478,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>sep 2019 – okt 2022</period>
               <summary>Tutor van medestudenten aan de EPHEC.</summary>
               <label>Tutor — EPHEC École Supérieure de Promotion Sociale — sep 2019 – okt 2022</label>
-              <left>58.44%</left>
-              <width>17.63%</width>
+              <left>58.16%</left>
+              <width>17.54%</width>
               <row>11</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -4496,8 +4496,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <summary>QR-code-gebaseerde kassa voor HoReCa-etablissementen (Hotel/Restaurant/Café).</summary>
               <skills>.NET · Flutter · SQL Server · QRCode</skills>
               <label>WebMenu — nov 2021 – mrt 2022</label>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <row>12</row>
               <printRow>4</printRow>
               <foldRow>4</foldRow>
@@ -4513,8 +4513,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>sep 2019 – jun 2020</period>
               <label>Institut Saint-Louis Bruxelles — Attestation — 7e Spéciale Mathématiques — sep 2019 – jun 2020</label>
               <schedule>day</schedule>
-              <left>58.44%</left>
-              <width>4.35%</width>
+              <left>58.16%</left>
+              <width>4.33%</width>
               <row>13</row>
               <printRow>5</printRow>
               <foldRow>5</foldRow>
@@ -4532,8 +4532,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <summary>Masterthesis: « Un cadre computationnel multicritère pour l'exploration de projections spatio-temporelles dans des systèmes sociaux complexes » — uitgevoerd in de Service d'Algorithmique van UMONS. Studentenvertegenwoordiger &amp; buddy TandeMons. Kernvakken: software engineering en projectbeheer, artificiële intelligentie, databanken, datastructuren, operationeel onderzoek, cryptografie en IT-beveiliging, ethiek en informaticarecht, met twee betaalde bedrijfsstages.</summary>
               <label>UMons — Master of Science — Computerwetenschappen (duaal leren) — gespecialiseerde professionele afstudeerrichting (120 ECTS) — okt 2022 – sep 2026 — avondonderwijs</label>
               <schedule>evening</schedule>
-              <left>76.06%</left>
-              <width>22.54%</width>
+              <left>75.7%</left>
+              <width>22.43%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -4549,8 +4549,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>okt 2022 – sep 2023</period>
               <label>22-23 — Schakelblok — okt 2022 – sep 2023 — avondonderwijs</label>
               <schedule>evening</schedule>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4566,8 +4566,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>sep 2023 – sep 2024</period>
               <label>23-24 — Schakelblok — sep 2023 – sep 2024 — avondonderwijs</label>
               <schedule>evening</schedule>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4583,8 +4583,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>sep 2024 – sep 2025</period>
               <label>24-25 — Master 1 — sep 2024 – sep 2025 — avondonderwijs</label>
               <schedule>evening</schedule>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4600,8 +4600,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>sep 2025 – sep 2026</period>
               <label>25-26 — Master 2 — sep 2025 – sep 2026 — avondonderwijs</label>
               <schedule>evening</schedule>
-              <left>92.96%</left>
-              <width>5.64%</width>
+              <left>92.52%</left>
+              <width>5.61%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4616,8 +4616,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>sql relationalalgebra normalization indexing nosql bigdata</uses>
               <period>okt 2022 – sep 2023</period>
               <label>Bases de données I — okt 2022 – sep 2023</label>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4631,8 +4631,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>algorithms datastructures complexity trees</uses>
               <period>okt 2022 – sep 2023</period>
               <label>Algorithmique — okt 2022 – sep 2023</label>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4646,8 +4646,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>java uml designpatterns unittesting mocktesting bdd</uses>
               <period>okt 2022 – sep 2023</period>
               <label>Modélisation logicielle — okt 2022 – sep 2023</label>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4661,8 +4661,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>graphtheory combinatorics complexity propositionallogic predicatelogic</uses>
               <period>okt 2022 – sep 2023</period>
               <label>Mathématique — okt 2022 – sep 2023</label>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4676,8 +4676,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>english</uses>
               <period>sep 2023 – sep 2024</period>
               <label>Anglais I — sep 2023 – sep 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4691,8 +4691,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>scientificwriting literaturereview</uses>
               <period>sep 2023 – sep 2024</period>
               <label>Lecture et rédaction scientifique — sep 2023 – sep 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4706,8 +4706,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>hrm</uses>
               <period>sep 2023 – sep 2024</period>
               <label>Stratégie et politiques en ressources humaines — sep 2023 – sep 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4721,8 +4721,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>tcp-ip http dns ospf bgp ethernet</uses>
               <period>sep 2023 – sep 2024</period>
               <label>Réseaux — sep 2023 – sep 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4736,8 +4736,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>processes semaphores synchronization memorymanagement filesystems scheduling</uses>
               <period>sep 2023 – sep 2024</period>
               <label>Systèmes d'exploitation — sep 2023 – sep 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4751,8 +4751,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>english</uses>
               <period>sep 2024 – sep 2025</period>
               <label>Anglais II — sep 2024 – sep 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4766,8 +4766,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>xml xslt xquery xpath basex datamining weka</uses>
               <period>sep 2024 – sep 2025</period>
               <label>Bases de données II — sep 2024 – sep 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4781,8 +4781,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>agile scrum softwareengineering</uses>
               <period>sep 2024 – sep 2025</period>
               <label>Ingénierie de logiciels et gestion de projets — sep 2024 – sep 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4796,8 +4796,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>searchalgorithms metaheuristics firstorderlogic supervisedlearning</uses>
               <period>sep 2024 – sep 2025</period>
               <label>Intelligence artificielle — sep 2024 – sep 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4811,8 +4811,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>operationsresearch linearprogramming integerprogramming duality</uses>
               <period>sep 2024 – sep 2025</period>
               <label>Recherche opérationnelle et applications — sep 2024 – sep 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4826,8 +4826,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>avltrees btrees hashtables sorting complexity</uses>
               <period>sep 2024 – sep 2025</period>
               <label>Structures de données — sep 2024 – sep 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>7</row>
               <part>true</part>
             </bar>
@@ -4841,8 +4841,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>techwatch</uses>
               <period>sep 2025 – sep 2026</period>
               <label>Séminaires d'informatique en veille technologique — sep 2025 – sep 2026</label>
-              <left>92.96%</left>
-              <width>5.64%</width>
+              <left>92.52%</left>
+              <width>5.61%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4856,8 +4856,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>cryptography unix networksecurity applicationsecurity</uses>
               <period>sep 2025 – sep 2026</period>
               <label>Cryptographie et sécurité des systèmes informatiques — sep 2025 – sep 2026</label>
-              <left>92.96%</left>
-              <width>5.64%</width>
+              <left>92.52%</left>
+              <width>5.61%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4871,8 +4871,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <uses>intellectualproperty dataprotection gdpr</uses>
               <period>sep 2025 – sep 2026</period>
               <label>Éthique et droit de l'informatique — sep 2025 – sep 2026</label>
-              <left>92.96%</left>
-              <width>5.64%</width>
+              <left>92.52%</left>
+              <width>5.61%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4887,8 +4887,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>nov 2023 – sep 2026</period>
               <summary>Gekozen studentenvertegenwoordiger van de richting Computerwetenschappen aan UMons.</summary>
               <label>Studentenvertegenwoordiger — UMons — nov 2023 – sep 2026</label>
-              <left>82.59%</left>
-              <width>16.01%</width>
+              <left>82.2%</left>
+              <width>15.93%</width>
               <row>8</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -4904,8 +4904,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>nov 2023 – sep 2026</period>
               <summary>Buddy in het TandeMons-programma, ter ondersteuning van nieuwe studenten aan UMons.</summary>
               <label>Buddy TandeMons — UMons — nov 2023 – sep 2026</label>
-              <left>82.59%</left>
-              <width>16.01%</width>
+              <left>82.2%</left>
+              <width>15.93%</width>
               <row>9</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -4924,8 +4924,8 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <summary>Masterproef aan de UMONS — de R&amp;D van de planningsengine van Acteble.</summary>
               <skills>Python · Rust · LaTeX · MiniZinc · ORTools</skills>
               <label>Mémoire de master — Masterproef · Auteur — UMONS — nov 2025 – sep 2026</label>
-              <left>93.91%</left>
-              <width>4.69%</width>
+              <left>93.46%</left>
+              <width>4.66%</width>
               <row>10</row>
               <printRow>4</printRow>
               <foldRow>4</foldRow>
@@ -4940,7 +4940,7 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
           <foldRows>3</foldRows>
           <groups>
             <group>
-              <left>84.06%</left>
+              <left>83.65%</left>
               <width>0.48%</width>
               <employer>false</employer>
               <row>0</row>
@@ -4960,7 +4960,7 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>mei 2022 – mei 2022</period>
               <summary>Wegwedstrijd van 20 km door de straten van Brussel.</summary>
               <label>20 km door Brussel 2022 — mei 2022 – mei 2022</label>
-              <left>73.43%</left>
+              <left>73.08%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -4975,7 +4975,7 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>mrt 2023 – mrt 2023</period>
               <summary>OnlyTogether — oplossing die ervoor zorgt dat kwetsbare gebruikers altijd begeleid worden.</summary>
               <label>Hackathon Citizens of Wallonia 2023 — Citizens of Wallonia — mrt 2023 – mrt 2023</label>
-              <left>78.26%</left>
+              <left>77.88%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -4990,7 +4990,7 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>nov 2023 – nov 2023</period>
               <summary>Unconference voor software crafters, november 2023: code kata's, lightning talks en open-spacesessies, met een agenda die de deelnemers zelf bepalen.</summary>
               <label>SoCraTes BE 2023 — SoCraTes BE — nov 2023 – nov 2023</label>
-              <left>82.13%</left>
+              <left>81.73%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5005,7 +5005,7 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>nov 2023 – nov 2023</period>
               <summary>Eendaagse conferentie van de Belgische .NET- en Visual Studio-community, op de AP Hogeschool in Antwerpen.</summary>
               <label>VisugXL 2023 — VISUG — Visual Studio User Group Belgium — nov 2023 – nov 2023</label>
-              <left>82.13%</left>
+              <left>81.73%</left>
               <width>0.48%</width>
               <row>1</row>
               <printRow>1</printRow>
@@ -5020,7 +5020,7 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>nov 2023 – nov 2023</period>
               <summary>Avond in Mechelen: centrale fout- en validatieafhandeling met het Mediator-patroon, en wat er nieuw is in .NET 8, ASP.NET 8 en EF 8.</summary>
               <label>VISUG-meetup — Mediator-patroon en .NET 8 — VISUG — Visual Studio User Group Belgium — nov 2023 – nov 2023</label>
-              <left>82.13%</left>
+              <left>81.73%</left>
               <width>0.48%</width>
               <row>2</row>
               <printRow>2</printRow>
@@ -5035,7 +5035,7 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>mrt 2024 – mrt 2024</period>
               <summary>EduCraft — oplossing waarmee iedereen een eigen gepersonaliseerd leerpad kan opstellen om nieuwe vaardigheden te verwerven.</summary>
               <label>Hackathon Citizens of Wallonia 2024 — Citizens of Wallonia — mrt 2024 – mrt 2024</label>
-              <left>84.06%</left>
+              <left>83.65%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5051,7 +5051,7 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <summary>Platform waarmee iedereen nieuwe vaardigheden kan verwerven.</summary>
               <skills>PHP · API · UI/UX</skills>
               <label>EduCraft — mrt 2024 – mrt 2024</label>
-              <left>84.31%</left>
+              <left>83.9%</left>
               <width>0.02%</width>
               <row>1</row>
               <printRow>1</printRow>
@@ -5065,7 +5065,7 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>mei 2024 – mei 2024</period>
               <summary>Wegwedstrijd van 20 km door de straten van Brussel.</summary>
               <label>20 km door Brussel 2024 — mei 2024 – mei 2024</label>
-              <left>85.02%</left>
+              <left>84.62%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5079,7 +5079,7 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>mrt 2025 – mrt 2025</period>
               <summary>Loopwedstrijd van 20 km tussen de abdij van Maredsous en Dinant.</summary>
               <label>20 km Maredsous–Dinant 2025 — mrt 2025 – mrt 2025</label>
-              <left>89.86%</left>
+              <left>89.42%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5093,7 +5093,7 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>mei 2025 – mei 2025</period>
               <summary>Wegwedstrijd van 20 km door de straten van Brussel.</summary>
               <label>20 km door Brussel 2025 — mei 2025 – mei 2025</label>
-              <left>90.82%</left>
+              <left>90.38%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5107,7 +5107,7 @@ Programma: analyse en ontwerp, programmeren in .NET, Java en web, relationele da
               <period>mrt 2026 – mrt 2026</period>
               <summary>Loopwedstrijd van 20 km tussen de abdij van Maredsous en Dinant.</summary>
               <label>20 km Maredsous–Dinant 2026 — mrt 2026 – mrt 2026</label>
-              <left>95.65%</left>
+              <left>95.19%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5138,7 +5138,7 @@ Hij is ook ongelooflijk hands-on, schroomt nooit om de mouwen op te stropen en d
 
 Kortom, als je iemand zoekt die enthousiasme, intelligentie en een vleugje humor in elke taak brengt, is Baptiste je man. Met hem werken was niet alleen productief, maar oprecht plezierig. — (vertaald uit het Engels)</summary>
               <label>Tino Schuerewegen, softwareontwikkelaar bij Xtrada — Xtrada — sep 2024 – sep 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5154,7 +5154,7 @@ Kortom, als je iemand zoekt die enthousiasme, intelligentie en een vleugje humor
               <period>sep 2024 – sep 2024</period>
               <summary>Hoewel we niet direct samenwerkten, had ik altijd een heel fijne connectie met Baptiste. In een mengelmoes van Engels, Nederlands en Frans deelden we vaak leuke gesprekken. Zijn enthousiasme en energie zijn echt aanstekelijk, en hij weet een prettige, informele sfeer te creëren in elke interactie. Baptiste is iemand die een positieve dynamiek met zich meebrengt.</summary>
               <label>Emiel Van Gysegem, marketing en operations bij Xtra Groep — Xtrada — sep 2024 – sep 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>1</row>
               <printRow>1</printRow>
@@ -5170,7 +5170,7 @@ Kortom, als je iemand zoekt die enthousiasme, intelligentie en een vleugje humor
               <period>sep 2024 – sep 2024</period>
               <summary>Baptiste is een full-stack softwareontwikkelaar gedreven door een onwankelbare vastberadenheid. Deze mindset doordringt elk aspect van zijn carrière. Hij heeft in verschillende domeinen gewerkt, waardoor hij zich snel aan elke situatie kan aanpassen. Deze rollen hebben zowel zijn technische als interpersoonlijke vaardigheden aangescherpt, waardoor hij een veelzijdige medewerker is die een significante impact heeft op elk project waaraan hij deelneemt. Gevoed door een constant verlangen om te leren, werkt hij zijn kennis voortdurend bij via een master in computerwetenschappen. Deze voortdurende leerreis maakt van hem een goed afgeronde IT-professional in het domein van computerwetenschappen. — (vertaald uit het Engels)</summary>
               <label>Steven Claus, CFO bij Xtra Groep — Xtrada — sep 2024 – sep 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>2</row>
               <printRow>2</printRow>
@@ -5186,7 +5186,7 @@ Kortom, als je iemand zoekt die enthousiasme, intelligentie en een vleugje humor
               <period>sep 2024 – sep 2024</period>
               <summary>Baptiste is naast een software ontwikkelaar, graag bezig met data-analyse en is een expert in het gebruik van ChatGPT. Hij leert graag nieuwe dingen en doet dit ook snel. Hij is erg enthousiast in omgang en staat steeds klaar voor een vriendelijk woord of wat advies.</summary>
               <label>Tjörven Janssens, softwareontwikkelaar bij Xtrada — Xtrada — sep 2024 – sep 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>3</row>
               <printRow>3</printRow>
@@ -5202,7 +5202,7 @@ Kortom, als je iemand zoekt die enthousiasme, intelligentie en een vleugje humor
               <period>sep 2024 – sep 2024</period>
               <summary>Baptiste is een geweldige en toegewijde ontwikkelaar die gretig is om nieuwe technologieën te blijven leren en zijn vaardigheden te verbeteren. Je zou verbaasd zijn over niet alleen zijn kennis, maar ook over zijn warme, open enthousiasme. Baptiste, je gaat geweldige dingen doen in je leven, blijf gewoon je levendige geest behouden ✊ — (vertaald uit het Engels)</summary>
               <label>Michael Culot, sales manager bij Xtrada — Xtrada — sep 2024 – sep 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>4</row>
               <printRow>4</printRow>
@@ -5224,7 +5224,7 @@ Wat het meest opvalt is Baptistes vermogen om uitdagingen om te zetten in kansen
 
 Als je iemand zoekt die niet alleen uitzonderlijke resultaten levert, maar ook iedereen om zich heen optilt, kan ik Baptiste niet genoeg aanbevelen. Hij is een fantastische ontwikkelaar, een geweldige teamgenoot, en iemand van wie ik het geluk heb gehad te mogen leren. — (vertaald uit het Engels)</summary>
               <label>Waseem Virk, Flutter-ontwikkelaar bij Emvi.ai — Emvi.ai — jun 2025 – jun 2025</label>
-              <left>91.3%</left>
+              <left>90.87%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>

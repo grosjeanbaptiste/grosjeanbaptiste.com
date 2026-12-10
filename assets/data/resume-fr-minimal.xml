@@ -365,7 +365,7 @@
     <tel>+32496289705</tel>
     <timeline>
       <title>Chronologie</title>
-      <months>207</months>
+      <months>208</months>
       <legend>
         <evening>horaire décalé</evening>
       </legend>
@@ -2351,71 +2351,71 @@
       <ticks>
         <tick>
           <label>2010</label>
-          <left>1.93%</left>
+          <left>1.92%</left>
         </tick>
         <tick>
           <label>2011</label>
-          <left>7.73%</left>
+          <left>7.69%</left>
         </tick>
         <tick>
           <label>2012</label>
-          <left>13.53%</left>
+          <left>13.46%</left>
         </tick>
         <tick>
           <label>2013</label>
-          <left>19.32%</left>
+          <left>19.23%</left>
         </tick>
         <tick>
           <label>2014</label>
-          <left>25.12%</left>
+          <left>25%</left>
         </tick>
         <tick>
           <label>2015</label>
-          <left>30.92%</left>
+          <left>30.77%</left>
         </tick>
         <tick>
           <label>2016</label>
-          <left>36.71%</left>
+          <left>36.54%</left>
         </tick>
         <tick>
           <label>2017</label>
-          <left>42.51%</left>
+          <left>42.31%</left>
         </tick>
         <tick>
           <label>2018</label>
-          <left>48.31%</left>
+          <left>48.08%</left>
         </tick>
         <tick>
           <label>2019</label>
-          <left>54.11%</left>
+          <left>53.85%</left>
         </tick>
         <tick>
           <label>2020</label>
-          <left>59.9%</left>
+          <left>59.62%</left>
         </tick>
         <tick>
           <label>2021</label>
-          <left>65.7%</left>
+          <left>65.38%</left>
         </tick>
         <tick>
           <label>2022</label>
-          <left>71.5%</left>
+          <left>71.15%</left>
         </tick>
         <tick>
           <label>2023</label>
-          <left>77.29%</left>
+          <left>76.92%</left>
         </tick>
         <tick>
           <label>2024</label>
-          <left>83.09%</left>
+          <left>82.69%</left>
         </tick>
         <tick>
           <label>2025</label>
-          <left>88.89%</left>
+          <left>88.46%</left>
         </tick>
         <tick>
           <label>2026</label>
-          <left>94.69%</left>
+          <left>94.23%</left>
         </tick>
       </ticks>
       <lanes>
@@ -2427,8 +2427,8 @@
           <foldRows>15</foldRows>
           <groups>
             <group>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2438,8 +2438,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>76.81%</left>
-              <width>3.37%</width>
+              <left>76.44%</left>
+              <width>3.35%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2449,8 +2449,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>81.16%</left>
-              <width>1.92%</width>
+              <left>80.77%</left>
+              <width>1.91%</width>
               <employer>false</employer>
               <row>1</row>
               <rows>2</rows>
@@ -2460,8 +2460,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>83.09%</left>
-              <width>3.48%</width>
+              <left>82.69%</left>
+              <width>3.46%</width>
               <employer>false</employer>
               <row>1</row>
               <rows>2</rows>
@@ -2471,8 +2471,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>84.06%</left>
-              <width>3.24%</width>
+              <left>83.65%</left>
+              <width>3.22%</width>
               <employer>false</employer>
               <row>3</row>
               <rows>2</rows>
@@ -2482,8 +2482,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>87.44%</left>
-              <width>4.33%</width>
+              <left>87.02%</left>
+              <width>4.31%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2493,8 +2493,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>88.41%</left>
-              <width>3.37%</width>
+              <left>87.98%</left>
+              <width>3.35%</width>
               <employer>false</employer>
               <row>2</row>
               <rows>2</rows>
@@ -2504,8 +2504,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>91.79%</left>
-              <width>8.21%</width>
+              <left>91.35%</left>
+              <width>8.65%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>39</rows>
@@ -2515,8 +2515,8 @@
               <foldRows>12</foldRows>
             </group>
             <group>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <employer>false</employer>
               <row>39</row>
               <rows>3</rows>
@@ -2526,8 +2526,8 @@
               <foldRows>3</foldRows>
             </group>
             <group>
-              <left>46.38%</left>
-              <width>0.47%</width>
+              <left>46.15%</left>
+              <width>0.46%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>1</rows>
@@ -2537,8 +2537,8 @@
               <foldRows>1</foldRows>
             </group>
             <group>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2548,7 +2548,7 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>72.92%</left>
+              <left>72.57%</left>
               <width>0.02%</width>
               <employer>true</employer>
               <row>2</row>
@@ -2559,8 +2559,8 @@
               <foldRows>1</foldRows>
             </group>
             <group>
-              <left>72.95%</left>
-              <width>0.47%</width>
+              <left>72.6%</left>
+              <width>0.46%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>1</rows>
@@ -2570,8 +2570,8 @@
               <foldRows>1</foldRows>
             </group>
             <group>
-              <left>76.81%</left>
-              <width>3.37%</width>
+              <left>76.44%</left>
+              <width>3.35%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2581,8 +2581,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>80.99%</left>
-              <width>6.31%</width>
+              <left>80.6%</left>
+              <width>6.28%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>5</rows>
@@ -2592,8 +2592,8 @@
               <foldRows>5</foldRows>
             </group>
             <group>
-              <left>87.44%</left>
-              <width>4.33%</width>
+              <left>87.02%</left>
+              <width>4.31%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>4</rows>
@@ -2603,8 +2603,8 @@
               <foldRows>4</foldRows>
             </group>
             <group>
-              <left>91.79%</left>
-              <width>8.21%</width>
+              <left>91.35%</left>
+              <width>8.65%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>39</rows>
@@ -2614,8 +2614,8 @@
               <foldRows>12</foldRows>
             </group>
             <group>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <employer>true</employer>
               <row>39</row>
               <rows>3</rows>
@@ -2637,8 +2637,8 @@
               <period>sept. 2017 – sept. 2017</period>
               <summary>Job étudiant chez Quick, une chaîne de restauration rapide.</summary>
               <label>Quick Restaurant — Job étudiant — sept. 2017 – sept. 2017</label>
-              <left>46.38%</left>
-              <width>0.47%</width>
+              <left>46.15%</left>
+              <width>0.46%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2655,8 +2655,8 @@
               <period>nov. 2021 – mars 2022</period>
               <summary>Développement de WebMenu, une caisse enregistreuse par QR code pour l'horeca, avec .NET et Flutter.</summary>
               <label>RESTOMAX — Stagiaire développeur Full Stack Web — nov. 2021 – mars 2022</label>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2673,8 +2673,8 @@
               <summary>Caisse enregistreuse à base de QR codes pour les établissements HoReCa (Hôtel/Restaurant/Café).</summary>
               <skills>.NET · Flutter · SQL Server · QRCode</skills>
               <label>WebMenu — nov. 2021 – mars 2022</label>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2690,7 +2690,7 @@
               <period>mars 2022 – mars 2022</period>
               <summary>Job étudiant aux Auberges de Jeunesse.</summary>
               <label>Les Auberges de Jeunesse - Wallonie &amp; Bruxelles — Job étudiant — mars 2022 – mars 2022</label>
-              <left>72.92%</left>
+              <left>72.57%</left>
               <width>0.02%</width>
               <row>2</row>
               <printRow>2</printRow>
@@ -2707,8 +2707,8 @@
               <period>avr. 2022 – avr. 2022</period>
               <summary>Stage de développement web Full Stack chez EDITx.</summary>
               <label>EDITx: IT Challenges, IT Jobs, Education in IT for X — Stagiaire développeur Full Stack Web — avr. 2022 – avr. 2022</label>
-              <left>72.95%</left>
-              <width>0.47%</width>
+              <left>72.6%</left>
+              <width>0.46%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2727,8 +2727,8 @@
 L'extension comprenait une introduction à la Business Intelligence et aux processus ETL (Data Warehousing) avec les outils Microsoft (SSIS, …).
 Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du développement de base de données à l'interface utilisateur et au backend.</summary>
               <label>Technofutur TIC — Stagiaire développeur Full Stack Web — déc. 2022 – juin 2023</label>
-              <left>76.81%</left>
-              <width>3.37%</width>
+              <left>76.44%</left>
+              <width>3.35%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2747,8 +2747,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Gestionnaire de parcours éducatif pour étudiants. Plus maintenu ; la base de données et l'auth sont indisponibles.</summary>
               <skills>Angular · JavaScript · TypeScript · Express.js · API</skills>
               <label>MyWay — Application web · Fondateur — Freelance — janv. 2023 – juin 2023</label>
-              <left>77.29%</left>
-              <width>2.88%</width>
+              <left>76.92%</left>
+              <width>2.87%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2765,8 +2765,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>août 2023 – sept. 2024</period>
               <summary>Modernisation logicielle dans la stack .NET en suivant les principes DDD et clean code. Implémentation de services Azure AI dans une solution .NET.</summary>
               <label>Xtrada — Software Crafter — août 2023 – sept. 2024</label>
-              <left>80.99%</left>
-              <width>6.31%</width>
+              <left>80.6%</left>
+              <width>6.28%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2783,8 +2783,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>sept. 2023 – déc. 2023</period>
               <summary>Développement de la webapp en .NET / Blazor selon les principes DDD et clean code.</summary>
               <label>Xtrada — Software Crafter .NET / Blazor — sept. 2023 – déc. 2023</label>
-              <left>81.16%</left>
-              <width>1.92%</width>
+              <left>80.77%</left>
+              <width>1.91%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2801,8 +2801,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Gestionnaire d'enquêtes pour clubs sportifs et fédérations.</summary>
               <skills>.NET · C# · Blazor · EntityFramework · xUnit</skills>
               <label>Kwalitijd — sept. 2023 – déc. 2023</label>
-              <left>81.16%</left>
-              <width>1.92%</width>
+              <left>80.77%</left>
+              <width>1.91%</width>
               <row>2</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -2819,8 +2819,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>janv. 2024 – août 2024</period>
               <summary>Développement de VhAuctions, un gestionnaire de flotte pour ventes aux enchères, avec .NET, React et Azure.</summary>
               <label>Xtrada — Software Crafter .NET / React — janv. 2024 – août 2024</label>
-              <left>83.09%</left>
-              <width>3.48%</width>
+              <left>82.69%</left>
+              <width>3.46%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2837,7 +2837,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Gestionnaire de parc pour ventes aux enchères.</summary>
               <skills>.NET · C# · EntityFramework · React · TypeScript</skills>
               <label>VhAuctions — janv. 2024 – févr. 2024</label>
-              <left>83.09%</left>
+              <left>82.69%</left>
               <width>0.93%</width>
               <row>2</row>
               <printRow>2</printRow>
@@ -2855,8 +2855,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>mars 2024 – sept. 2024</period>
               <summary>Bibliothèques Python (SpaCy…) pour extraire des entités nommées via entraînement d'un modèle NER et implémentation en .NET. Score de rappel du modèle : 87%.</summary>
               <label>Xtrada — Data Scientist — mars 2024 – sept. 2024</label>
-              <left>84.06%</left>
-              <width>3.24%</width>
+              <left>83.65%</left>
+              <width>3.22%</width>
               <row>3</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -2873,8 +2873,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Modèle de Named Entity Recognition extrayant des éléments d'inventaire à partir d'une transcription audio.</summary>
               <skills>Python · SpaCy · Pandas · NumPy · .NET</skills>
               <label>VhAuctions NER Inventory Model — mars 2024 – août 2024</label>
-              <left>84.06%</left>
-              <width>2.51%</width>
+              <left>83.65%</left>
+              <width>2.5%</width>
               <row>4</row>
               <printRow>4</printRow>
               <foldRow>4</foldRow>
@@ -2891,8 +2891,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>oct. 2024 – juin 2025</period>
               <summary>Construction du pipeline de reconnaissance faciale (DeepFace / Serengil, détection + reconnaissance) et de la couche d'analyse de sentiment pour les descriptions de photos générées par LLM.</summary>
               <label>Emvi.ai — AI Software Crafter — oct. 2024 – juin 2025</label>
-              <left>87.44%</left>
-              <width>4.33%</width>
+              <left>87.02%</left>
+              <width>4.31%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2910,8 +2910,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Application de réminiscence pour personnes souffrant de troubles cognitifs.</summary>
               <skills>Python · FastAPI · OpenAI · Whisper · DeepFace</skills>
               <label>Remi — Application d'IA — oct. 2024 – juin 2025</label>
-              <left>87.44%</left>
-              <width>4.33%</width>
+              <left>87.02%</left>
+              <width>4.31%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2928,8 +2928,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>déc. 2024 – juin 2025</period>
               <summary>Direction technique et développement de la conception à la livraison : pipeline OCR, scan de codes et système de routage Valhalla adapté aux malvoyants.</summary>
               <label>Emvi.ai — AI Software Crafter Lead — déc. 2024 – juin 2025</label>
-              <left>88.41%</left>
-              <width>3.37%</width>
+              <left>87.98%</left>
+              <width>3.35%</width>
               <row>2</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -2947,8 +2947,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Assistant visuel IA pour personnes malvoyantes.</summary>
               <skills>Flutter · Firebase · OpenAI · Valhalla · AI</skills>
               <label>Emvi App — Application mobile — déc. 2024 – juin 2025</label>
-              <left>88.41%</left>
-              <width>3.37%</width>
+              <left>87.98%</left>
+              <width>3.35%</width>
               <row>3</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -2965,8 +2965,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>juil. 2025 – Aujourd’hui</period>
               <summary>Fondateur unique, architecte et développeur. Backend Rust + mobile Flutter. La couche R&amp;D a tenu lieu de mémoire dans le cadre de mon Master en sciences informatiques à l'UMons.</summary>
               <label>Acteble — Fondateur — juil. 2025 – Aujourd’hui</label>
-              <left>91.79%</left>
-              <width>8.21%</width>
+              <left>91.35%</left>
+              <width>8.65%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2984,8 +2984,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Plateforme sociale géolocalisée qui réunit des personnes autour d'activités communes : un backend Rust, une app Flutter offline-first et un site React.</summary>
               <skills>Rust · Tokio · Axum · Tonic · gRPC</skills>
               <label>Acteble — Plateforme · Fondateur — avr. 2025 – Aujourd’hui</label>
-              <left>91.79%</left>
-              <width>8.21%</width>
+              <left>91.35%</left>
+              <width>8.65%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -3004,8 +3004,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Mémoire de master à l'UMONS — la R&amp;D du moteur de planification d'Acteble.</summary>
               <skills>Python · Rust · LaTeX · MiniZinc · ORTools</skills>
               <label>Mémoire de master — Mémoire · Auteur — UMONS — nov. 2025 – sept. 2026</label>
-              <left>93.91%</left>
-              <width>4.69%</width>
+              <left>93.46%</left>
+              <width>4.66%</width>
               <row>2</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -3023,8 +3023,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Base de données multi-sports et plateforme de modélisation prédictive évaluant les résultats de matchs entre ligues et tournois via des stratégies de notation d'ensemble.</summary>
               <skills>Python · Pandas · NumPy · SciPy · DuckDB</skills>
               <label>Actrack — Moteur de prévision · Auteur — juin 2026 – Aujourd’hui</label>
-              <left>97.54%</left>
-              <width>2.46%</width>
+              <left>97.07%</left>
+              <width>2.93%</width>
               <row>3</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -3042,8 +3042,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>CLI de type shell interrogé en anglais contrôlé via une IA symbolique pure — aucun LLM dans la boucle.</summary>
               <skills>Rust · Prolog · LinkGrammar · SymbolicAI · NLP</skills>
               <label>Baba — CLI · Auteur — juil. 2026 – Aujourd’hui</label>
-              <left>97.6%</left>
-              <width>2.4%</width>
+              <left>97.13%</left>
+              <width>2.87%</width>
               <row>4</row>
               <printRow>4</printRow>
               <foldRow>4</foldRow>
@@ -3061,8 +3061,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Entraîneur de vocabulaire à répétition espacée pour six langues, chaque mot enseigné avec une phrase d'exemple alignée dans chaque langue.</summary>
               <skills>Rust · Dioxus · Ratatui · SQLite · iOS</skills>
               <label>LL — Application · Auteur — juil. 2026 – Aujourd’hui</label>
-              <left>97.62%</left>
-              <width>2.38%</width>
+              <left>97.15%</left>
+              <width>2.85%</width>
               <row>5</row>
               <printRow>5</printRow>
               <foldRow>5</foldRow>
@@ -3080,8 +3080,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Framework Rust purement algorithmique qui évalue sur BEIR des composants interchangeables de pipeline RAG et livre la meilleure configuration mesurée sous forme de CLI de questions-réponses aux sources citées.</summary>
               <skills>Rust · RAG · InformationRetrieval · LearningToRank · BEIR</skills>
               <label>KAG — Framework · Auteur — juil. 2026 – Aujourd’hui</label>
-              <left>97.65%</left>
-              <width>2.35%</width>
+              <left>97.18%</left>
+              <width>2.82%</width>
               <row>6</row>
               <printRow>6</printRow>
               <foldRow>6</foldRow>
@@ -3099,8 +3099,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Index curé de sources de données externes, de livres et de paquets logiciels, servi par une API publique en lecture.</summary>
               <skills>Rust · CloudflareWorkers · WebAssembly · DurableObjects · TOML</skills>
               <label>Actindexer — API · Auteur — oct. 2026 – Aujourd’hui</label>
-              <left>99.11%</left>
-              <width>0.89%</width>
+              <left>98.64%</left>
+              <width>1.36%</width>
               <row>2</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -3118,8 +3118,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Plateforme de conception mécanique 3D assistée par IA qui orchestre des moteurs open source de géométrie, de maillage et de simulation.</summary>
               <skills>Rust · Python · OpenCASCADE · Manifold · build123d</skills>
               <label>ActConverge — Plateforme · Auteur — oct. 2026 – Aujourd’hui</label>
-              <left>99.33%</left>
-              <width>0.67%</width>
+              <left>98.85%</left>
+              <width>1.15%</width>
               <row>7</row>
               <printRow>7</printRow>
               <foldRow>7</foldRow>
@@ -3137,8 +3137,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Application desktop et moteur analytique pour les marchés financiers mondiaux (actions, ETF, obligations, devises, crypto, indices) avec stockage analytique vectorisé et architecture hexagonale en TDD.</summary>
               <skills>Rust · Dioxus · DuckDB · SQLite · Parquet</skills>
               <label>Actif — Application desktop · Auteur — oct. 2026 – Aujourd’hui</label>
-              <left>99.49%</left>
-              <width>0.51%</width>
+              <left>99.01%</left>
+              <width>0.99%</width>
               <row>8</row>
               <printRow>8</printRow>
               <foldRow>8</foldRow>
@@ -3156,8 +3156,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Orchestrateur universel pour l'administration complète de serveurs et du cloud (zones DNS, certificats TLS Let's Encrypt, VPN WireGuard, OpenTofu, Ansible) avec une API REST réactive alimentant l'UI Biorcrux.</summary>
               <skills>Rust · Axum · OpenTofu · Ansible · WireGuard</skills>
               <label>Actserve — Orchestrateur · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.52%</left>
-              <width>0.48%</width>
+              <left>99.04%</left>
+              <width>0.96%</width>
               <row>9</row>
               <printRow>9</printRow>
               <foldRow>9</foldRow>
@@ -3175,8 +3175,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>La famille des petits projets ouverts construits autour d'Acteble : bibliothèques, CLI, moteurs et bases de connaissances, chacun faisant une seule chose — comme les microservices d'une plateforme.</summary>
               <skills>Rust · OpenSource</skills>
               <label>OpenActe — Famille de projets · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.53%</left>
-              <width>0.47%</width>
+              <left>99.05%</left>
+              <width>0.95%</width>
               <row>10</row>
               <printRow>10</printRow>
               <foldRow>10</foldRow>
@@ -3194,8 +3194,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Bibliothèque d'études d'ingénieur qui calcule chaque nombre et chaque expression de solutions rédigées en LaTeX, aucun saisi à la main.</summary>
               <skills>Python · SymPy · NumPy · SciPy · LaTeX</skills>
               <label>Polytech — Bibliothèque · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.53%</left>
-              <width>0.47%</width>
+              <left>99.05%</left>
+              <width>0.95%</width>
               <row>11</row>
               <printRow>11</printRow>
               <foldRow>11</foldRow>
@@ -3213,8 +3213,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Superviseur système modulaire et suite de diagnostic (processus, mémoire, volumes de stockage, télémétrie réseau, alimentation) pilotant des interfaces CLI et desktop Dioxus.</summary>
               <skills>Rust · Dioxus · SystemsProgramming · Telemetry · CLI</skills>
               <label>Actos — Superviseur · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.53%</left>
-              <width>0.47%</width>
+              <left>99.05%</left>
+              <width>0.95%</width>
               <row>12</row>
               <printRow>12</printRow>
               <part>true</part>
@@ -3232,8 +3232,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Moteur de catalogage universel et système d'extraction de métadonnées de fichiers agnostique aux formats.</summary>
               <skills>Rust · FileEngine · Metadata · TDD</skills>
               <label>Actmorph — Moteur · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.58%</left>
-              <width>0.42%</width>
+              <left>99.1%</left>
+              <width>0.9%</width>
               <row>13</row>
               <printRow>13</printRow>
               <part>true</part>
@@ -3251,8 +3251,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Bibliothèque Rust qui pilote les outils des plateformes d'hébergement de dépôts (gh pour GitHub, glab pour GitLab), avec une commande pour renommer un dépôt partout où il est référencé.</summary>
               <skills>Rust · GitHub · GitLab · Automation · TDD</skills>
               <label>Actautoma — Bibliothèque · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.65%</left>
-              <width>0.35%</width>
+              <left>99.17%</left>
+              <width>0.83%</width>
               <row>14</row>
               <printRow>14</printRow>
               <part>true</part>
@@ -3270,8 +3270,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Répond à « existe-t-il déjà un outil pour ce besoin ? » à partir d'Actindexer et de KAG seulement : aucun autre moteur de recherche, aucun LLM.</summary>
               <skills>Rust · InformationRetrieval · RAG · TDD</skills>
               <label>Actit — CLI · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.65%</left>
-              <width>0.35%</width>
+              <left>99.17%</left>
+              <width>0.83%</width>
               <row>15</row>
               <printRow>15</printRow>
               <part>true</part>
@@ -3289,8 +3289,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Moteur de nommage sémantique de projets, déterministe et fonctionnant hors ligne.</summary>
               <skills>Rust · NLP · Naming · TDD</skills>
               <label>Actname — CLI · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.65%</left>
-              <width>0.35%</width>
+              <left>99.17%</left>
+              <width>0.83%</width>
               <row>16</row>
               <printRow>16</printRow>
               <part>true</part>
@@ -3308,8 +3308,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Découverte locale, inventaire de sessions et télémétrie pour agents de codage IA.</summary>
               <skills>Rust · Agents · Observability · Telemetry · TDD</skills>
               <label>Actsessions — CLI · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.66%</left>
-              <width>0.34%</width>
+              <left>99.18%</left>
+              <width>0.82%</width>
               <row>17</row>
               <printRow>17</printRow>
               <part>true</part>
@@ -3327,8 +3327,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Suite d'outils CLI pour le nommage sémantique, la détection de collisions et l'échafaudage déclaratif de dépôts Git / GitHub.</summary>
               <skills>Rust · CLI · Git · GitHub · Scaffolding</skills>
               <label>Actrepo — CLI · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.68%</left>
-              <width>0.32%</width>
+              <left>99.2%</left>
+              <width>0.8%</width>
               <row>18</row>
               <printRow>18</printRow>
               <part>true</part>
@@ -3346,8 +3346,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Suivi des quotas en temps réel et prévision d'utilisation pour assistants de codage IA.</summary>
               <skills>Rust · CLI · Forecasting · Observability · TDD</skills>
               <label>Actusext — CLI · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.68%</left>
-              <width>0.32%</width>
+              <left>99.2%</left>
+              <width>0.8%</width>
               <row>19</row>
               <printRow>19</printRow>
               <part>true</part>
@@ -3365,8 +3365,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Orchestrateur de la pile multimédia et de téléchargement de l'écosystème Acteble : démarre, arrête et contrôle les applications de façon déclarative et réagit aux changements de leurs indexeurs.</summary>
               <skills>Rust · Orchestration · Media · Automation</skills>
               <label>Actcast — Orchestrateur · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.68%</left>
-              <width>0.32%</width>
+              <left>99.2%</left>
+              <width>0.8%</width>
               <row>20</row>
               <printRow>20</printRow>
               <part>true</part>
@@ -3384,8 +3384,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Dépôt agrégé de supports de cours universitaires, notes de cours et travaux dirigés collectés sur les plateformes Moodle et portails académiques, avec solutions détaillées exactes.</summary>
               <skills>Python · LaTeX · KnowledgeBase · Education · Solver</skills>
               <label>Corpus — Base de connaissances · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.68%</left>
-              <width>0.32%</width>
+              <left>99.2%</left>
+              <width>0.8%</width>
               <row>21</row>
               <printRow>21</printRow>
               <part>true</part>
@@ -3403,8 +3403,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Bibliothèque modulaire fournissant des composants UI déclaratifs, persistance, graphiques et internationalisation pour applications desktop multiplateformes.</summary>
               <skills>Rust · Dioxus · UI · Desktop · i18n</skills>
               <label>Biorcrux — Bibliothèque · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.69%</left>
-              <width>0.31%</width>
+              <left>99.21%</left>
+              <width>0.79%</width>
               <row>22</row>
               <printRow>22</printRow>
               <part>true</part>
@@ -3422,8 +3422,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Graphe universel de paquets de calcul interconnectant les disciplines scientifiques sans redondance via le système de types de Rust.</summary>
               <skills>Rust · DAG · ScientificComputing · Mathematics · TypeSystem</skills>
               <label>Polymath — Bibliothèque · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.73%</left>
-              <width>0.27%</width>
+              <left>99.25%</left>
+              <width>0.75%</width>
               <row>23</row>
               <printRow>23</printRow>
               <part>true</part>
@@ -3441,8 +3441,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Cartographie et visualisation sous forme de graphe global des parcours académiques de l'enseignement supérieur, des dépendances de prérequis, des trajectoires de cours et des filières de diplômes.</summary>
               <skills>Rust · KnowledgeGraph · GraphTheory · Education · Visualization</skills>
               <label>Actedu — Graphe de connaissances · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.74%</left>
-              <width>0.26%</width>
+              <left>99.26%</left>
+              <width>0.74%</width>
               <row>24</row>
               <printRow>24</printRow>
               <part>true</part>
@@ -3460,8 +3460,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Ordonnanceur d'actes pour sessions agentiques : à partir d'actes (unités de travail d'agent avec dépendances, priorité, échéance et coût en jetons) et de sessions, il produit un plan et dit quels actes n'ont pu être placés et pourquoi.</summary>
               <skills>Rust · Scheduling · Agents · Optimization · TDD</skills>
               <label>Actempo — Bibliothèque · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.76%</left>
-              <width>0.24%</width>
+              <left>99.28%</left>
+              <width>0.72%</width>
               <row>25</row>
               <printRow>25</printRow>
               <part>true</part>
@@ -3479,8 +3479,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Secrets, clés et mots de passe de la machine au même endroit : chaque secret est un blob age, la clé age vit dans le Trousseau macOS, et rien de secret ne transite en ligne de commande.</summary>
               <skills>Rust · Security · Age · Keychain · TDD</skills>
               <label>Actesskey — CLI · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.76%</left>
-              <width>0.24%</width>
+              <left>99.28%</left>
+              <width>0.72%</width>
               <row>26</row>
               <printRow>26</printRow>
               <part>true</part>
@@ -3498,8 +3498,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Recherche en lecture seule dans chaque boîte aux lettres d'un manifeste, via IMAP ou depuis des Maildirs archivés : rien n'est marqué lu, déplacé ni supprimé.</summary>
               <skills>Rust · IMAP · Email · TDD</skills>
               <label>Actmail — CLI · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.76%</left>
-              <width>0.24%</width>
+              <left>99.28%</left>
+              <width>0.72%</width>
               <row>27</row>
               <printRow>27</printRow>
               <part>true</part>
@@ -3517,8 +3517,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Moteur de raisonnement juridique, droit belge d'abord : à partir d'un besoin ou d'un dossier, il trouve les textes applicables, raisonne sur leur application et répond avec citations.</summary>
               <skills>Rust · Law · RAG · InformationRetrieval · HexagonalArchitecture</skills>
               <label>Actart — Service · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.77%</left>
-              <width>0.23%</width>
+              <left>99.29%</left>
+              <width>0.71%</width>
               <row>28</row>
               <printRow>28</printRow>
               <part>true</part>
@@ -3536,8 +3536,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Maintient les binaires installés par cargo depuis des dépôts locaux à la dernière version de leur dépôt.</summary>
               <skills>Rust · Cargo · Automation · TDD</skills>
               <label>Actinstall — CLI · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.77%</left>
-              <width>0.23%</width>
+              <left>99.29%</left>
+              <width>0.71%</width>
               <row>29</row>
               <printRow>29</printRow>
               <part>true</part>
@@ -3555,8 +3555,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Exécute le CI/CD de chaque dépôt : lance les contrôles (lint, tests, builds), les répartit en lots et choisit ce qu'il faut exécuter.</summary>
               <skills>Rust · CI/CD · Automation · TDD</skills>
               <label>Actcdi — Bibliothèque · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>30</row>
               <printRow>30</printRow>
               <part>true</part>
@@ -3574,8 +3574,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Lance ou installe une application (Flutter, Dioxus, ou tout projet doté d'un hook device-install) sur un simulateur iOS, un appareil Android ou l'hôte.</summary>
               <skills>Rust · Flutter · Dioxus · iOS · Android</skills>
               <label>Actdevice — Bibliothèque · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>31</row>
               <printRow>31</printRow>
               <part>true</part>
@@ -3593,8 +3593,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Affiche les limites d'usage des agents de codage (Claude, Codex et les agents à budget de jetons) en une ligne chacun, assez vite pour un prompt de shell.</summary>
               <skills>Rust · Agents · Observability · TDD</skills>
               <label>Actlimit — CLI · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>32</row>
               <printRow>32</printRow>
               <part>true</part>
@@ -3612,8 +3612,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Gère des files de tâches (la file des travaux lourds et ses voies), en tandem avec Actempo.</summary>
               <skills>Rust · Scheduling · Agents · TDD</skills>
               <label>Actqueue — CLI · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>33</row>
               <printRow>33</printRow>
               <part>true</part>
@@ -3631,8 +3631,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Compile un projet LaTeX : trouve son fichier principal et lance pdflatex, biber et makeglossaries.</summary>
               <skills>Rust · LaTeX · Build · TDD</skills>
               <label>Acttex — CLI · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>34</row>
               <printRow>34</printRow>
               <part>true</part>
@@ -3650,8 +3650,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Transforme un projet en son artefact avec un seul verbe, build ; l'appelant choisit le moteur (LaTeX, HTML ou Markdown imprimés en PDF).</summary>
               <skills>Rust · LaTeX · Build · TDD</skills>
               <label>Actmake — Bibliothèque · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.82%</left>
-              <width>0.18%</width>
+              <left>99.34%</left>
+              <width>0.66%</width>
               <row>35</row>
               <printRow>35</printRow>
               <part>true</part>
@@ -3669,8 +3669,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Tout ce qui touche aux chemins : réécriture des références à un dépôt renommé, déplacements, réparation des worktrees et enregistrements d'installation cargo.</summary>
               <skills>Rust · Git · Automation · TDD</skills>
               <label>Actpath — Bibliothèque · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.82%</left>
-              <width>0.18%</width>
+              <left>99.34%</left>
+              <width>0.66%</width>
               <row>36</row>
               <printRow>36</printRow>
               <part>true</part>
@@ -3688,8 +3688,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Gère la configuration d'un parc de machines, de volumes et de serveurs, extraite pas à pas du dépôt dotfiles.</summary>
               <skills>Rust · Configuration · Stow · TDD</skills>
               <label>Actconf — CLI · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.86%</left>
-              <width>0.14%</width>
+              <left>99.38%</left>
+              <width>0.62%</width>
               <row>37</row>
               <printRow>37</printRow>
               <part>true</part>
@@ -3707,8 +3707,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Client SSH dont les clés et les mots de passe viennent d'Actesskey.</summary>
               <skills>Rust · SSH</skills>
               <label>Actessh — Bibliothèque · Auteur — nov. 2026 – Aujourd’hui</label>
-              <left>99.86%</left>
-              <width>0.14%</width>
+              <left>99.38%</left>
+              <width>0.62%</width>
               <row>38</row>
               <printRow>38</printRow>
               <part>true</part>
@@ -3725,8 +3725,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>nov. 2025 – juin 2026</period>
               <summary>Recherche et ingénierie IA pour le Parlement fédéral belge. Conception d'une plateforme interne permettant au personnel de chercher, explorer et converser avec les archives parlementaires. Auteur d'un protocole d'évaluation ouvert qui compare les stratégies de retrieval sur le corpus du Sénat, avec un focus sur la robustesse bilingue FR/NL.</summary>
               <label>Sénat belge — Chercheur en IA — nov. 2025 – juin 2026</label>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <row>39</row>
               <printRow>12</printRow>
               <foldRow>12</foldRow>
@@ -3744,8 +3744,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Plateforme interne du Parlement fédéral belge pour chercher, explorer et converser avec les archives parlementaires.</summary>
               <skills>Python · Java · Spring Boot · RAG · AI</skills>
               <label>Synergy — Plateforme · Auteur — nov. 2025 – juin 2026</label>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <row>40</row>
               <printRow>13</printRow>
               <foldRow>13</foldRow>
@@ -3763,8 +3763,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <summary>Protocole d'évaluation ouvert comparant les stratégies de retrieval sur le corpus du Sénat belge, avec un focus sur la robustesse bilingue FR/NL.</summary>
               <skills>RAG · Python · Evaluation · Benchmark · OCR</skills>
               <label>fedrag-be — Recherche · Auteur — nov. 2025 – juin 2026</label>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <row>41</row>
               <printRow>14</printRow>
               <foldRow>14</foldRow>
@@ -3779,8 +3779,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
           <foldRows>6</foldRows>
           <groups>
             <group>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>10</rows>
@@ -3790,8 +3790,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>52.64%</left>
-              <width>23.42%</width>
+              <left>52.39%</left>
+              <width>23.31%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>13</rows>
@@ -3801,8 +3801,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <foldRows>5</foldRows>
             </group>
             <group>
-              <left>76.06%</left>
-              <width>22.54%</width>
+              <left>75.7%</left>
+              <width>22.43%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>11</rows>
@@ -3824,8 +3824,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>sept. 2009 – juin 2012</period>
               <label>Lycée Mater Dei — Études générales — Latin et grec — sept. 2009 – juin 2012</label>
               <schedule>day</schedule>
-              <left>0.47%</left>
-              <width>15.94%</width>
+              <left>0.46%</left>
+              <width>15.87%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -3841,8 +3841,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>sept. 2012 – juin 2013</period>
               <label>Centre Scolaire Saint-Adrien - Val Duchesse — Transition technique — Sciences, Langues modernes — sept. 2012 – juin 2013</label>
               <schedule>day</schedule>
-              <left>17.86%</left>
-              <width>4.35%</width>
+              <left>17.77%</left>
+              <width>4.33%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -3858,8 +3858,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>sept. 2013 – juin 2015</period>
               <label>Centre Scolaire Saint-Adrien - Val Duchesse — C.E.S.S. — Études générales — Mathématiques, Langues modernes — sept. 2013 – juin 2015</label>
               <schedule>day</schedule>
-              <left>23.66%</left>
-              <width>10.14%</width>
+              <left>23.54%</left>
+              <width>10.1%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -3875,8 +3875,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>sept. 2014 – juin 2015</period>
               <label>UCLouvain - Université catholique de Louvain — Cours préparatoires — Médecine et dentisterie — sept. 2014 – juin 2015</label>
               <schedule>day</schedule>
-              <left>29.45%</left>
-              <width>4.35%</width>
+              <left>29.31%</left>
+              <width>4.33%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -3892,8 +3892,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>sept. 2016 – juin 2017</period>
               <label>Université Saint-Louis - Bruxelles — Bachelier en sciences politiques — Orientation générale — sept. 2016 – juin 2017</label>
               <schedule>day</schedule>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -3907,8 +3907,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <period>sept. 2016 – juin 2017</period>
               <label>16-17 — sept. 2016 – juin 2017</label>
               <schedule>day</schedule>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -3923,8 +3923,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <uses>microeconomics competitivemarkets firmbehaviour marketfailure</uses>
               <period>sept. 2016 – juin 2017</period>
               <label>Économie I — sept. 2016 – juin 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -3938,8 +3938,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <uses>imperfectcompetition macroeconomics nationalincome monetarymarket</uses>
               <period>sept. 2016 – juin 2017</period>
               <label>Économie II — sept. 2016 – juin 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -3953,8 +3953,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <uses>politicalscience power state democracy</uses>
               <period>sept. 2016 – juin 2017</period>
               <label>Science politique — sept. 2016 – juin 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -3968,8 +3968,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <uses>epistemology durkheim weber marx</uses>
               <period>sept. 2016 – juin 2017</period>
               <label>Séminaire : penser le social — sept. 2016 – juin 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -3983,8 +3983,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <uses>academicwriting citation epistemology</uses>
               <period>sept. 2016 – juin 2017</period>
               <label>Séminaire : principes et méthodes en sciences sociales — sept. 2016 – juin 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -3998,8 +3998,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <uses>mediaeconomics advertising mediaregulation webeconomy</uses>
               <period>sept. 2016 – juin 2017</period>
               <label>Socio-économie des médias — sept. 2016 – juin 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>7</row>
               <part>true</part>
             </bar>
@@ -4013,8 +4013,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <uses>english</uses>
               <period>sept. 2016 – juin 2017</period>
               <label>Anglais I (Saint-Louis) — sept. 2016 – juin 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>8</row>
               <part>true</part>
             </bar>
@@ -4028,8 +4028,8 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <uses>dutch</uses>
               <period>sept. 2016 – juin 2017</period>
               <label>Néerlandais I — sept. 2016 – juin 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>9</row>
               <part>true</part>
             </bar>
@@ -4050,8 +4050,8 @@ TFE : WebMenu 2.0
 Programme : analyse et conception, programmation en .NET, Java et web, bases de données relationnelles, e-business et progiciels de gestion intégrés (ERP), réseaux et gestion de projet informatique.</summary>
               <label>Ecole Pratique Hautes Etudes Commerciales (EPHEC-EPS) — Bachelier professionnalisant — Informatique de gestion — sept. 2018 – oct. 2022 — horaire décalé</label>
               <schedule>evening</schedule>
-              <left>52.64%</left>
-              <width>23.42%</width>
+              <left>52.39%</left>
+              <width>23.31%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -4066,8 +4066,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>sept. 2018 – sept. 2019</period>
               <label>18-19 — sept. 2018 – sept. 2019 — horaire décalé</label>
               <schedule>evening</schedule>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4082,8 +4082,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>sept. 2019 – sept. 2020</period>
               <label>19-20 — sept. 2019 – sept. 2020 — horaire décalé</label>
               <schedule>evening</schedule>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4098,8 +4098,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>sept. 2020 – sept. 2021</period>
               <label>20-21 — sept. 2020 – sept. 2021 — horaire décalé</label>
               <schedule>evening</schedule>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4114,8 +4114,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>sept. 2021 – oct. 2022</period>
               <label>21-22 — sept. 2021 – oct. 2022 — horaire décalé</label>
               <schedule>evening</schedule>
-              <left>69.77%</left>
-              <width>6.29%</width>
+              <left>69.44%</left>
+              <width>6.26%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4130,8 +4130,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>computerarchitecture binary hexadecimal hardware</uses>
               <period>sept. 2018 – sept. 2019</period>
               <label>Structure des ordinateurs — sept. 2018 – sept. 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4145,8 +4145,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>operatingsystems shellscripting systemadministration</uses>
               <period>sept. 2018 – sept. 2019</period>
               <label>Informatique - Système d'exploitation — sept. 2018 – sept. 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4160,8 +4160,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>linearalgebra graphtheory settheory relationalalgebra mathematicallogic cryptography</uses>
               <period>sept. 2018 – sept. 2019</period>
               <label>Mathématique appliquée à l'informatique — sept. 2018 – sept. 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4175,8 +4175,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>algorithms datatypes controlflow programming</uses>
               <period>sept. 2018 – sept. 2019</period>
               <label>Principes algorithmiques et programmation — sept. 2018 – sept. 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4190,8 +4190,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>uml entityrelationship systemsanalysis</uses>
               <period>sept. 2018 – sept. 2019</period>
               <label>Principes d'analyse informatique — sept. 2018 – sept. 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4205,8 +4205,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>ethernet mac tcp-ip networking</uses>
               <period>sept. 2019 – sept. 2020</period>
               <label>Bases des réseaux — sept. 2019 – sept. 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4220,8 +4220,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>triggers storedprocedures datawarehouse queryoptimization</uses>
               <period>sept. 2019 – sept. 2020</period>
               <label>Gestion et exploitation de bases de données — sept. 2019 – sept. 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4235,8 +4235,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>professionalcommunication</uses>
               <period>sept. 2019 – sept. 2020</period>
               <label>Information et communication professionnelles — sept. 2019 – sept. 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4250,8 +4250,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>sql relationalmodel joins indexing</uses>
               <period>sept. 2019 – sept. 2020</period>
               <label>Initiation aux bases de données — sept. 2019 – sept. 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4265,8 +4265,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>ebusiness</uses>
               <period>sept. 2019 – sept. 2020</period>
               <label>Notions de e-business — sept. 2019 – sept. 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4280,8 +4280,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>systemsanalysis softwaredesign modelling</uses>
               <period>sept. 2019 – sept. 2020</period>
               <label>Projet d'analyse et de conception — sept. 2019 – sept. 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>7</row>
               <part>true</part>
             </bar>
@@ -4295,8 +4295,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>projectmanagement</uses>
               <period>sept. 2019 – sept. 2020</period>
               <label>Techniques de gestion de projet — sept. 2019 – sept. 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>8</row>
               <part>true</part>
             </bar>
@@ -4310,8 +4310,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>html css url dns webhosting</uses>
               <period>sept. 2019 – sept. 2020</period>
               <label>Web : principes de base — sept. 2019 – sept. 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>9</row>
               <part>true</part>
             </bar>
@@ -4325,8 +4325,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>statistics</uses>
               <period>sept. 2020 – sept. 2021</period>
               <label>Éléments de statistique — sept. 2020 – sept. 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4340,8 +4340,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>management</uses>
               <period>sept. 2020 – sept. 2021</period>
               <label>Organisation des entreprises et éléments de management — sept. 2020 – sept. 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4355,8 +4355,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>erp</uses>
               <period>sept. 2020 – sept. 2021</period>
               <label>Produits logiciels de gestion intégrés — sept. 2020 – sept. 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4370,8 +4370,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>oop inheritance polymorphism encapsulation overloading</uses>
               <period>sept. 2020 – sept. 2021</period>
               <label>Programmation orientée objet — sept. 2020 – sept. 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4385,8 +4385,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>dataaccesslayer transactions databaseprogramming debugging</uses>
               <period>sept. 2020 – sept. 2021</period>
               <label>Projet de développement SGBD — sept. 2020 – sept. 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4400,8 +4400,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>javascript ajax json xml clientsidescripting</uses>
               <period>sept. 2020 – sept. 2021</period>
               <label>Projet de développement web — sept. 2020 – sept. 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>7</row>
               <part>true</part>
             </bar>
@@ -4415,8 +4415,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>networkadministration networksecurity applicationserver</uses>
               <period>sept. 2021 – oct. 2022</period>
               <label>Administration, gestion et sécurisation des réseaux — sept. 2021 – oct. 2022</label>
-              <left>69.77%</left>
-              <width>6.29%</width>
+              <left>69.44%</left>
+              <width>6.26%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4430,8 +4430,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>ajax json xml sqlinjection xss caching urlrewriting</uses>
               <period>sept. 2021 – oct. 2022</period>
               <label>Projet d'intégration de développement — sept. 2021 – oct. 2022</label>
-              <left>69.77%</left>
-              <width>6.29%</width>
+              <left>69.44%</left>
+              <width>6.26%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4445,8 +4445,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>techwatch</uses>
               <period>sept. 2021 – oct. 2022</period>
               <label>Veille technologique — sept. 2021 – oct. 2022</label>
-              <left>69.77%</left>
-              <width>6.29%</width>
+              <left>69.44%</left>
+              <width>6.26%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4461,8 +4461,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>sept. 2019 – oct. 2022</period>
               <summary>Délégué étudiant élu de la promotion du bachelier à l'EPHEC.</summary>
               <label>Délégué étudiant — EPHEC École Supérieure de Promotion Sociale — sept. 2019 – oct. 2022</label>
-              <left>58.44%</left>
-              <width>17.63%</width>
+              <left>58.16%</left>
+              <width>17.54%</width>
               <row>10</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -4478,8 +4478,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>sept. 2019 – oct. 2022</period>
               <summary>Tuteur d'autres étudiants à l'EPHEC.</summary>
               <label>Tuteur — EPHEC École Supérieure de Promotion Sociale — sept. 2019 – oct. 2022</label>
-              <left>58.44%</left>
-              <width>17.63%</width>
+              <left>58.16%</left>
+              <width>17.54%</width>
               <row>11</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -4496,8 +4496,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <summary>Caisse enregistreuse à base de QR codes pour les établissements HoReCa (Hôtel/Restaurant/Café).</summary>
               <skills>.NET · Flutter · SQL Server · QRCode</skills>
               <label>WebMenu — nov. 2021 – mars 2022</label>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <row>12</row>
               <printRow>4</printRow>
               <foldRow>4</foldRow>
@@ -4513,8 +4513,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>sept. 2019 – juin 2020</period>
               <label>Institut Saint-Louis Bruxelles — Attestation — 7e Spéciale Mathématiques — sept. 2019 – juin 2020</label>
               <schedule>day</schedule>
-              <left>58.44%</left>
-              <width>4.35%</width>
+              <left>58.16%</left>
+              <width>4.33%</width>
               <row>13</row>
               <printRow>5</printRow>
               <foldRow>5</foldRow>
@@ -4532,8 +4532,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <summary>Mémoire de fin de master : « Un cadre computationnel multicritère pour l'exploration de projections spatio-temporelles dans des systèmes sociaux complexes » — réalisé au Service d'Algorithmique de l'UMONS. Délégué étudiant &amp; buddy TandeMons. Cours principaux : génie logiciel et gestion de projet, intelligence artificielle, bases de données, structures de données, recherche opérationnelle, cryptographie et sécurité informatique, éthique et droit de l'informatique, avec deux stages en entreprise rémunérés.</summary>
               <label>UMons — Master en Sciences — Sciences informatiques (en alternance) à finalité spécialisée professionnelle (120 ECTS) — oct. 2022 – sept. 2026 — horaire décalé</label>
               <schedule>evening</schedule>
-              <left>76.06%</left>
-              <width>22.54%</width>
+              <left>75.7%</left>
+              <width>22.43%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -4549,8 +4549,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>oct. 2022 – sept. 2023</period>
               <label>22-23 — Bloc complémentaire — oct. 2022 – sept. 2023 — horaire décalé</label>
               <schedule>evening</schedule>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4566,8 +4566,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>sept. 2023 – sept. 2024</period>
               <label>23-24 — Bloc complémentaire — sept. 2023 – sept. 2024 — horaire décalé</label>
               <schedule>evening</schedule>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4583,8 +4583,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>sept. 2024 – sept. 2025</period>
               <label>24-25 — Master 1 — sept. 2024 – sept. 2025 — horaire décalé</label>
               <schedule>evening</schedule>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4600,8 +4600,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>sept. 2025 – sept. 2026</period>
               <label>25-26 — Master 2 — sept. 2025 – sept. 2026 — horaire décalé</label>
               <schedule>evening</schedule>
-              <left>92.96%</left>
-              <width>5.64%</width>
+              <left>92.52%</left>
+              <width>5.61%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4616,8 +4616,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>sql relationalalgebra normalization indexing nosql bigdata</uses>
               <period>oct. 2022 – sept. 2023</period>
               <label>Bases de données I — oct. 2022 – sept. 2023</label>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4631,8 +4631,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>algorithms datastructures complexity trees</uses>
               <period>oct. 2022 – sept. 2023</period>
               <label>Algorithmique — oct. 2022 – sept. 2023</label>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4646,8 +4646,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>java uml designpatterns unittesting mocktesting bdd</uses>
               <period>oct. 2022 – sept. 2023</period>
               <label>Modélisation logicielle — oct. 2022 – sept. 2023</label>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4661,8 +4661,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>graphtheory combinatorics complexity propositionallogic predicatelogic</uses>
               <period>oct. 2022 – sept. 2023</period>
               <label>Mathématique — oct. 2022 – sept. 2023</label>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4676,8 +4676,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>english</uses>
               <period>sept. 2023 – sept. 2024</period>
               <label>Anglais I — sept. 2023 – sept. 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4691,8 +4691,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>scientificwriting literaturereview</uses>
               <period>sept. 2023 – sept. 2024</period>
               <label>Lecture et rédaction scientifique — sept. 2023 – sept. 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4706,8 +4706,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>hrm</uses>
               <period>sept. 2023 – sept. 2024</period>
               <label>Stratégie et politiques en ressources humaines — sept. 2023 – sept. 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4721,8 +4721,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>tcp-ip http dns ospf bgp ethernet</uses>
               <period>sept. 2023 – sept. 2024</period>
               <label>Réseaux — sept. 2023 – sept. 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4736,8 +4736,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>processes semaphores synchronization memorymanagement filesystems scheduling</uses>
               <period>sept. 2023 – sept. 2024</period>
               <label>Systèmes d'exploitation — sept. 2023 – sept. 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4751,8 +4751,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>english</uses>
               <period>sept. 2024 – sept. 2025</period>
               <label>Anglais II — sept. 2024 – sept. 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4766,8 +4766,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>xml xslt xquery xpath basex datamining weka</uses>
               <period>sept. 2024 – sept. 2025</period>
               <label>Bases de données II — sept. 2024 – sept. 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4781,8 +4781,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>agile scrum softwareengineering</uses>
               <period>sept. 2024 – sept. 2025</period>
               <label>Ingénierie de logiciels et gestion de projets — sept. 2024 – sept. 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4796,8 +4796,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>searchalgorithms metaheuristics firstorderlogic supervisedlearning</uses>
               <period>sept. 2024 – sept. 2025</period>
               <label>Intelligence artificielle — sept. 2024 – sept. 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4811,8 +4811,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>operationsresearch linearprogramming integerprogramming duality</uses>
               <period>sept. 2024 – sept. 2025</period>
               <label>Recherche opérationnelle et applications — sept. 2024 – sept. 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4826,8 +4826,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>avltrees btrees hashtables sorting complexity</uses>
               <period>sept. 2024 – sept. 2025</period>
               <label>Structures de données — sept. 2024 – sept. 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>7</row>
               <part>true</part>
             </bar>
@@ -4841,8 +4841,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>techwatch</uses>
               <period>sept. 2025 – sept. 2026</period>
               <label>Séminaires d'informatique en veille technologique — sept. 2025 – sept. 2026</label>
-              <left>92.96%</left>
-              <width>5.64%</width>
+              <left>92.52%</left>
+              <width>5.61%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4856,8 +4856,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>cryptography unix networksecurity applicationsecurity</uses>
               <period>sept. 2025 – sept. 2026</period>
               <label>Cryptographie et sécurité des systèmes informatiques — sept. 2025 – sept. 2026</label>
-              <left>92.96%</left>
-              <width>5.64%</width>
+              <left>92.52%</left>
+              <width>5.61%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4871,8 +4871,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <uses>intellectualproperty dataprotection gdpr</uses>
               <period>sept. 2025 – sept. 2026</period>
               <label>Éthique et droit de l'informatique — sept. 2025 – sept. 2026</label>
-              <left>92.96%</left>
-              <width>5.64%</width>
+              <left>92.52%</left>
+              <width>5.61%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4887,8 +4887,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>nov. 2023 – sept. 2026</period>
               <summary>Délégué étudiant élu de la promotion en sciences informatiques à l'UMons.</summary>
               <label>Délégué étudiant — UMons — nov. 2023 – sept. 2026</label>
-              <left>82.59%</left>
-              <width>16.01%</width>
+              <left>82.2%</left>
+              <width>15.93%</width>
               <row>8</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -4904,8 +4904,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>nov. 2023 – sept. 2026</period>
               <summary>Buddy du programme TandeMons, au soutien des nouveaux étudiants de l'UMons.</summary>
               <label>Buddy TandeMons — UMons — nov. 2023 – sept. 2026</label>
-              <left>82.59%</left>
-              <width>16.01%</width>
+              <left>82.2%</left>
+              <width>15.93%</width>
               <row>9</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -4924,8 +4924,8 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <summary>Mémoire de master à l'UMONS — la R&amp;D du moteur de planification d'Acteble.</summary>
               <skills>Python · Rust · LaTeX · MiniZinc · ORTools</skills>
               <label>Mémoire de master — Mémoire · Auteur — UMONS — nov. 2025 – sept. 2026</label>
-              <left>93.91%</left>
-              <width>4.69%</width>
+              <left>93.46%</left>
+              <width>4.66%</width>
               <row>10</row>
               <printRow>4</printRow>
               <foldRow>4</foldRow>
@@ -4940,7 +4940,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
           <foldRows>3</foldRows>
           <groups>
             <group>
-              <left>84.06%</left>
+              <left>83.65%</left>
               <width>0.48%</width>
               <employer>false</employer>
               <row>0</row>
@@ -4960,7 +4960,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>mai 2022 – mai 2022</period>
               <summary>Course sur route de 20 km dans les rues de Bruxelles.</summary>
               <label>20 km de Bruxelles 2022 — mai 2022 – mai 2022</label>
-              <left>73.43%</left>
+              <left>73.08%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -4975,7 +4975,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>mars 2023 – mars 2023</period>
               <summary>OnlyTogether — solution assurant que les utilisateurs vulnérables soient toujours accompagnés.</summary>
               <label>Hackathon Citizens of Wallonia 2023 — Citizens of Wallonia — mars 2023 – mars 2023</label>
-              <left>78.26%</left>
+              <left>77.88%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -4990,7 +4990,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>nov. 2023 – nov. 2023</period>
               <summary>Non-conférence pour software crafters, novembre 2023 : code katas, lightning talks et sessions en open space, au programme fixé par les participants.</summary>
               <label>SoCraTes BE 2023 — SoCraTes BE — nov. 2023 – nov. 2023</label>
-              <left>82.13%</left>
+              <left>81.73%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5005,7 +5005,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>nov. 2023 – nov. 2023</period>
               <summary>Conférence d'une journée de la communauté belge .NET et Visual Studio, à l'AP Hogeschool d'Anvers.</summary>
               <label>VisugXL 2023 — VISUG — Visual Studio User Group Belgium — nov. 2023 – nov. 2023</label>
-              <left>82.13%</left>
+              <left>81.73%</left>
               <width>0.48%</width>
               <row>1</row>
               <printRow>1</printRow>
@@ -5020,7 +5020,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>nov. 2023 – nov. 2023</period>
               <summary>Soirée à Malines : gestion centralisée des erreurs et de la validation avec le pattern Mediator, et nouveautés de .NET 8, ASP.NET 8 et EF 8.</summary>
               <label>Meetup VISUG — pattern Mediator et .NET 8 — VISUG — Visual Studio User Group Belgium — nov. 2023 – nov. 2023</label>
-              <left>82.13%</left>
+              <left>81.73%</left>
               <width>0.48%</width>
               <row>2</row>
               <printRow>2</printRow>
@@ -5035,7 +5035,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>mars 2024 – mars 2024</period>
               <summary>EduCraft — solution permettant à chacun de tracer son propre parcours personnalisé d'acquisition de compétences.</summary>
               <label>Hackathon Citizens of Wallonia 2024 — Citizens of Wallonia — mars 2024 – mars 2024</label>
-              <left>84.06%</left>
+              <left>83.65%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5051,7 +5051,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <summary>Plateforme permettant à chacun d'acquérir de nouvelles compétences.</summary>
               <skills>PHP · API · UI/UX</skills>
               <label>EduCraft — mars 2024 – mars 2024</label>
-              <left>84.31%</left>
+              <left>83.9%</left>
               <width>0.02%</width>
               <row>1</row>
               <printRow>1</printRow>
@@ -5065,7 +5065,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>mai 2024 – mai 2024</period>
               <summary>Course sur route de 20 km dans les rues de Bruxelles.</summary>
               <label>20 km de Bruxelles 2024 — mai 2024 – mai 2024</label>
-              <left>85.02%</left>
+              <left>84.62%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5079,7 +5079,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>mars 2025 – mars 2025</period>
               <summary>Course de 20 km entre l'abbaye de Maredsous et Dinant.</summary>
               <label>20 km Maredsous–Dinant 2025 — mars 2025 – mars 2025</label>
-              <left>89.86%</left>
+              <left>89.42%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5093,7 +5093,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>mai 2025 – mai 2025</period>
               <summary>Course sur route de 20 km dans les rues de Bruxelles.</summary>
               <label>20 km de Bruxelles 2025 — mai 2025 – mai 2025</label>
-              <left>90.82%</left>
+              <left>90.38%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5107,7 +5107,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <period>mars 2026 – mars 2026</period>
               <summary>Course de 20 km entre l'abbaye de Maredsous et Dinant.</summary>
               <label>20 km Maredsous–Dinant 2026 — mars 2026 – mars 2026</label>
-              <left>95.65%</left>
+              <left>95.19%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5138,7 +5138,7 @@ Il est aussi extrêmement opérationnel, n'hésitant jamais à se retrousser les
 
 En résumé, si vous cherchez quelqu'un qui apporte enthousiasme, intelligence et une touche d'humour à chaque tâche, Baptiste est votre personne. Travailler avec lui n'était pas seulement productif, c'était véritablement agréable. — (traduit depuis l'anglais)</summary>
               <label>Tino Schuerewegen, développeur logiciel chez Xtrada — Xtrada — sept. 2024 – sept. 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5154,7 +5154,7 @@ En résumé, si vous cherchez quelqu'un qui apporte enthousiasme, intelligence e
               <period>sept. 2024 – sept. 2024</period>
               <summary>Bien que nous n'ayons pas travaillé directement ensemble, j'ai toujours eu une très belle connexion avec Baptiste. Dans un mélange d'anglais, de néerlandais et de français, nous partagions souvent des conversations agréables. Son enthousiasme et son énergie sont vraiment contagieux, et il sait créer une ambiance agréable et informelle dans chaque interaction. Baptiste est quelqu'un qui apporte une dynamique positive. — (traduit depuis le néerlandais)</summary>
               <label>Emiel Van Gysegem, marketing et opérations chez Xtra Groep — Xtrada — sept. 2024 – sept. 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>1</row>
               <printRow>1</printRow>
@@ -5170,7 +5170,7 @@ En résumé, si vous cherchez quelqu'un qui apporte enthousiasme, intelligence e
               <period>sept. 2024 – sept. 2024</period>
               <summary>Baptiste est un développeur full-stack animé d'une détermination inébranlable. Cet état d'esprit imprègne chaque aspect de sa carrière. Il a travaillé dans des domaines variés, ce qui lui permet de s'adapter rapidement à toute situation. Ces rôles ont aiguisé à la fois ses compétences techniques et interpersonnelles, faisant de lui un collaborateur polyvalent qui a un impact significatif sur chaque projet qu'il rejoint. Animé par un désir constant d'apprendre, il met continuellement à jour ses connaissances via un master en informatique. Ce parcours d'apprentissage continu fait de lui un professionnel IT bien équilibré dans le domaine de l'informatique. — (traduit depuis l'anglais)</summary>
               <label>Steven Claus, DAF chez Xtra Groep — Xtrada — sept. 2024 – sept. 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>2</row>
               <printRow>2</printRow>
@@ -5186,7 +5186,7 @@ En résumé, si vous cherchez quelqu'un qui apporte enthousiasme, intelligence e
               <period>sept. 2024 – sept. 2024</period>
               <summary>En plus d'être développeur logiciel, Baptiste aime s'investir dans l'analyse de données et est un expert dans l'utilisation de ChatGPT. Il aime apprendre de nouvelles choses et le fait rapidement. Il est très enthousiaste dans ses interactions et toujours prêt à offrir un mot aimable ou un conseil. — (traduit depuis le néerlandais)</summary>
               <label>Tjörven Janssens, développeur logiciel chez Xtrada — Xtrada — sept. 2024 – sept. 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>3</row>
               <printRow>3</printRow>
@@ -5202,7 +5202,7 @@ En résumé, si vous cherchez quelqu'un qui apporte enthousiasme, intelligence e
               <period>sept. 2024 – sept. 2024</period>
               <summary>Baptiste est un développeur formidable et dévoué, désireux de continuer à apprendre de nouvelles technologies et d'élever ses compétences. Vous seriez impressionnés non seulement par ses connaissances mais aussi par son enthousiasme chaleureux et ouvert. Baptiste, tu vas accomplir de grandes choses dans ta vie, garde ton esprit vibrant ✊ — (traduit depuis l'anglais)</summary>
               <label>Michael Culot, directeur commercial chez Xtrada — Xtrada — sept. 2024 – sept. 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>4</row>
               <printRow>4</printRow>
@@ -5224,7 +5224,7 @@ Ce qui ressort le plus, c'est sa capacité à transformer les défis en opportun
 
 Si vous cherchez quelqu'un qui non seulement fournit des résultats exceptionnels mais aussi inspire tout son entourage, je recommande Baptiste sans réserve. C'est un développeur fantastique, un excellent coéquipier, et quelqu'un dont j'ai eu la chance d'apprendre. — (traduit depuis l'anglais)</summary>
               <label>Waseem Virk, dév Flutter chez Emvi.ai — Emvi.ai — juin 2025 – juin 2025</label>
-              <left>91.3%</left>
+              <left>90.87%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>

@@ -1,4 +1,4 @@
-"""Smoke test: verify the parser accepts a minimal .grosjean document."""
+"""Smoke test: verify the parser accepts a minimal .resume document."""
 
 from pathlib import Path
 import sys

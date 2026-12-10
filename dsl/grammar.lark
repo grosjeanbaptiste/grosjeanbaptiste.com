@@ -1,4 +1,4 @@
-// Grammar for the ".grosjean" resume DSL.
+// Grammar for the ".resume" resume DSL.
 //
 // Design principles:
 //   * Every construct is a named or unnamed block: `Name { ... }` /

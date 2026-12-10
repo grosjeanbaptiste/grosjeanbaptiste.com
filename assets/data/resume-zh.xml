@@ -352,7 +352,7 @@
     <tel>+32496289705</tel>
     <timeline>
       <title>时间线</title>
-      <months>207</months>
+      <months>208</months>
       <legend>
         <evening>夜间课程</evening>
       </legend>
@@ -2338,71 +2338,71 @@
       <ticks>
         <tick>
           <label>2010</label>
-          <left>1.93%</left>
+          <left>1.92%</left>
         </tick>
         <tick>
           <label>2011</label>
-          <left>7.73%</left>
+          <left>7.69%</left>
         </tick>
         <tick>
           <label>2012</label>
-          <left>13.53%</left>
+          <left>13.46%</left>
         </tick>
         <tick>
           <label>2013</label>
-          <left>19.32%</left>
+          <left>19.23%</left>
         </tick>
         <tick>
           <label>2014</label>
-          <left>25.12%</left>
+          <left>25%</left>
         </tick>
         <tick>
           <label>2015</label>
-          <left>30.92%</left>
+          <left>30.77%</left>
         </tick>
         <tick>
           <label>2016</label>
-          <left>36.71%</left>
+          <left>36.54%</left>
         </tick>
         <tick>
           <label>2017</label>
-          <left>42.51%</left>
+          <left>42.31%</left>
         </tick>
         <tick>
           <label>2018</label>
-          <left>48.31%</left>
+          <left>48.08%</left>
         </tick>
         <tick>
           <label>2019</label>
-          <left>54.11%</left>
+          <left>53.85%</left>
         </tick>
         <tick>
           <label>2020</label>
-          <left>59.9%</left>
+          <left>59.62%</left>
         </tick>
         <tick>
           <label>2021</label>
-          <left>65.7%</left>
+          <left>65.38%</left>
         </tick>
         <tick>
           <label>2022</label>
-          <left>71.5%</left>
+          <left>71.15%</left>
         </tick>
         <tick>
           <label>2023</label>
-          <left>77.29%</left>
+          <left>76.92%</left>
         </tick>
         <tick>
           <label>2024</label>
-          <left>83.09%</left>
+          <left>82.69%</left>
         </tick>
         <tick>
           <label>2025</label>
-          <left>88.89%</left>
+          <left>88.46%</left>
         </tick>
         <tick>
           <label>2026</label>
-          <left>94.69%</left>
+          <left>94.23%</left>
         </tick>
       </ticks>
       <lanes>
@@ -2414,8 +2414,8 @@
           <foldRows>15</foldRows>
           <groups>
             <group>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2425,8 +2425,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>76.81%</left>
-              <width>3.37%</width>
+              <left>76.44%</left>
+              <width>3.35%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2436,8 +2436,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>81.16%</left>
-              <width>1.92%</width>
+              <left>80.77%</left>
+              <width>1.91%</width>
               <employer>false</employer>
               <row>1</row>
               <rows>2</rows>
@@ -2447,8 +2447,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>83.09%</left>
-              <width>3.48%</width>
+              <left>82.69%</left>
+              <width>3.46%</width>
               <employer>false</employer>
               <row>1</row>
               <rows>2</rows>
@@ -2458,8 +2458,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>84.06%</left>
-              <width>3.24%</width>
+              <left>83.65%</left>
+              <width>3.22%</width>
               <employer>false</employer>
               <row>3</row>
               <rows>2</rows>
@@ -2469,8 +2469,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>87.44%</left>
-              <width>4.33%</width>
+              <left>87.02%</left>
+              <width>4.31%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2480,8 +2480,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>88.41%</left>
-              <width>3.37%</width>
+              <left>87.98%</left>
+              <width>3.35%</width>
               <employer>false</employer>
               <row>2</row>
               <rows>2</rows>
@@ -2491,8 +2491,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>91.79%</left>
-              <width>8.21%</width>
+              <left>91.35%</left>
+              <width>8.65%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>39</rows>
@@ -2502,8 +2502,8 @@
               <foldRows>12</foldRows>
             </group>
             <group>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <employer>false</employer>
               <row>39</row>
               <rows>3</rows>
@@ -2513,8 +2513,8 @@
               <foldRows>3</foldRows>
             </group>
             <group>
-              <left>46.38%</left>
-              <width>0.47%</width>
+              <left>46.15%</left>
+              <width>0.46%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>1</rows>
@@ -2524,8 +2524,8 @@
               <foldRows>1</foldRows>
             </group>
             <group>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2535,7 +2535,7 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>72.92%</left>
+              <left>72.57%</left>
               <width>0.02%</width>
               <employer>true</employer>
               <row>2</row>
@@ -2546,8 +2546,8 @@
               <foldRows>1</foldRows>
             </group>
             <group>
-              <left>72.95%</left>
-              <width>0.47%</width>
+              <left>72.6%</left>
+              <width>0.46%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>1</rows>
@@ -2557,8 +2557,8 @@
               <foldRows>1</foldRows>
             </group>
             <group>
-              <left>76.81%</left>
-              <width>3.37%</width>
+              <left>76.44%</left>
+              <width>3.35%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>2</rows>
@@ -2568,8 +2568,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>80.99%</left>
-              <width>6.31%</width>
+              <left>80.6%</left>
+              <width>6.28%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>5</rows>
@@ -2579,8 +2579,8 @@
               <foldRows>5</foldRows>
             </group>
             <group>
-              <left>87.44%</left>
-              <width>4.33%</width>
+              <left>87.02%</left>
+              <width>4.31%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>4</rows>
@@ -2590,8 +2590,8 @@
               <foldRows>4</foldRows>
             </group>
             <group>
-              <left>91.79%</left>
-              <width>8.21%</width>
+              <left>91.35%</left>
+              <width>8.65%</width>
               <employer>true</employer>
               <row>0</row>
               <rows>39</rows>
@@ -2601,8 +2601,8 @@
               <foldRows>12</foldRows>
             </group>
             <group>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <employer>true</employer>
               <row>39</row>
               <rows>3</rows>
@@ -2624,8 +2624,8 @@
               <period>9月 2017 – 9月 2017</period>
               <summary>在快餐店 Quick 做学生工。</summary>
               <label>Quick Restaurant — 学生工 — 9月 2017 – 9月 2017</label>
-              <left>46.38%</left>
-              <width>0.47%</width>
+              <left>46.15%</left>
+              <width>0.46%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2642,8 +2642,8 @@
               <period>11月 2021 – 3月 2022</period>
               <summary>使用 .NET 和 Flutter 开发 WebMenu，一款面向餐饮业的二维码收银系统。</summary>
               <label>RESTOMAX — 全栈 Web 开发实习生 — 11月 2021 – 3月 2022</label>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2660,8 +2660,8 @@
               <summary>基于二维码的酒店、餐厅、咖啡馆 (HoReCa) 收银机。</summary>
               <skills>.NET · Flutter · SQL Server · QRCode</skills>
               <label>WebMenu — 11月 2021 – 3月 2022</label>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2677,7 +2677,7 @@
               <period>3月 2022 – 3月 2022</period>
               <summary>在 Les Auberges de Jeunesse 做学生工。</summary>
               <label>Les Auberges de Jeunesse - Wallonie &amp; Bruxelles — 学生工 — 3月 2022 – 3月 2022</label>
-              <left>72.92%</left>
+              <left>72.57%</left>
               <width>0.02%</width>
               <row>2</row>
               <printRow>2</printRow>
@@ -2694,8 +2694,8 @@
               <period>4月 2022 – 4月 2022</period>
               <summary>在 EDITx 担任全栈 Web 开发实习生。</summary>
               <label>EDITx: IT Challenges, IT Jobs, Education in IT for X — 全栈 Web 开发实习生 — 4月 2022 – 4月 2022</label>
-              <left>72.95%</left>
-              <width>0.47%</width>
+              <left>72.6%</left>
+              <width>0.46%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2714,8 +2714,8 @@
 扩展期间，我们接受了 Microsoft 工具 (SSIS 等) 的商业智能和 ETL 流程 (数据仓库) 的介绍。
 培训涵盖了 SQL Server、Node.js、Express.js、React 和 Angular，从数据库开发到用户界面和后端。</summary>
               <label>Technofutur TIC — 全栈 Web 开发实习生 — 12月 2022 – 6月 2023</label>
-              <left>76.81%</left>
-              <width>3.37%</width>
+              <left>76.44%</left>
+              <width>3.35%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2734,8 +2734,8 @@
               <summary>学生教育管理工具。不再维护；数据库和身份验证不可用。</summary>
               <skills>Angular · JavaScript · TypeScript · Express.js · API</skills>
               <label>MyWay — Web 应用 · 创始人 — Freelance — 1月 2023 – 6月 2023</label>
-              <left>77.29%</left>
-              <width>2.88%</width>
+              <left>76.92%</left>
+              <width>2.87%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2752,8 +2752,8 @@
               <period>8月 2023 – 9月 2024</period>
               <summary>在 .NET 技术栈中遵循领域驱动设计和整洁代码原则进行软件现代化。在 .NET 解决方案中实施 Azure AI 服务。</summary>
               <label>Xtrada — 软件工艺师 — 8月 2023 – 9月 2024</label>
-              <left>80.99%</left>
-              <width>6.31%</width>
+              <left>80.6%</left>
+              <width>6.28%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2770,8 +2770,8 @@
               <period>9月 2023 – 12月 2023</period>
               <summary>使用 .NET / Blazor 按照领域驱动设计和整洁代码原则开发 Web 应用。</summary>
               <label>Xtrada — .NET/Blazor 软件工艺师 — 9月 2023 – 12月 2023</label>
-              <left>81.16%</left>
-              <width>1.92%</width>
+              <left>80.77%</left>
+              <width>1.91%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2788,8 +2788,8 @@
               <summary>体育俱乐部和联合会的调查管理器。</summary>
               <skills>.NET · C# · Blazor · EntityFramework · xUnit</skills>
               <label>Kwalitijd — 9月 2023 – 12月 2023</label>
-              <left>81.16%</left>
-              <width>1.92%</width>
+              <left>80.77%</left>
+              <width>1.91%</width>
               <row>2</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -2806,8 +2806,8 @@
               <period>1月 2024 – 8月 2024</period>
               <summary>使用 .NET、React 和 Azure 开发 VhAuctions，一款面向拍卖的车队管理工具。</summary>
               <label>Xtrada — .NET/React 软件工艺师 — 1月 2024 – 8月 2024</label>
-              <left>83.09%</left>
-              <width>3.48%</width>
+              <left>82.69%</left>
+              <width>3.46%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2824,7 +2824,7 @@
               <summary>拍卖车队管理器。</summary>
               <skills>.NET · C# · EntityFramework · React · TypeScript</skills>
               <label>VhAuctions — 1月 2024 – 2月 2024</label>
-              <left>83.09%</left>
+              <left>82.69%</left>
               <width>0.93%</width>
               <row>2</row>
               <printRow>2</printRow>
@@ -2842,8 +2842,8 @@
               <period>3月 2024 – 9月 2024</period>
               <summary>使用 Python 库 (SpaCy 等) 通过 NER 模型训练从文本中提取命名实体，并在 .NET 中实现。模型召回率：87%。</summary>
               <label>Xtrada — 数据科学家 — 3月 2024 – 9月 2024</label>
-              <left>84.06%</left>
-              <width>3.24%</width>
+              <left>83.65%</left>
+              <width>3.22%</width>
               <row>3</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -2860,8 +2860,8 @@
               <summary>用于从音频转录中提取库存项目的命名实体识别机器学习模型。</summary>
               <skills>Python · SpaCy · Pandas · NumPy · .NET</skills>
               <label>VhAuctions NER Inventory Model — 3月 2024 – 8月 2024</label>
-              <left>84.06%</left>
-              <width>2.51%</width>
+              <left>83.65%</left>
+              <width>2.5%</width>
               <row>4</row>
               <printRow>4</printRow>
               <foldRow>4</foldRow>
@@ -2878,8 +2878,8 @@
               <period>10月 2024 – 6月 2025</period>
               <summary>构建面部识别管道 (DeepFace / Serengil，检测与识别) 以及为 LLM 生成的照片描述提供情感分析栈。</summary>
               <label>Emvi.ai — AI 软件工艺师 — 10月 2024 – 6月 2025</label>
-              <left>87.44%</left>
-              <width>4.33%</width>
+              <left>87.02%</left>
+              <width>4.31%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2897,8 +2897,8 @@
               <summary>为认知障碍患者设计的追忆应用。</summary>
               <skills>Python · FastAPI · OpenAI · Whisper · DeepFace</skills>
               <label>Remi — 人工智能应用 — 10月 2024 – 6月 2025</label>
-              <left>87.44%</left>
-              <width>4.33%</width>
+              <left>87.02%</left>
+              <width>4.31%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2915,8 +2915,8 @@
               <period>12月 2024 – 6月 2025</period>
               <summary>从技术设计到交付主导开发：OCR 管道、代码扫描以及为视障人士适配的 Valhalla 路线规划系统。</summary>
               <label>Emvi.ai — AI 软件工艺负责人 — 12月 2024 – 6月 2025</label>
-              <left>88.41%</left>
-              <width>3.37%</width>
+              <left>87.98%</left>
+              <width>3.35%</width>
               <row>2</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -2934,8 +2934,8 @@
               <summary>为视障人士提供的 AI 驱动视觉助手。</summary>
               <skills>Flutter · Firebase · OpenAI · Valhalla · AI</skills>
               <label>Emvi App — 移动应用 — 12月 2024 – 6月 2025</label>
-              <left>88.41%</left>
-              <width>3.37%</width>
+              <left>87.98%</left>
+              <width>3.35%</width>
               <row>3</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -2952,8 +2952,8 @@
               <period>7月 2025 – 至今</period>
               <summary>唯一的创始人、架构师和开发者。Rust 后端 + Flutter 移动端。研发层同时作为蒙斯大学 (UMons) 计算机科学硕士论文的研究内容。</summary>
               <label>Acteble — 创始人 — 7月 2025 – 至今</label>
-              <left>91.79%</left>
-              <width>8.21%</width>
+              <left>91.35%</left>
+              <width>8.65%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -2971,8 +2971,8 @@
               <summary>基于地理位置的社交平台，把人们聚集到共同的活动周围：Rust 后端、离线优先的 Flutter 应用和 React 网站。</summary>
               <skills>Rust · Tokio · Axum · Tonic · gRPC</skills>
               <label>Acteble — 平台 · 创始人 — 4月 2025 – 至今</label>
-              <left>91.79%</left>
-              <width>8.21%</width>
+              <left>91.35%</left>
+              <width>8.65%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -2991,8 +2991,8 @@
               <summary>UMONS 硕士论文——Acteble 规划引擎的研发。</summary>
               <skills>Python · Rust · LaTeX · MiniZinc · ORTools</skills>
               <label>Mémoire de master — 硕士论文 · 作者 — UMONS — 11月 2025 – 9月 2026</label>
-              <left>93.91%</left>
-              <width>4.69%</width>
+              <left>93.46%</left>
+              <width>4.66%</width>
               <row>2</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -3010,8 +3010,8 @@
               <summary>多运动数据库与预测建模平台，通过集成评分策略评估各联赛和锦标赛的比赛结果。</summary>
               <skills>Python · Pandas · NumPy · SciPy · DuckDB</skills>
               <label>Actrack — 预测引擎 · 作者 — 6月 2026 – 至今</label>
-              <left>97.54%</left>
-              <width>2.46%</width>
+              <left>97.07%</left>
+              <width>2.93%</width>
               <row>3</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -3029,8 +3029,8 @@
               <summary>类 shell CLI，通过纯符号 AI（无 LLM）以受控英语查询。</summary>
               <skills>Rust · Prolog · LinkGrammar · SymbolicAI · NLP</skills>
               <label>Baba — 命令行工具 · 作者 — 7月 2026 – 至今</label>
-              <left>97.6%</left>
-              <width>2.4%</width>
+              <left>97.13%</left>
+              <width>2.87%</width>
               <row>4</row>
               <printRow>4</printRow>
               <foldRow>4</foldRow>
@@ -3048,8 +3048,8 @@
               <summary>面向六种语言的间隔重复词汇训练器，每个词都配有在各语言间对齐的例句。</summary>
               <skills>Rust · Dioxus · Ratatui · SQLite · iOS</skills>
               <label>LL — 应用 · 作者 — 7月 2026 – 至今</label>
-              <left>97.62%</left>
-              <width>2.38%</width>
+              <left>97.15%</left>
+              <width>2.85%</width>
               <row>5</row>
               <printRow>5</printRow>
               <foldRow>5</foldRow>
@@ -3067,8 +3067,8 @@
               <summary>纯算法的 Rust 框架：在 BEIR 上评测可互换的 RAG 管道组件，并将实测最佳配置作为带引用来源的问答 CLI 交付。</summary>
               <skills>Rust · RAG · InformationRetrieval · LearningToRank · BEIR</skills>
               <label>KAG — 框架 · 作者 — 7月 2026 – 至今</label>
-              <left>97.65%</left>
-              <width>2.35%</width>
+              <left>97.18%</left>
+              <width>2.82%</width>
               <row>6</row>
               <printRow>6</printRow>
               <foldRow>6</foldRow>
@@ -3086,8 +3086,8 @@
               <summary>精选的外部数据源、书籍和软件包索引，通过公开的只读 API 提供。</summary>
               <skills>Rust · CloudflareWorkers · WebAssembly · DurableObjects · TOML</skills>
               <label>Actindexer — API · 作者 — 10月 2026 – 至今</label>
-              <left>99.11%</left>
-              <width>0.89%</width>
+              <left>98.64%</left>
+              <width>1.36%</width>
               <row>2</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -3105,8 +3105,8 @@
               <summary>AI 辅助的三维机械设计平台，编排开源的几何、网格划分与仿真引擎。</summary>
               <skills>Rust · Python · OpenCASCADE · Manifold · build123d</skills>
               <label>ActConverge — 平台 · 作者 — 10月 2026 – 至今</label>
-              <left>99.33%</left>
-              <width>0.67%</width>
+              <left>98.85%</left>
+              <width>1.15%</width>
               <row>7</row>
               <printRow>7</printRow>
               <foldRow>7</foldRow>
@@ -3124,8 +3124,8 @@
               <summary>用于全球金融市场（股票、ETF、债券、外汇、加密货币、指数）的桌面应用与分析引擎，具备向量化分析存储与 TDD 六边形架构。</summary>
               <skills>Rust · Dioxus · DuckDB · SQLite · Parquet</skills>
               <label>Actif — 桌面应用 · 作者 — 10月 2026 – 至今</label>
-              <left>99.49%</left>
-              <width>0.51%</width>
+              <left>99.01%</left>
+              <width>0.99%</width>
               <row>8</row>
               <printRow>8</printRow>
               <foldRow>8</foldRow>
@@ -3143,8 +3143,8 @@
               <summary>用于全服务器和云管理的通用编排器（DNS 区域、TLS Let's Encrypt 证书、WireGuard VPN、OpenTofu、Ansible），带有驱动 Biorcrux UI 的响应式 REST API。</summary>
               <skills>Rust · Axum · OpenTofu · Ansible · WireGuard</skills>
               <label>Actserve — 编排器 · 作者 — 11月 2026 – 至今</label>
-              <left>99.52%</left>
-              <width>0.48%</width>
+              <left>99.04%</left>
+              <width>0.96%</width>
               <row>9</row>
               <printRow>9</printRow>
               <foldRow>9</foldRow>
@@ -3162,8 +3162,8 @@
               <summary>围绕 Acteble 构建的小型开放项目家族：库、命令行工具、引擎和知识库，各自只做一件事——就像平台的微服务。</summary>
               <skills>Rust · OpenSource</skills>
               <label>OpenActe — 项目家族 · 作者 — 11月 2026 – 至今</label>
-              <left>99.53%</left>
-              <width>0.47%</width>
+              <left>99.05%</left>
+              <width>0.95%</width>
               <row>10</row>
               <printRow>10</printRow>
               <foldRow>10</foldRow>
@@ -3181,8 +3181,8 @@
               <summary>工程学习库：LaTeX 题解中的每个数字和表达式都由计算生成，无一手工输入。</summary>
               <skills>Python · SymPy · NumPy · SciPy · LaTeX</skills>
               <label>Polytech — 库 · 作者 — 11月 2026 – 至今</label>
-              <left>99.53%</left>
-              <width>0.47%</width>
+              <left>99.05%</left>
+              <width>0.95%</width>
               <row>11</row>
               <printRow>11</printRow>
               <foldRow>11</foldRow>
@@ -3200,8 +3200,8 @@
               <summary>模块化系统监控器与诊断套件（进程、内存、存储卷、网络遥测、电源），驱动命令行与 Dioxus 桌面界面。</summary>
               <skills>Rust · Dioxus · SystemsProgramming · Telemetry · CLI</skills>
               <label>Actos — 监控器 · 作者 — 11月 2026 – 至今</label>
-              <left>99.53%</left>
-              <width>0.47%</width>
+              <left>99.05%</left>
+              <width>0.95%</width>
               <row>12</row>
               <printRow>12</printRow>
               <part>true</part>
@@ -3219,8 +3219,8 @@
               <summary>通用编目引擎与格式无关的文件元数据提取系统。</summary>
               <skills>Rust · FileEngine · Metadata · TDD</skills>
               <label>Actmorph — 引擎 · 作者 — 11月 2026 – 至今</label>
-              <left>99.58%</left>
-              <width>0.42%</width>
+              <left>99.1%</left>
+              <width>0.9%</width>
               <row>13</row>
               <printRow>13</printRow>
               <part>true</part>
@@ -3238,8 +3238,8 @@
               <summary>驱动代码托管平台工具（GitHub 的 gh、GitLab 的 glab）的 Rust 库，附带一个在所有引用处重命名仓库的命令。</summary>
               <skills>Rust · GitHub · GitLab · Automation · TDD</skills>
               <label>Actautoma — 库 · 作者 — 11月 2026 – 至今</label>
-              <left>99.65%</left>
-              <width>0.35%</width>
+              <left>99.17%</left>
+              <width>0.83%</width>
               <row>14</row>
               <printRow>14</printRow>
               <part>true</part>
@@ -3257,8 +3257,8 @@
               <summary>仅依据 Actindexer 和 KAG 回答“这个需求是否已有现成工具？”：不使用其他搜索引擎，也不用 LLM。</summary>
               <skills>Rust · InformationRetrieval · RAG · TDD</skills>
               <label>Actit — CLI · 作者 — 11月 2026 – 至今</label>
-              <left>99.65%</left>
-              <width>0.35%</width>
+              <left>99.17%</left>
+              <width>0.83%</width>
               <row>15</row>
               <printRow>15</printRow>
               <part>true</part>
@@ -3276,8 +3276,8 @@
               <summary>确定性的、离线优先的项目语义命名引擎。</summary>
               <skills>Rust · NLP · Naming · TDD</skills>
               <label>Actname — CLI · 作者 — 11月 2026 – 至今</label>
-              <left>99.65%</left>
-              <width>0.35%</width>
+              <left>99.17%</left>
+              <width>0.83%</width>
               <row>16</row>
               <printRow>16</printRow>
               <part>true</part>
@@ -3295,8 +3295,8 @@
               <summary>AI 编程代理的本地发现、会话清点和遥测。</summary>
               <skills>Rust · Agents · Observability · Telemetry · TDD</skills>
               <label>Actsessions — CLI · 作者 — 11月 2026 – 至今</label>
-              <left>99.66%</left>
-              <width>0.34%</width>
+              <left>99.18%</left>
+              <width>0.82%</width>
               <row>17</row>
               <printRow>17</printRow>
               <part>true</part>
@@ -3314,8 +3314,8 @@
               <summary>CLI 工具套件，用于语义命名、冲突检测以及 Git / GitHub 仓库的声明式脚手架生成。</summary>
               <skills>Rust · CLI · Git · GitHub · Scaffolding</skills>
               <label>Actrepo — CLI · 作者 — 11月 2026 – 至今</label>
-              <left>99.68%</left>
-              <width>0.32%</width>
+              <left>99.2%</left>
+              <width>0.8%</width>
               <row>18</row>
               <printRow>18</printRow>
               <part>true</part>
@@ -3333,8 +3333,8 @@
               <summary>AI 编程助手的实时配额跟踪与使用预测。</summary>
               <skills>Rust · CLI · Forecasting · Observability · TDD</skills>
               <label>Actusext — CLI · 作者 — 11月 2026 – 至今</label>
-              <left>99.68%</left>
-              <width>0.32%</width>
+              <left>99.2%</left>
+              <width>0.8%</width>
               <row>19</row>
               <printRow>19</printRow>
               <part>true</part>
@@ -3352,8 +3352,8 @@
               <summary>Acteble 生态系统多媒体与下载栈的编排器：以声明方式启动、停止和检查应用，并对其索引器的变化作出响应。</summary>
               <skills>Rust · Orchestration · Media · Automation</skills>
               <label>Actcast — 编排器 · 作者 — 11月 2026 – 至今</label>
-              <left>99.68%</left>
-              <width>0.32%</width>
+              <left>99.2%</left>
+              <width>0.8%</width>
               <row>20</row>
               <printRow>20</printRow>
               <part>true</part>
@@ -3371,8 +3371,8 @@
               <summary>大学课程材料、讲义和作业的聚合资源库，来源于 Moodle 平台和学术门户，配有精确的解答。</summary>
               <skills>Python · LaTeX · KnowledgeBase · Education · Solver</skills>
               <label>Corpus — 知识库 · 作者 — 11月 2026 – 至今</label>
-              <left>99.68%</left>
-              <width>0.32%</width>
+              <left>99.2%</left>
+              <width>0.8%</width>
               <row>21</row>
               <printRow>21</printRow>
               <part>true</part>
@@ -3390,8 +3390,8 @@
               <summary>模块化库，为多平台桌面应用程序提供声明式 UI 组件、持久化、图表绘制和国际化。</summary>
               <skills>Rust · Dioxus · UI · Desktop · i18n</skills>
               <label>Biorcrux — 库 · 作者 — 11月 2026 – 至今</label>
-              <left>99.69%</left>
-              <width>0.31%</width>
+              <left>99.21%</left>
+              <width>0.79%</width>
               <row>22</row>
               <printRow>22</printRow>
               <part>true</part>
@@ -3409,8 +3409,8 @@
               <summary>通用的计算包图，通过 Rust 类型系统在没有冗余的情况下连接各个科学学科。</summary>
               <skills>Rust · DAG · ScientificComputing · Mathematics · TypeSystem</skills>
               <label>Polymath — 库 · 作者 — 11月 2026 – 至今</label>
-              <left>99.73%</left>
-              <width>0.27%</width>
+              <left>99.25%</left>
+              <width>0.75%</width>
               <row>23</row>
               <printRow>23</printRow>
               <part>true</part>
@@ -3428,8 +3428,8 @@
               <summary>高等教育学术路径、先修依赖关系、课程轨迹和学位路径的全局图映射与可视化。</summary>
               <skills>Rust · KnowledgeGraph · GraphTheory · Education · Visualization</skills>
               <label>Actedu — 知识图谱 · 作者 — 11月 2026 – 至今</label>
-              <left>99.74%</left>
-              <width>0.26%</width>
+              <left>99.26%</left>
+              <width>0.74%</width>
               <row>24</row>
               <printRow>24</printRow>
               <part>true</part>
@@ -3447,8 +3447,8 @@
               <summary>智能体会话的任务调度器：根据任务（带依赖、优先级、截止时间和令牌成本的智能体工作单元）和会话生成计划，并说明哪些任务无法安排及原因。</summary>
               <skills>Rust · Scheduling · Agents · Optimization · TDD</skills>
               <label>Actempo — 库 · 作者 — 11月 2026 – 至今</label>
-              <left>99.76%</left>
-              <width>0.24%</width>
+              <left>99.28%</left>
+              <width>0.72%</width>
               <row>25</row>
               <printRow>25</printRow>
               <part>true</part>
@@ -3466,8 +3466,8 @@
               <summary>机器的机密、密钥和密码集中管理：每个机密都是一个 age 数据块，age 密钥存放在 macOS 钥匙串中，任何机密都不会出现在命令行上。</summary>
               <skills>Rust · Security · Age · Keychain · TDD</skills>
               <label>Actesskey — CLI · 作者 — 11月 2026 – 至今</label>
-              <left>99.76%</left>
-              <width>0.24%</width>
+              <left>99.28%</left>
+              <width>0.72%</width>
               <row>26</row>
               <printRow>26</printRow>
               <part>true</part>
@@ -3485,8 +3485,8 @@
               <summary>对清单中每个邮箱进行只读搜索，通过 IMAP 或已归档的 Maildir：不会标记已读、移动或删除任何邮件。</summary>
               <skills>Rust · IMAP · Email · TDD</skills>
               <label>Actmail — CLI · 作者 — 11月 2026 – 至今</label>
-              <left>99.76%</left>
-              <width>0.24%</width>
+              <left>99.28%</left>
+              <width>0.72%</width>
               <row>27</row>
               <printRow>27</printRow>
               <part>true</part>
@@ -3504,8 +3504,8 @@
               <summary>法律推理引擎，以比利时法律为先：从需求或案卷出发，找到适用的法条，推理其适用方式，并附引用作答。</summary>
               <skills>Rust · Law · RAG · InformationRetrieval · HexagonalArchitecture</skills>
               <label>Actart — 服务 · 作者 — 11月 2026 – 至今</label>
-              <left>99.77%</left>
-              <width>0.23%</width>
+              <left>99.29%</left>
+              <width>0.71%</width>
               <row>28</row>
               <printRow>28</printRow>
               <part>true</part>
@@ -3523,8 +3523,8 @@
               <summary>让通过 cargo 从本地仓库安装的二进制文件始终保持在其仓库的最新版本。</summary>
               <skills>Rust · Cargo · Automation · TDD</skills>
               <label>Actinstall — CLI · 作者 — 11月 2026 – 至今</label>
-              <left>99.77%</left>
-              <width>0.23%</width>
+              <left>99.29%</left>
+              <width>0.71%</width>
               <row>29</row>
               <printRow>29</printRow>
               <part>true</part>
@@ -3542,8 +3542,8 @@
               <summary>为每个仓库执行 CI/CD：运行各项检查（lint、测试、构建），将其分片并选择需要运行的内容。</summary>
               <skills>Rust · CI/CD · Automation · TDD</skills>
               <label>Actcdi — 库 · 作者 — 11月 2026 – 至今</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>30</row>
               <printRow>30</printRow>
               <part>true</part>
@@ -3561,8 +3561,8 @@
               <summary>在 iOS 模拟器、Android 设备或宿主机上运行或安装应用（Flutter、Dioxus，或任何带有 device-install 钩子的项目）。</summary>
               <skills>Rust · Flutter · Dioxus · iOS · Android</skills>
               <label>Actdevice — 库 · 作者 — 11月 2026 – 至今</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>31</row>
               <printRow>31</printRow>
               <part>true</part>
@@ -3580,8 +3580,8 @@
               <summary>以每个一行的形式显示编码智能体（Claude、Codex 以及有令牌预算的智能体）的使用限额，速度足以用于 shell 提示符。</summary>
               <skills>Rust · Agents · Observability · TDD</skills>
               <label>Actlimit — CLI · 作者 — 11月 2026 – 至今</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>32</row>
               <printRow>32</printRow>
               <part>true</part>
@@ -3599,8 +3599,8 @@
               <summary>管理作业队列（重型作业队列及其通道），与 Actempo 配对工作。</summary>
               <skills>Rust · Scheduling · Agents · TDD</skills>
               <label>Actqueue — CLI · 作者 — 11月 2026 – 至今</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>33</row>
               <printRow>33</printRow>
               <part>true</part>
@@ -3618,8 +3618,8 @@
               <summary>构建 LaTeX 项目：找到主文件并运行 pdflatex、biber 和 makeglossaries。</summary>
               <skills>Rust · LaTeX · Build · TDD</skills>
               <label>Acttex — CLI · 作者 — 11月 2026 – 至今</label>
-              <left>99.81%</left>
-              <width>0.19%</width>
+              <left>99.33%</left>
+              <width>0.67%</width>
               <row>34</row>
               <printRow>34</printRow>
               <part>true</part>
@@ -3637,8 +3637,8 @@
               <summary>用一个动词 build 把项目变成其产物；由调用方选择引擎（LaTeX、HTML 或打印为 PDF 的 Markdown）。</summary>
               <skills>Rust · LaTeX · Build · TDD</skills>
               <label>Actmake — 库 · 作者 — 11月 2026 – 至今</label>
-              <left>99.82%</left>
-              <width>0.18%</width>
+              <left>99.34%</left>
+              <width>0.66%</width>
               <row>35</row>
               <printRow>35</printRow>
               <part>true</part>
@@ -3656,8 +3656,8 @@
               <summary>与路径有关的一切：重写对已重命名仓库的引用、移动、修复 worktree 以及 cargo 安装记录。</summary>
               <skills>Rust · Git · Automation · TDD</skills>
               <label>Actpath — 库 · 作者 — 11月 2026 – 至今</label>
-              <left>99.82%</left>
-              <width>0.18%</width>
+              <left>99.34%</left>
+              <width>0.66%</width>
               <row>36</row>
               <printRow>36</printRow>
               <part>true</part>
@@ -3675,8 +3675,8 @@
               <summary>管理由机器、卷和服务器组成的设备群的配置，从 dotfiles 仓库中逐步拆分而来。</summary>
               <skills>Rust · Configuration · Stow · TDD</skills>
               <label>Actconf — CLI · 作者 — 11月 2026 – 至今</label>
-              <left>99.86%</left>
-              <width>0.14%</width>
+              <left>99.38%</left>
+              <width>0.62%</width>
               <row>37</row>
               <printRow>37</printRow>
               <part>true</part>
@@ -3694,8 +3694,8 @@
               <summary>SSH 客户端，其密钥和密码来自 Actesskey。</summary>
               <skills>Rust · SSH</skills>
               <label>Actessh — 库 · 作者 — 11月 2026 – 至今</label>
-              <left>99.86%</left>
-              <width>0.14%</width>
+              <left>99.38%</left>
+              <width>0.62%</width>
               <row>38</row>
               <printRow>38</printRow>
               <part>true</part>
@@ -3712,8 +3712,8 @@
               <period>11月 2025 – 6月 2026</period>
               <summary>为比利时联邦议会进行 AI 研究和工程。设计了一个内部平台，让工作人员可以搜索、探索和与议会档案对话。撰写了一个开源评估协议，比较参议院语料库上的检索策略，重点关注法语/荷兰语双语鲁棒性。</summary>
               <label>比利时参议院 — AI 研究员 — 11月 2025 – 6月 2026</label>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <row>39</row>
               <printRow>12</printRow>
               <foldRow>12</foldRow>
@@ -3731,8 +3731,8 @@
               <summary>比利时联邦议会的内部平台，用于搜索、探索并与议会档案对话。</summary>
               <skills>Python · Java · Spring Boot · RAG · AI</skills>
               <label>Synergy — 平台 · 作者 — 11月 2025 – 6月 2026</label>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <row>40</row>
               <printRow>13</printRow>
               <foldRow>13</foldRow>
@@ -3750,8 +3750,8 @@
               <summary>开源评估协议，比较比利时参议院语料库上的检索策略，重点关注法语/荷兰语双语鲁棒性。</summary>
               <skills>RAG · Python · Evaluation · Benchmark · OCR</skills>
               <label>fedrag-be — 研究 · 作者 — 11月 2025 – 6月 2026</label>
-              <left>93.75%</left>
-              <width>3.82%</width>
+              <left>93.3%</left>
+              <width>3.8%</width>
               <row>41</row>
               <printRow>14</printRow>
               <foldRow>14</foldRow>
@@ -3766,8 +3766,8 @@
           <foldRows>6</foldRows>
           <groups>
             <group>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>10</rows>
@@ -3777,8 +3777,8 @@
               <foldRows>2</foldRows>
             </group>
             <group>
-              <left>52.64%</left>
-              <width>23.42%</width>
+              <left>52.39%</left>
+              <width>23.31%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>13</rows>
@@ -3788,8 +3788,8 @@
               <foldRows>5</foldRows>
             </group>
             <group>
-              <left>76.06%</left>
-              <width>22.54%</width>
+              <left>75.7%</left>
+              <width>22.43%</width>
               <employer>false</employer>
               <row>0</row>
               <rows>11</rows>
@@ -3811,8 +3811,8 @@
               <period>9月 2009 – 6月 2012</period>
               <label>Lycée Mater Dei — 通识学习 — 拉丁语和希腊语 — 9月 2009 – 6月 2012</label>
               <schedule>day</schedule>
-              <left>0.47%</left>
-              <width>15.94%</width>
+              <left>0.46%</left>
+              <width>15.87%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -3828,8 +3828,8 @@
               <period>9月 2012 – 6月 2013</period>
               <label>Centre Scolaire Saint-Adrien - Val Duchesse — 技术过渡 — 科学，现代语言 — 9月 2012 – 6月 2013</label>
               <schedule>day</schedule>
-              <left>17.86%</left>
-              <width>4.35%</width>
+              <left>17.77%</left>
+              <width>4.33%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -3845,8 +3845,8 @@
               <period>9月 2013 – 6月 2015</period>
               <label>Centre Scolaire Saint-Adrien - Val Duchesse — C.E.S.S. — 通识学习 — 数学，现代语言 — 9月 2013 – 6月 2015</label>
               <schedule>day</schedule>
-              <left>23.66%</left>
-              <width>10.14%</width>
+              <left>23.54%</left>
+              <width>10.1%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -3862,8 +3862,8 @@
               <period>9月 2014 – 6月 2015</period>
               <label>UCLouvain - Université catholique de Louvain — 预科课程 — 医学和牙科 — 9月 2014 – 6月 2015</label>
               <schedule>day</schedule>
-              <left>29.45%</left>
-              <width>4.35%</width>
+              <left>29.31%</left>
+              <width>4.33%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -3879,8 +3879,8 @@
               <period>9月 2016 – 6月 2017</period>
               <label>Université Saint-Louis - Bruxelles — 政治学学士 — 综合方向 — 9月 2016 – 6月 2017</label>
               <schedule>day</schedule>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -3894,8 +3894,8 @@
               <period>9月 2016 – 6月 2017</period>
               <label>16-17 — 9月 2016 – 6月 2017</label>
               <schedule>day</schedule>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -3910,8 +3910,8 @@
               <uses>microeconomics competitivemarkets firmbehaviour marketfailure</uses>
               <period>9月 2016 – 6月 2017</period>
               <label>Économie I — 9月 2016 – 6月 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -3925,8 +3925,8 @@
               <uses>imperfectcompetition macroeconomics nationalincome monetarymarket</uses>
               <period>9月 2016 – 6月 2017</period>
               <label>Économie II — 9月 2016 – 6月 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -3940,8 +3940,8 @@
               <uses>politicalscience power state democracy</uses>
               <period>9月 2016 – 6月 2017</period>
               <label>Science politique — 9月 2016 – 6月 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -3955,8 +3955,8 @@
               <uses>epistemology durkheim weber marx</uses>
               <period>9月 2016 – 6月 2017</period>
               <label>Séminaire : penser le social — 9月 2016 – 6月 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -3970,8 +3970,8 @@
               <uses>academicwriting citation epistemology</uses>
               <period>9月 2016 – 6月 2017</period>
               <label>Séminaire : principes et méthodes en sciences sociales — 9月 2016 – 6月 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -3985,8 +3985,8 @@
               <uses>mediaeconomics advertising mediaregulation webeconomy</uses>
               <period>9月 2016 – 6月 2017</period>
               <label>Socio-économie des médias — 9月 2016 – 6月 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>7</row>
               <part>true</part>
             </bar>
@@ -4000,8 +4000,8 @@
               <uses>english</uses>
               <period>9月 2016 – 6月 2017</period>
               <label>Anglais I (Saint-Louis) — 9月 2016 – 6月 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>8</row>
               <part>true</part>
             </bar>
@@ -4015,8 +4015,8 @@
               <uses>dutch</uses>
               <period>9月 2016 – 6月 2017</period>
               <label>Néerlandais I — 9月 2016 – 6月 2017</label>
-              <left>41.05%</left>
-              <width>4.35%</width>
+              <left>40.85%</left>
+              <width>4.33%</width>
               <row>9</row>
               <part>true</part>
             </bar>
@@ -4037,8 +4037,8 @@ TFE: WebMenu 2.0
 课程内容：分析与设计，使用 .NET、Java 和 Web 进行编程，关系型数据库，电子商务与集成管理软件 (ERP)，网络与 IT 项目管理。</summary>
               <label>Ecole Pratique Hautes Etudes Commerciales (EPHEC-EPS) — 职业学士 — 管理信息学 — 9月 2018 – 10月 2022 — 夜间课程</label>
               <schedule>evening</schedule>
-              <left>52.64%</left>
-              <width>23.42%</width>
+              <left>52.39%</left>
+              <width>23.31%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -4053,8 +4053,8 @@ TFE: WebMenu 2.0
               <period>9月 2018 – 9月 2019</period>
               <label>18-19 — 9月 2018 – 9月 2019 — 夜间课程</label>
               <schedule>evening</schedule>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4069,8 +4069,8 @@ TFE: WebMenu 2.0
               <period>9月 2019 – 9月 2020</period>
               <label>19-20 — 9月 2019 – 9月 2020 — 夜间课程</label>
               <schedule>evening</schedule>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4085,8 +4085,8 @@ TFE: WebMenu 2.0
               <period>9月 2020 – 9月 2021</period>
               <label>20-21 — 9月 2020 – 9月 2021 — 夜间课程</label>
               <schedule>evening</schedule>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4101,8 +4101,8 @@ TFE: WebMenu 2.0
               <period>9月 2021 – 10月 2022</period>
               <label>21-22 — 9月 2021 – 10月 2022 — 夜间课程</label>
               <schedule>evening</schedule>
-              <left>69.77%</left>
-              <width>6.29%</width>
+              <left>69.44%</left>
+              <width>6.26%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4117,8 +4117,8 @@ TFE: WebMenu 2.0
               <uses>computerarchitecture binary hexadecimal hardware</uses>
               <period>9月 2018 – 9月 2019</period>
               <label>Structure des ordinateurs — 9月 2018 – 9月 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4132,8 +4132,8 @@ TFE: WebMenu 2.0
               <uses>operatingsystems shellscripting systemadministration</uses>
               <period>9月 2018 – 9月 2019</period>
               <label>Informatique - Système d'exploitation — 9月 2018 – 9月 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4147,8 +4147,8 @@ TFE: WebMenu 2.0
               <uses>linearalgebra graphtheory settheory relationalalgebra mathematicallogic cryptography</uses>
               <period>9月 2018 – 9月 2019</period>
               <label>Mathématique appliquée à l'informatique — 9月 2018 – 9月 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4162,8 +4162,8 @@ TFE: WebMenu 2.0
               <uses>algorithms datatypes controlflow programming</uses>
               <period>9月 2018 – 9月 2019</period>
               <label>Principes algorithmiques et programmation — 9月 2018 – 9月 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4177,8 +4177,8 @@ TFE: WebMenu 2.0
               <uses>uml entityrelationship systemsanalysis</uses>
               <period>9月 2018 – 9月 2019</period>
               <label>Principes d'analyse informatique — 9月 2018 – 9月 2019</label>
-              <left>52.64%</left>
-              <width>5.52%</width>
+              <left>52.39%</left>
+              <width>5.5%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4192,8 +4192,8 @@ TFE: WebMenu 2.0
               <uses>ethernet mac tcp-ip networking</uses>
               <period>9月 2019 – 9月 2020</period>
               <label>Bases des réseaux — 9月 2019 – 9月 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4207,8 +4207,8 @@ TFE: WebMenu 2.0
               <uses>triggers storedprocedures datawarehouse queryoptimization</uses>
               <period>9月 2019 – 9月 2020</period>
               <label>Gestion et exploitation de bases de données — 9月 2019 – 9月 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4222,8 +4222,8 @@ TFE: WebMenu 2.0
               <uses>professionalcommunication</uses>
               <period>9月 2019 – 9月 2020</period>
               <label>Information et communication professionnelles — 9月 2019 – 9月 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4237,8 +4237,8 @@ TFE: WebMenu 2.0
               <uses>sql relationalmodel joins indexing</uses>
               <period>9月 2019 – 9月 2020</period>
               <label>Initiation aux bases de données — 9月 2019 – 9月 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4252,8 +4252,8 @@ TFE: WebMenu 2.0
               <uses>ebusiness</uses>
               <period>9月 2019 – 9月 2020</period>
               <label>Notions de e-business — 9月 2019 – 9月 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4267,8 +4267,8 @@ TFE: WebMenu 2.0
               <uses>systemsanalysis softwaredesign modelling</uses>
               <period>9月 2019 – 9月 2020</period>
               <label>Projet d'analyse et de conception — 9月 2019 – 9月 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>7</row>
               <part>true</part>
             </bar>
@@ -4282,8 +4282,8 @@ TFE: WebMenu 2.0
               <uses>projectmanagement</uses>
               <period>9月 2019 – 9月 2020</period>
               <label>Techniques de gestion de projet — 9月 2019 – 9月 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>8</row>
               <part>true</part>
             </bar>
@@ -4297,8 +4297,8 @@ TFE: WebMenu 2.0
               <uses>html css url dns webhosting</uses>
               <period>9月 2019 – 9月 2020</period>
               <label>Web : principes de base — 9月 2019 – 9月 2020</label>
-              <left>58.18%</left>
-              <width>5.78%</width>
+              <left>57.9%</left>
+              <width>5.75%</width>
               <row>9</row>
               <part>true</part>
             </bar>
@@ -4312,8 +4312,8 @@ TFE: WebMenu 2.0
               <uses>statistics</uses>
               <period>9月 2020 – 9月 2021</period>
               <label>Éléments de statistique — 9月 2020 – 9月 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4327,8 +4327,8 @@ TFE: WebMenu 2.0
               <uses>management</uses>
               <period>9月 2020 – 9月 2021</period>
               <label>Organisation des entreprises et éléments de management — 9月 2020 – 9月 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4342,8 +4342,8 @@ TFE: WebMenu 2.0
               <uses>erp</uses>
               <period>9月 2020 – 9月 2021</period>
               <label>Produits logiciels de gestion intégrés — 9月 2020 – 9月 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4357,8 +4357,8 @@ TFE: WebMenu 2.0
               <uses>oop inheritance polymorphism encapsulation overloading</uses>
               <period>9月 2020 – 9月 2021</period>
               <label>Programmation orientée objet — 9月 2020 – 9月 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4372,8 +4372,8 @@ TFE: WebMenu 2.0
               <uses>dataaccesslayer transactions databaseprogramming debugging</uses>
               <period>9月 2020 – 9月 2021</period>
               <label>Projet de développement SGBD — 9月 2020 – 9月 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4387,8 +4387,8 @@ TFE: WebMenu 2.0
               <uses>javascript ajax json xml clientsidescripting</uses>
               <period>9月 2020 – 9月 2021</period>
               <label>Projet de développement web — 9月 2020 – 9月 2021</label>
-              <left>63.98%</left>
-              <width>5.78%</width>
+              <left>63.67%</left>
+              <width>5.75%</width>
               <row>7</row>
               <part>true</part>
             </bar>
@@ -4402,8 +4402,8 @@ TFE: WebMenu 2.0
               <uses>networkadministration networksecurity applicationserver</uses>
               <period>9月 2021 – 10月 2022</period>
               <label>Administration, gestion et sécurisation des réseaux — 9月 2021 – 10月 2022</label>
-              <left>69.77%</left>
-              <width>6.29%</width>
+              <left>69.44%</left>
+              <width>6.26%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4417,8 +4417,8 @@ TFE: WebMenu 2.0
               <uses>ajax json xml sqlinjection xss caching urlrewriting</uses>
               <period>9月 2021 – 10月 2022</period>
               <label>Projet d'intégration de développement — 9月 2021 – 10月 2022</label>
-              <left>69.77%</left>
-              <width>6.29%</width>
+              <left>69.44%</left>
+              <width>6.26%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4432,8 +4432,8 @@ TFE: WebMenu 2.0
               <uses>techwatch</uses>
               <period>9月 2021 – 10月 2022</period>
               <label>Veille technologique — 9月 2021 – 10月 2022</label>
-              <left>69.77%</left>
-              <width>6.29%</width>
+              <left>69.44%</left>
+              <width>6.26%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4448,8 +4448,8 @@ TFE: WebMenu 2.0
               <period>9月 2019 – 10月 2022</period>
               <summary>EPHEC 学士班的民选学生代表。</summary>
               <label>学生代表 — EPHEC École Supérieure de Promotion Sociale — 9月 2019 – 10月 2022</label>
-              <left>58.44%</left>
-              <width>17.63%</width>
+              <left>58.16%</left>
+              <width>17.54%</width>
               <row>10</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -4465,8 +4465,8 @@ TFE: WebMenu 2.0
               <period>9月 2019 – 10月 2022</period>
               <summary>EPHEC 同学辅导员。</summary>
               <label>辅导员 — EPHEC École Supérieure de Promotion Sociale — 9月 2019 – 10月 2022</label>
-              <left>58.44%</left>
-              <width>17.63%</width>
+              <left>58.16%</left>
+              <width>17.54%</width>
               <row>11</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -4483,8 +4483,8 @@ TFE: WebMenu 2.0
               <summary>基于二维码的酒店、餐厅、咖啡馆 (HoReCa) 收银机。</summary>
               <skills>.NET · Flutter · SQL Server · QRCode</skills>
               <label>WebMenu — 11月 2021 – 3月 2022</label>
-              <left>70.53%</left>
-              <width>2.4%</width>
+              <left>70.19%</left>
+              <width>2.39%</width>
               <row>12</row>
               <printRow>4</printRow>
               <foldRow>4</foldRow>
@@ -4500,8 +4500,8 @@ TFE: WebMenu 2.0
               <period>9月 2019 – 6月 2020</period>
               <label>Institut Saint-Louis Bruxelles — 证书 — 7e Spéciale Mathématiques — 9月 2019 – 6月 2020</label>
               <schedule>day</schedule>
-              <left>58.44%</left>
-              <width>4.35%</width>
+              <left>58.16%</left>
+              <width>4.33%</width>
               <row>13</row>
               <printRow>5</printRow>
               <foldRow>5</foldRow>
@@ -4519,8 +4519,8 @@ TFE: WebMenu 2.0
               <summary>硕士论文：《Un cadre computationnel multicritère pour l'exploration de projections spatio-temporelles dans des systèmes sociaux complexes》— 在蒙斯大学 (UMONS) 算法服务部完成。学生代表 &amp; Buddy TandeMons。核心课程：软件工程与项目管理、人工智能、数据库、数据结构、运筹学、密码学与信息安全、信息伦理与法律，包含两次带薪企业实习。</summary>
               <label>UMons — 理学硕士 — 计算机科学 (校企合作项目) — 专业化专精方向 (120 ECTS 学分) — 10月 2022 – 9月 2026 — 夜间课程</label>
               <schedule>evening</schedule>
-              <left>76.06%</left>
-              <width>22.54%</width>
+              <left>75.7%</left>
+              <width>22.43%</width>
               <row>0</row>
               <printRow>0</printRow>
               <foldRow>0</foldRow>
@@ -4536,8 +4536,8 @@ TFE: WebMenu 2.0
               <period>10月 2022 – 9月 2023</period>
               <label>22-23 — 补修课程 — 10月 2022 – 9月 2023 — 夜间课程</label>
               <schedule>evening</schedule>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4553,8 +4553,8 @@ TFE: WebMenu 2.0
               <period>9月 2023 – 9月 2024</period>
               <label>23-24 — 补修课程 — 9月 2023 – 9月 2024 — 夜间课程</label>
               <schedule>evening</schedule>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4570,8 +4570,8 @@ TFE: WebMenu 2.0
               <period>9月 2024 – 9月 2025</period>
               <label>24-25 — 硕士一年级 — 9月 2024 – 9月 2025 — 夜间课程</label>
               <schedule>evening</schedule>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4587,8 +4587,8 @@ TFE: WebMenu 2.0
               <period>9月 2025 – 9月 2026</period>
               <label>25-26 — 硕士二年级 — 9月 2025 – 9月 2026 — 夜间课程</label>
               <schedule>evening</schedule>
-              <left>92.96%</left>
-              <width>5.64%</width>
+              <left>92.52%</left>
+              <width>5.61%</width>
               <row>1</row>
               <printRow>1</printRow>
               <foldRow>1</foldRow>
@@ -4603,8 +4603,8 @@ TFE: WebMenu 2.0
               <uses>sql relationalalgebra normalization indexing nosql bigdata</uses>
               <period>10月 2022 – 9月 2023</period>
               <label>Bases de données I — 10月 2022 – 9月 2023</label>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4618,8 +4618,8 @@ TFE: WebMenu 2.0
               <uses>algorithms datastructures complexity trees</uses>
               <period>10月 2022 – 9月 2023</period>
               <label>Algorithmique — 10月 2022 – 9月 2023</label>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4633,8 +4633,8 @@ TFE: WebMenu 2.0
               <uses>java uml designpatterns unittesting mocktesting bdd</uses>
               <period>10月 2022 – 9月 2023</period>
               <label>Modélisation logicielle — 10月 2022 – 9月 2023</label>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4648,8 +4648,8 @@ TFE: WebMenu 2.0
               <uses>graphtheory combinatorics complexity propositionallogic predicatelogic</uses>
               <period>10月 2022 – 9月 2023</period>
               <label>Mathématique — 10月 2022 – 9月 2023</label>
-              <left>76.06%</left>
-              <width>5.29%</width>
+              <left>75.7%</left>
+              <width>5.26%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4663,8 +4663,8 @@ TFE: WebMenu 2.0
               <uses>english</uses>
               <period>9月 2023 – 9月 2024</period>
               <label>Anglais I — 9月 2023 – 9月 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4678,8 +4678,8 @@ TFE: WebMenu 2.0
               <uses>scientificwriting literaturereview</uses>
               <period>9月 2023 – 9月 2024</period>
               <label>Lecture et rédaction scientifique — 9月 2023 – 9月 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4693,8 +4693,8 @@ TFE: WebMenu 2.0
               <uses>hrm</uses>
               <period>9月 2023 – 9月 2024</period>
               <label>Stratégie et politiques en ressources humaines — 9月 2023 – 9月 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4708,8 +4708,8 @@ TFE: WebMenu 2.0
               <uses>tcp-ip http dns ospf bgp ethernet</uses>
               <period>9月 2023 – 9月 2024</period>
               <label>Réseaux — 9月 2023 – 9月 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4723,8 +4723,8 @@ TFE: WebMenu 2.0
               <uses>processes semaphores synchronization memorymanagement filesystems scheduling</uses>
               <period>9月 2023 – 9月 2024</period>
               <label>Systèmes d'exploitation — 9月 2023 – 9月 2024</label>
-              <left>81.37%</left>
-              <width>5.78%</width>
+              <left>80.98%</left>
+              <width>5.75%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4738,8 +4738,8 @@ TFE: WebMenu 2.0
               <uses>english</uses>
               <period>9月 2024 – 9月 2025</period>
               <label>Anglais II — 9月 2024 – 9月 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4753,8 +4753,8 @@ TFE: WebMenu 2.0
               <uses>xml xslt xquery xpath basex datamining weka</uses>
               <period>9月 2024 – 9月 2025</period>
               <label>Bases de données II — 9月 2024 – 9月 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4768,8 +4768,8 @@ TFE: WebMenu 2.0
               <uses>agile scrum softwareengineering</uses>
               <period>9月 2024 – 9月 2025</period>
               <label>Ingénierie de logiciels et gestion de projets — 9月 2024 – 9月 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4783,8 +4783,8 @@ TFE: WebMenu 2.0
               <uses>searchalgorithms metaheuristics firstorderlogic supervisedlearning</uses>
               <period>9月 2024 – 9月 2025</period>
               <label>Intelligence artificielle — 9月 2024 – 9月 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>5</row>
               <part>true</part>
             </bar>
@@ -4798,8 +4798,8 @@ TFE: WebMenu 2.0
               <uses>operationsresearch linearprogramming integerprogramming duality</uses>
               <period>9月 2024 – 9月 2025</period>
               <label>Recherche opérationnelle et applications — 9月 2024 – 9月 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>6</row>
               <part>true</part>
             </bar>
@@ -4813,8 +4813,8 @@ TFE: WebMenu 2.0
               <uses>avltrees btrees hashtables sorting complexity</uses>
               <period>9月 2024 – 9月 2025</period>
               <label>Structures de données — 9月 2024 – 9月 2025</label>
-              <left>87.17%</left>
-              <width>5.78%</width>
+              <left>86.75%</left>
+              <width>5.75%</width>
               <row>7</row>
               <part>true</part>
             </bar>
@@ -4828,8 +4828,8 @@ TFE: WebMenu 2.0
               <uses>techwatch</uses>
               <period>9月 2025 – 9月 2026</period>
               <label>Séminaires d'informatique en veille technologique — 9月 2025 – 9月 2026</label>
-              <left>92.96%</left>
-              <width>5.64%</width>
+              <left>92.52%</left>
+              <width>5.61%</width>
               <row>2</row>
               <part>true</part>
             </bar>
@@ -4843,8 +4843,8 @@ TFE: WebMenu 2.0
               <uses>cryptography unix networksecurity applicationsecurity</uses>
               <period>9月 2025 – 9月 2026</period>
               <label>Cryptographie et sécurité des systèmes informatiques — 9月 2025 – 9月 2026</label>
-              <left>92.96%</left>
-              <width>5.64%</width>
+              <left>92.52%</left>
+              <width>5.61%</width>
               <row>3</row>
               <part>true</part>
             </bar>
@@ -4858,8 +4858,8 @@ TFE: WebMenu 2.0
               <uses>intellectualproperty dataprotection gdpr</uses>
               <period>9月 2025 – 9月 2026</period>
               <label>Éthique et droit de l'informatique — 9月 2025 – 9月 2026</label>
-              <left>92.96%</left>
-              <width>5.64%</width>
+              <left>92.52%</left>
+              <width>5.61%</width>
               <row>4</row>
               <part>true</part>
             </bar>
@@ -4874,8 +4874,8 @@ TFE: WebMenu 2.0
               <period>11月 2023 – 9月 2026</period>
               <summary>UMons 计算机科学年级的民选学生代表。</summary>
               <label>学生代表 — UMons — 11月 2023 – 9月 2026</label>
-              <left>82.59%</left>
-              <width>16.01%</width>
+              <left>82.2%</left>
+              <width>15.93%</width>
               <row>8</row>
               <printRow>2</printRow>
               <foldRow>2</foldRow>
@@ -4891,8 +4891,8 @@ TFE: WebMenu 2.0
               <period>11月 2023 – 9月 2026</period>
               <summary>TandeMons 项目的伙伴，帮助 UMons 的新生。</summary>
               <label>Buddy TandeMons — UMons — 11月 2023 – 9月 2026</label>
-              <left>82.59%</left>
-              <width>16.01%</width>
+              <left>82.2%</left>
+              <width>15.93%</width>
               <row>9</row>
               <printRow>3</printRow>
               <foldRow>3</foldRow>
@@ -4911,8 +4911,8 @@ TFE: WebMenu 2.0
               <summary>UMONS 硕士论文——Acteble 规划引擎的研发。</summary>
               <skills>Python · Rust · LaTeX · MiniZinc · ORTools</skills>
               <label>Mémoire de master — 硕士论文 · 作者 — UMONS — 11月 2025 – 9月 2026</label>
-              <left>93.91%</left>
-              <width>4.69%</width>
+              <left>93.46%</left>
+              <width>4.66%</width>
               <row>10</row>
               <printRow>4</printRow>
               <foldRow>4</foldRow>
@@ -4927,7 +4927,7 @@ TFE: WebMenu 2.0
           <foldRows>3</foldRows>
           <groups>
             <group>
-              <left>84.06%</left>
+              <left>83.65%</left>
               <width>0.48%</width>
               <employer>false</employer>
               <row>0</row>
@@ -4947,7 +4947,7 @@ TFE: WebMenu 2.0
               <period>5月 2022 – 5月 2022</period>
               <summary>穿越布鲁塞尔街道的 20 公里路跑。</summary>
               <label>布鲁塞尔 20 公里赛 2022 — 5月 2022 – 5月 2022</label>
-              <left>73.43%</left>
+              <left>73.08%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -4962,7 +4962,7 @@ TFE: WebMenu 2.0
               <period>3月 2023 – 3月 2023</period>
               <summary>OnlyTogether — 确保弱势用户始终有人陪伴的解决方案。</summary>
               <label>Hackathon Citizens of Wallonia 2023 — Citizens of Wallonia — 3月 2023 – 3月 2023</label>
-              <left>78.26%</left>
+              <left>77.88%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -4977,7 +4977,7 @@ TFE: WebMenu 2.0
               <period>11月 2023 – 11月 2023</period>
               <summary>面向软件工匠的非会议活动，2023 年 11 月：代码套路练习、闪电演讲和开放空间讨论，议程由参与者共同决定。</summary>
               <label>SoCraTes BE 2023 — SoCraTes BE — 11月 2023 – 11月 2023</label>
-              <left>82.13%</left>
+              <left>81.73%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -4992,7 +4992,7 @@ TFE: WebMenu 2.0
               <period>11月 2023 – 11月 2023</period>
               <summary>比利时 .NET 与 Visual Studio 社区的全天会议，在安特卫普 AP Hogeschool 举行。</summary>
               <label>VisugXL 2023 — VISUG — Visual Studio User Group Belgium — 11月 2023 – 11月 2023</label>
-              <left>82.13%</left>
+              <left>81.73%</left>
               <width>0.48%</width>
               <row>1</row>
               <printRow>1</printRow>
@@ -5007,7 +5007,7 @@ TFE: WebMenu 2.0
               <period>11月 2023 – 11月 2023</period>
               <summary>梅赫伦晚间活动：用中介者模式集中处理错误与校验，以及 .NET 8、ASP.NET 8 和 EF 8 的新特性。</summary>
               <label>VISUG 聚会——中介者模式与 .NET 8 — VISUG — Visual Studio User Group Belgium — 11月 2023 – 11月 2023</label>
-              <left>82.13%</left>
+              <left>81.73%</left>
               <width>0.48%</width>
               <row>2</row>
               <printRow>2</printRow>
@@ -5022,7 +5022,7 @@ TFE: WebMenu 2.0
               <period>3月 2024 – 3月 2024</period>
               <summary>EduCraft — 让任何人都能定制个性化路径以获得新技能的解决方案。</summary>
               <label>Hackathon Citizens of Wallonia 2024 — Citizens of Wallonia — 3月 2024 – 3月 2024</label>
-              <left>84.06%</left>
+              <left>83.65%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5038,7 +5038,7 @@ TFE: WebMenu 2.0
               <summary>让任何人都能获得新技能的平台。</summary>
               <skills>PHP · API · UI/UX</skills>
               <label>EduCraft — 3月 2024 – 3月 2024</label>
-              <left>84.31%</left>
+              <left>83.9%</left>
               <width>0.02%</width>
               <row>1</row>
               <printRow>1</printRow>
@@ -5052,7 +5052,7 @@ TFE: WebMenu 2.0
               <period>5月 2024 – 5月 2024</period>
               <summary>穿越布鲁塞尔街道的 20 公里路跑。</summary>
               <label>布鲁塞尔 20 公里赛 2024 — 5月 2024 – 5月 2024</label>
-              <left>85.02%</left>
+              <left>84.62%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5066,7 +5066,7 @@ TFE: WebMenu 2.0
               <period>3月 2025 – 3月 2025</period>
               <summary>马雷德苏修道院与迪南之间的 20 公里赛跑。</summary>
               <label>20 km Maredsous–Dinant 2025 — 3月 2025 – 3月 2025</label>
-              <left>89.86%</left>
+              <left>89.42%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5080,7 +5080,7 @@ TFE: WebMenu 2.0
               <period>5月 2025 – 5月 2025</period>
               <summary>穿越布鲁塞尔街道的 20 公里路跑。</summary>
               <label>布鲁塞尔 20 公里赛 2025 — 5月 2025 – 5月 2025</label>
-              <left>90.82%</left>
+              <left>90.38%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5094,7 +5094,7 @@ TFE: WebMenu 2.0
               <period>3月 2026 – 3月 2026</period>
               <summary>马雷德苏修道院与迪南之间的 20 公里赛跑。</summary>
               <label>20 km Maredsous–Dinant 2026 — 3月 2026 – 3月 2026</label>
-              <left>95.65%</left>
+              <left>95.19%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5125,7 +5125,7 @@ Baptiste 给他参与的每个项目都带来感染力的能量。他外向、�
 
 总而言之，如果您正在寻找一个为每项任务带来热情、智慧和一丝幽默的人，Baptiste 就是您要找的人。与他合作不仅富有成效，而且真正令人愉快。 — （译自英语）</summary>
               <label>Tino Schuerewegen，Xtrada 软件开发者 — Xtrada — 9月 2024 – 9月 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
@@ -5141,7 +5141,7 @@ Baptiste 给他参与的每个项目都带来感染力的能量。他外向、�
               <period>9月 2024 – 9月 2024</period>
               <summary>尽管我们没有直接合作，但我与 Baptiste 始终保持着非常愉快的联系。在英语、荷兰语和法语的混合中，我们经常分享愉快的对话。他的热情和能量真的很有感染力，他知道如何在每次互动中营造愉快、轻松的氛围。Baptiste 是一个能带来积极动力的人。 — （译自荷兰语）</summary>
               <label>Emiel Van Gysegem，Xtra Groep 营销与运营 — Xtrada — 9月 2024 – 9月 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>1</row>
               <printRow>1</printRow>
@@ -5157,7 +5157,7 @@ Baptiste 给他参与的每个项目都带来感染力的能量。他外向、�
               <period>9月 2024 – 9月 2024</period>
               <summary>Baptiste 是一位全栈软件开发者，受坚定不移的决心驱动。这种心态贯穿他职业生涯的每个方面。他曾在多个领域工作，使他能够迅速适应任何情况。这些角色磨砺了他的技术和人际交往能力，使他成为一个多才多艺的合作者，对他加入的每个项目都产生重大影响。在持续学习愿望的推动下，他通过攻读计算机科学硕士不断更新自己的知识。这种持续的学习之旅使他成为计算机科学领域全面的 IT 专业人士。 — （译自英语）</summary>
               <label>Steven Claus，Xtra Groep 首席财务官 — Xtrada — 9月 2024 – 9月 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>2</row>
               <printRow>2</printRow>
@@ -5173,7 +5173,7 @@ Baptiste 给他参与的每个项目都带来感染力的能量。他外向、�
               <period>9月 2024 – 9月 2024</period>
               <summary>除了是软件开发者之外，Baptiste 还喜欢从事数据分析，并且是 ChatGPT 使用方面的专家。他喜欢学习新事物，并且学得很快。他在交往中非常热情，总是随时准备给予友好的话语或建议。 — （译自荷兰语）</summary>
               <label>Tjörven Janssens，Xtrada 软件开发者 — Xtrada — 9月 2024 – 9月 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>3</row>
               <printRow>3</printRow>
@@ -5189,7 +5189,7 @@ Baptiste 给他参与的每个项目都带来感染力的能量。他外向、�
               <period>9月 2024 – 9月 2024</period>
               <summary>Baptiste 是一位出色且尽职的开发者，渴望继续学习新技术并提升自己的技能。您不仅会惊叹于他的知识，还会惊叹于他温暖、开放的热情。Baptiste，你将在生活中做出伟大的事情，只需保持你充满活力的精神 ✊ — （译自英语）</summary>
               <label>Michael Culot，Xtrada 销售经理 — Xtrada — 9月 2024 – 9月 2024</label>
-              <left>86.96%</left>
+              <left>86.54%</left>
               <width>0.48%</width>
               <row>4</row>
               <printRow>4</printRow>
@@ -5211,7 +5211,7 @@ Baptiste 给他参与的每个项目都带来感染力的能量。他外向、�
 
 如果您正在寻找一个不仅能交付卓越成果还能激励周围所有人的人，我无法更强烈地推荐 Baptiste。他是一位出色的开发者、伟大的队友，也是我有幸向其学习的人。 — （译自英语）</summary>
               <label>Waseem Virk，Emvi.ai Flutter 开发者 — Emvi.ai — 6月 2025 – 6月 2025</label>
-              <left>91.3%</left>
+              <left>90.87%</left>
               <width>0.48%</width>
               <row>0</row>
               <printRow>0</printRow>
