@@ -51,7 +51,7 @@ def test_a_schedule_the_cv_does_not_know_is_refused():
 def test_the_cv_marks_its_evening_degrees():
     # The UMONS master (Charleroi, "horaire décalé" on the transcripts) and the
     # EPHEC bachelor (a school of "promotion sociale": evening classes).
-    by_school = {e.institution: e.schedule for e in parse_file(DSL_DIR / "resume.grosjean").education}
+    by_school = {e.institution: e.schedule for e in parse_file(DSL_DIR / "grosjeanbaptiste.resume").education}
     assert by_school["UMons"] == "evening"
     assert by_school["Ecole Pratique Hautes Etudes Commerciales (EPHEC-EPS)"] == "evening"
     assert by_school["Université Saint-Louis - Bruxelles"] is None

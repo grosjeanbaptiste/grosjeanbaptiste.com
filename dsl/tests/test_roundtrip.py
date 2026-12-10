@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 DSL_DIR = Path(__file__).resolve().parent.parent
 DATA = ROOT / "assets" / "data"
-GROSJEAN = DSL_DIR / "resume.grosjean"
+RESUME_SOURCE = DSL_DIR / "grosjeanbaptiste.resume"
 
 
 def _merge_extras(base: dict, extras: dict) -> dict:
@@ -55,7 +55,7 @@ def test_dsl_roundtrip_matches_original_json():
     # runner's Python in CI) rather than a hard-coded .venv path that only
     # exists on a dev machine.
     subprocess.check_call(
-        [sys.executable, "compile.py", str(GROSJEAN), "--out", str(tmp)],
+        [sys.executable, "compile.py", str(RESUME_SOURCE), "--out", str(tmp)],
         cwd=str(DSL_DIR),
     )
     dsl_json = json.loads((tmp / "resume.json").read_text())

@@ -129,7 +129,7 @@ if (brand?.primary) {
   };
   const b = brand;
   const varsCss = [
-    '/* Auto-generated from dsl/resume.grosjean meta.brand. Do not hand-edit. */',
+    '/* Auto-generated from dsl/grosjeanbaptiste.resume meta.brand. Do not hand-edit. */',
     '/* Default light theme */',
     ':root {',
     '  /* Colors */',
