@@ -1289,8 +1289,8 @@ a.skill-tag:hover {
 
 /* The parts of a family of projects (OpenActe) are folded into the family's
    bar on every screen, and the rows close up to the generator's folded layout:
-   27 one-row parts left a column of empty space. !important: the screen's rows
-   are written inline. */
+   27 one-row parts left a column of empty space. Course units stay visible on
+   desktop. !important: the screen's rows are written inline. */
 @media screen {
   .tl-bar[data-part] {
     display: none;
@@ -1307,6 +1307,28 @@ a.skill-tag:hover {
 
   .tl-group {
     --group-rows: var(--fold-group-rows) !important;
+  }
+}
+
+/* On a phone, course units are folded into their degree too, closing up to the
+   paper layout (which drops both family parts and course units). Placed after
+   the screen rule so it overrides --fold-* under 48rem. */
+@media screen and (max-width: 48rem) {
+  .tl-bar[data-kind="unit"] {
+    display: none;
+  }
+
+  .tl-track {
+    --rows: var(--print-rows) !important;
+  }
+
+  .tl-bar,
+  .tl-group {
+    --row: var(--print-row) !important;
+  }
+
+  .tl-group {
+    --group-rows: var(--print-group-rows) !important;
   }
 }
 

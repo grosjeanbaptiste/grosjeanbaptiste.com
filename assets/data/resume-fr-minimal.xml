@@ -2526,61 +2526,6 @@
               <foldRows>3</foldRows>
             </group>
             <group>
-              <left>46.15%</left>
-              <width>0.46%</width>
-              <employer>true</employer>
-              <row>0</row>
-              <rows>1</rows>
-              <printRow>0</printRow>
-              <printRows>1</printRows>
-              <foldRow>0</foldRow>
-              <foldRows>1</foldRows>
-            </group>
-            <group>
-              <left>70.19%</left>
-              <width>2.39%</width>
-              <employer>true</employer>
-              <row>0</row>
-              <rows>2</rows>
-              <printRow>0</printRow>
-              <printRows>2</printRows>
-              <foldRow>0</foldRow>
-              <foldRows>2</foldRows>
-            </group>
-            <group>
-              <left>72.57%</left>
-              <width>0.02%</width>
-              <employer>true</employer>
-              <row>2</row>
-              <rows>1</rows>
-              <printRow>2</printRow>
-              <printRows>1</printRows>
-              <foldRow>2</foldRow>
-              <foldRows>1</foldRows>
-            </group>
-            <group>
-              <left>72.6%</left>
-              <width>0.46%</width>
-              <employer>true</employer>
-              <row>0</row>
-              <rows>1</rows>
-              <printRow>0</printRow>
-              <printRows>1</printRows>
-              <foldRow>0</foldRow>
-              <foldRows>1</foldRows>
-            </group>
-            <group>
-              <left>76.44%</left>
-              <width>3.35%</width>
-              <employer>true</employer>
-              <row>0</row>
-              <rows>2</rows>
-              <printRow>0</printRow>
-              <printRows>2</printRows>
-              <foldRow>0</foldRow>
-              <foldRows>2</foldRows>
-            </group>
-            <group>
               <left>80.6%</left>
               <width>6.28%</width>
               <employer>true</employer>
@@ -2601,28 +2546,6 @@
               <printRows>4</printRows>
               <foldRow>0</foldRow>
               <foldRows>4</foldRows>
-            </group>
-            <group>
-              <left>91.35%</left>
-              <width>8.65%</width>
-              <employer>true</employer>
-              <row>0</row>
-              <rows>39</rows>
-              <printRow>0</printRow>
-              <printRows>12</printRows>
-              <foldRow>0</foldRow>
-              <foldRows>12</foldRows>
-            </group>
-            <group>
-              <left>93.3%</left>
-              <width>3.8%</width>
-              <employer>true</employer>
-              <row>39</row>
-              <rows>3</rows>
-              <printRow>12</printRow>
-              <printRows>3</printRows>
-              <foldRow>12</foldRow>
-              <foldRows>3</foldRows>
             </group>
           </groups>
           <bars>
@@ -3776,7 +3699,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
           <label>Éducation</label>
           <rows>14</rows>
           <printRows>6</printRows>
-          <foldRows>6</foldRows>
+          <foldRows>14</foldRows>
           <groups>
             <group>
               <left>40.85%</left>
@@ -3787,7 +3710,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <printRow>0</printRow>
               <printRows>2</printRows>
               <foldRow>0</foldRow>
-              <foldRows>2</foldRows>
+              <foldRows>10</foldRows>
             </group>
             <group>
               <left>52.39%</left>
@@ -3798,7 +3721,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <printRow>0</printRow>
               <printRows>5</printRows>
               <foldRow>0</foldRow>
-              <foldRows>5</foldRows>
+              <foldRows>13</foldRows>
             </group>
             <group>
               <left>75.7%</left>
@@ -3809,7 +3732,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <printRow>0</printRow>
               <printRows>5</printRows>
               <foldRow>0</foldRow>
-              <foldRows>5</foldRows>
+              <foldRows>11</foldRows>
             </group>
           </groups>
           <bars>
@@ -3926,7 +3849,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <left>40.85%</left>
               <width>4.33%</width>
               <row>2</row>
-              <part>true</part>
+              <foldRow>2</foldRow>
             </bar>
             <bar>
               <target>education-universite-saint-louis-bruxelles-bachelier-en-sciences-politiques</target>
@@ -3941,7 +3864,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <left>40.85%</left>
               <width>4.33%</width>
               <row>3</row>
-              <part>true</part>
+              <foldRow>3</foldRow>
             </bar>
             <bar>
               <target>education-universite-saint-louis-bruxelles-bachelier-en-sciences-politiques</target>
@@ -3956,7 +3879,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <left>40.85%</left>
               <width>4.33%</width>
               <row>4</row>
-              <part>true</part>
+              <foldRow>4</foldRow>
             </bar>
             <bar>
               <target>education-universite-saint-louis-bruxelles-bachelier-en-sciences-politiques</target>
@@ -3971,7 +3894,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <left>40.85%</left>
               <width>4.33%</width>
               <row>5</row>
-              <part>true</part>
+              <foldRow>5</foldRow>
             </bar>
             <bar>
               <target>education-universite-saint-louis-bruxelles-bachelier-en-sciences-politiques</target>
@@ -3986,7 +3909,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <left>40.85%</left>
               <width>4.33%</width>
               <row>6</row>
-              <part>true</part>
+              <foldRow>6</foldRow>
             </bar>
             <bar>
               <target>education-universite-saint-louis-bruxelles-bachelier-en-sciences-politiques</target>
@@ -4001,7 +3924,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <left>40.85%</left>
               <width>4.33%</width>
               <row>7</row>
-              <part>true</part>
+              <foldRow>7</foldRow>
             </bar>
             <bar>
               <target>education-universite-saint-louis-bruxelles-bachelier-en-sciences-politiques</target>
@@ -4016,7 +3939,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <left>40.85%</left>
               <width>4.33%</width>
               <row>8</row>
-              <part>true</part>
+              <foldRow>8</foldRow>
             </bar>
             <bar>
               <target>education-universite-saint-louis-bruxelles-bachelier-en-sciences-politiques</target>
@@ -4031,7 +3954,7 @@ Formation couvrant SQL Server, Node.js, Express.js, React et Angular, du dévelo
               <left>40.85%</left>
               <width>4.33%</width>
               <row>9</row>
-              <part>true</part>
+              <foldRow>9</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4133,7 +4056,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>52.39%</left>
               <width>5.5%</width>
               <row>2</row>
-              <part>true</part>
+              <foldRow>2</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4148,7 +4071,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>52.39%</left>
               <width>5.5%</width>
               <row>3</row>
-              <part>true</part>
+              <foldRow>3</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4163,7 +4086,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>52.39%</left>
               <width>5.5%</width>
               <row>4</row>
-              <part>true</part>
+              <foldRow>4</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4178,7 +4101,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>52.39%</left>
               <width>5.5%</width>
               <row>5</row>
-              <part>true</part>
+              <foldRow>5</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4193,7 +4116,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>52.39%</left>
               <width>5.5%</width>
               <row>6</row>
-              <part>true</part>
+              <foldRow>6</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4208,7 +4131,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>57.9%</left>
               <width>5.75%</width>
               <row>2</row>
-              <part>true</part>
+              <foldRow>2</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4223,7 +4146,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>57.9%</left>
               <width>5.75%</width>
               <row>3</row>
-              <part>true</part>
+              <foldRow>3</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4238,7 +4161,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>57.9%</left>
               <width>5.75%</width>
               <row>4</row>
-              <part>true</part>
+              <foldRow>4</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4253,7 +4176,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>57.9%</left>
               <width>5.75%</width>
               <row>5</row>
-              <part>true</part>
+              <foldRow>5</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4268,7 +4191,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>57.9%</left>
               <width>5.75%</width>
               <row>6</row>
-              <part>true</part>
+              <foldRow>6</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4283,7 +4206,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>57.9%</left>
               <width>5.75%</width>
               <row>7</row>
-              <part>true</part>
+              <foldRow>7</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4298,7 +4221,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>57.9%</left>
               <width>5.75%</width>
               <row>8</row>
-              <part>true</part>
+              <foldRow>8</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4313,7 +4236,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>57.9%</left>
               <width>5.75%</width>
               <row>9</row>
-              <part>true</part>
+              <foldRow>9</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4328,7 +4251,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>63.67%</left>
               <width>5.75%</width>
               <row>2</row>
-              <part>true</part>
+              <foldRow>2</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4343,7 +4266,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>63.67%</left>
               <width>5.75%</width>
               <row>3</row>
-              <part>true</part>
+              <foldRow>3</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4358,7 +4281,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>63.67%</left>
               <width>5.75%</width>
               <row>4</row>
-              <part>true</part>
+              <foldRow>4</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4373,7 +4296,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>63.67%</left>
               <width>5.75%</width>
               <row>5</row>
-              <part>true</part>
+              <foldRow>5</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4388,7 +4311,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>63.67%</left>
               <width>5.75%</width>
               <row>6</row>
-              <part>true</part>
+              <foldRow>6</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4403,7 +4326,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>63.67%</left>
               <width>5.75%</width>
               <row>7</row>
-              <part>true</part>
+              <foldRow>7</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4418,7 +4341,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>69.44%</left>
               <width>6.26%</width>
               <row>2</row>
-              <part>true</part>
+              <foldRow>2</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4433,7 +4356,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>69.44%</left>
               <width>6.26%</width>
               <row>3</row>
-              <part>true</part>
+              <foldRow>3</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4448,7 +4371,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>69.44%</left>
               <width>6.26%</width>
               <row>4</row>
-              <part>true</part>
+              <foldRow>4</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4465,7 +4388,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <width>17.54%</width>
               <row>10</row>
               <printRow>2</printRow>
-              <foldRow>2</foldRow>
+              <foldRow>10</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4482,7 +4405,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <width>17.54%</width>
               <row>11</row>
               <printRow>3</printRow>
-              <foldRow>3</foldRow>
+              <foldRow>11</foldRow>
             </bar>
             <bar>
               <target>education-ecole-pratique-hautes-etudes-commerciales-ephec-eps-bachelier-professionnalisant</target>
@@ -4500,7 +4423,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <width>2.39%</width>
               <row>12</row>
               <printRow>4</printRow>
-              <foldRow>4</foldRow>
+              <foldRow>12</foldRow>
             </bar>
             <bar>
               <target>education-institut-saint-louis-bruxelles-attestation</target>
@@ -4517,7 +4440,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <width>4.33%</width>
               <row>13</row>
               <printRow>5</printRow>
-              <foldRow>5</foldRow>
+              <foldRow>13</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4619,7 +4542,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>75.7%</left>
               <width>5.26%</width>
               <row>2</row>
-              <part>true</part>
+              <foldRow>2</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4634,7 +4557,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>75.7%</left>
               <width>5.26%</width>
               <row>3</row>
-              <part>true</part>
+              <foldRow>3</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4649,7 +4572,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>75.7%</left>
               <width>5.26%</width>
               <row>4</row>
-              <part>true</part>
+              <foldRow>4</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4664,7 +4587,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>75.7%</left>
               <width>5.26%</width>
               <row>5</row>
-              <part>true</part>
+              <foldRow>5</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4679,7 +4602,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>80.98%</left>
               <width>5.75%</width>
               <row>2</row>
-              <part>true</part>
+              <foldRow>2</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4694,7 +4617,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>80.98%</left>
               <width>5.75%</width>
               <row>3</row>
-              <part>true</part>
+              <foldRow>3</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4709,7 +4632,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>80.98%</left>
               <width>5.75%</width>
               <row>4</row>
-              <part>true</part>
+              <foldRow>4</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4724,7 +4647,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>80.98%</left>
               <width>5.75%</width>
               <row>5</row>
-              <part>true</part>
+              <foldRow>5</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4739,7 +4662,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>80.98%</left>
               <width>5.75%</width>
               <row>6</row>
-              <part>true</part>
+              <foldRow>6</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4754,7 +4677,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>86.75%</left>
               <width>5.75%</width>
               <row>2</row>
-              <part>true</part>
+              <foldRow>2</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4769,7 +4692,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>86.75%</left>
               <width>5.75%</width>
               <row>3</row>
-              <part>true</part>
+              <foldRow>3</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4784,7 +4707,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>86.75%</left>
               <width>5.75%</width>
               <row>4</row>
-              <part>true</part>
+              <foldRow>4</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4799,7 +4722,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>86.75%</left>
               <width>5.75%</width>
               <row>5</row>
-              <part>true</part>
+              <foldRow>5</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4814,7 +4737,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>86.75%</left>
               <width>5.75%</width>
               <row>6</row>
-              <part>true</part>
+              <foldRow>6</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4829,7 +4752,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>86.75%</left>
               <width>5.75%</width>
               <row>7</row>
-              <part>true</part>
+              <foldRow>7</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4844,7 +4767,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>92.52%</left>
               <width>5.61%</width>
               <row>2</row>
-              <part>true</part>
+              <foldRow>2</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4859,7 +4782,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>92.52%</left>
               <width>5.61%</width>
               <row>3</row>
-              <part>true</part>
+              <foldRow>3</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4874,7 +4797,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <left>92.52%</left>
               <width>5.61%</width>
               <row>4</row>
-              <part>true</part>
+              <foldRow>4</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4891,7 +4814,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <width>15.93%</width>
               <row>8</row>
               <printRow>2</printRow>
-              <foldRow>2</foldRow>
+              <foldRow>8</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4908,7 +4831,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <width>15.93%</width>
               <row>9</row>
               <printRow>3</printRow>
-              <foldRow>3</foldRow>
+              <foldRow>9</foldRow>
             </bar>
             <bar>
               <target>education-umons-master-en-sciences</target>
@@ -4928,7 +4851,7 @@ Programme : analyse et conception, programmation en .NET, Java et web, bases de 
               <width>4.66%</width>
               <row>10</row>
               <printRow>4</printRow>
-              <foldRow>4</foldRow>
+              <foldRow>10</foldRow>
             </bar>
           </bars>
         </lane>

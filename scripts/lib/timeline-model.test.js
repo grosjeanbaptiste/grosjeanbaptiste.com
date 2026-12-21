@@ -82,8 +82,25 @@ test('a group is outlined over the rows and the months it covers', () => {
 });
 
 test('an entry with nothing under it is not outlined as a group', () => {
-  const groups = lane(timelineOf(resume(), TODAY), 'work').groups.filter((g) => !g.employer);
+  const groups = lane(timelineOf(resume(), TODAY), 'work').groups;
   assert.equal(groups.length, 1);
+  assert.ok(!groups[0].employer, 'a single-role employer needs no outer employer frame');
+});
+
+test('only an employer with several roles gets an outer employer frame', () => {
+  const multi = resume({
+    work: [
+      ...resume().work,
+      {
+        company: 'Senate',
+        position: 'Advisor',
+        startDate: '2025-07-01',
+        endDate: '2025-12-31',
+      },
+    ],
+  });
+  const employers = lane(timelineOf(multi, TODAY), 'work').groups.filter((g) => g.employer);
+  assert.equal(employers.length, 1);
 });
 
 // EduCraft was built at a hackathon: the DSL files it under that competition,

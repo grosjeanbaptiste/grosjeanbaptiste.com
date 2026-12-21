@@ -26,8 +26,9 @@ function inTracks(bars) {
 
 const EMPLOYER_PAD = 0.7;
 
-// Every employer is one unit that one solid outline holds, its experiences
-// side by side.
+// An employer with several experiences is one unit that one solid outline
+// holds, its experiences side by side; a single-role employer needs no outer
+// frame of its own.
 function inUnits(placed) {
   const units = [];
   for (const group of placed) {
@@ -37,7 +38,7 @@ function inUnits(placed) {
     else units.push({ employer: name, members: [group] });
   }
   return units.map((u) => {
-    const many = u.members.length > 1 || u.employer !== undefined;
+    const many = u.members.length > 1;
     const pad = many ? EMPLOYER_PAD : 0;
     return {
       ...u,
