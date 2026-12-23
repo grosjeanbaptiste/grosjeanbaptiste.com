@@ -9,7 +9,7 @@
   padding: 0.4rem 0;
   /* The frame grows with the zoom: the controls follow the reader down the page. */
   position: sticky;
-  top: var(--views-bar-h, 0);
+  top: calc(var(--views-bar-h, 0rem) + var(--toolbar-h, 0px));
   z-index: 2;
   background: var(--bg-page, canvas);
 }
@@ -76,8 +76,43 @@
   min-height: 24rem;
 }
 
-/* A phone gives the pages more of its height, to read them. */
-@media (max-width: 48em) {
+/* On a phone: the two choice rows scroll sideways on one line each instead of
+   wrapping into a wall of buttons, the toolbar scrolls away so it never covers
+   the pages, and the frame takes most of the screen height to read them. */
+@media (max-width: 51.25em) {
+  .pdf-toolbar {
+    position: static;
+    gap: 0.35rem;
+    font-size: 0.85em;
+  }
+
+  .pdf-choice {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    padding-bottom: 0.15rem;
+    scrollbar-width: thin;
+  }
+
+  .pdf-choice .pdf-side {
+    flex: none;
+    min-width: 3.4rem;
+    position: sticky;
+    left: 0;
+    background: var(--bg-page, canvas);
+    padding-inline-end: 0.25rem;
+  }
+
+  .pdf-choice button {
+    flex: none;
+    white-space: nowrap;
+    padding: 0.2rem 0.55rem;
+  }
+
+  .pdf-toolbar .pdf-download {
+    padding: 0.2rem 0.7rem;
+  }
+
   .pdf-frame {
     height: 85dvh;
   }

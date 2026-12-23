@@ -103,10 +103,11 @@ test('a phone folds the parts of a family into its bar and closes the rows up', 
   assert.ok(folded.bars.filter((b) => !b.part).every((b) => b.foldRow !== undefined));
 });
 
-test('on a phone the course units are folded and the rows close up', () => {
+test('course units stay in the desktop folded layout and are folded on paper and phone', () => {
   const l = lane();
   const units = l.bars.filter((b) => b.kind === 'unit');
-  assert.ok(units.length > 0 && units.every((b) => b.part));
-  assert.equal(l.foldRows, bare().rows);
-  assert.ok(l.bars.filter((b) => b.kind !== 'unit').every((b) => b.foldRow !== undefined));
+  assert.ok(units.length > 0 && units.every((b) => !b.part));
+  assert.equal(l.foldRows, l.rows);
+  assert.equal(l.printRows, bare().rows);
+  assert.ok(units.every((b) => b.foldRow === b.row && b.printRow === undefined));
 });

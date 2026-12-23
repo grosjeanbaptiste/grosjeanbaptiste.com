@@ -137,3 +137,14 @@ test('a block too narrow for the programme’s name keeps its year alone', () =>
 test('a group with blocks is as tall as its entry, its blocks and what it carried', () => {
   assert.equal(banded().outlines[0].rows, 3);
 });
+
+test('a single-role employer gets no outer employer outline, a multi-role employer does', () => {
+  const job = (id, strong, start, end) => ({ ...bar(id, start, end, strong), kind: 'work' });
+  const solo = laid([groupOf(job('s1', 'Solo', 0, 20), bar('p1', 2, 10))]);
+  assert.equal(solo.outlines.length, 1);
+  assert.ok(!solo.outlines[0].employer);
+  const bare = laid([groupOf(job('b1', 'Bare', 0, 20))]);
+  assert.deepEqual(bare.outlines, []);
+  const multi = laid([groupOf(job('m1', 'Acme', 0, 10)), groupOf(job('m2', 'Acme', 12, 24))]);
+  assert.equal(multi.outlines.filter((o) => o.employer).length, 1);
+});

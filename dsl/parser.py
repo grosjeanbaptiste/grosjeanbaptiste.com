@@ -1,4 +1,4 @@
-"""Lark-based parser for the .grosjean resume DSL.
+"""Lark-based parser for the .resume DSL.
 
 Public API:
     parse(source: str)      -> Resume

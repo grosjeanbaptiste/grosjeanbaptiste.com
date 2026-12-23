@@ -3,7 +3,7 @@
 // That section is the first thing an agent reads before touching the CV, so a
 // stale claim there does not merely mislead a human — it routes the next change
 // into the wrong file. It already did: CLAUDE.md called assets/data/resume.json
-// "the canonical single source of truth" long after dsl/resume.grosjean took
+// "the canonical single source of truth" long after dsl/grosjeanbaptiste.resume took
 // that role, and an edit went into the generated file, to be silently reverted
 // by the next compile.
 //
@@ -30,7 +30,7 @@ test('nothing but the DSL source is called the single source of truth', () => {
   const claims = doc.split('\n').filter((l) => l.includes('single source of truth'));
   assert.ok(claims.length > 0, 'CLAUDE.md no longer states a source of truth at all');
   for (const claim of claims) {
-    assert.match(claim, /dsl\/resume\.grosjean/, `stale claim: ${claim.trim()}`);
+    assert.match(claim, /dsl\/grosjeanbaptiste\.resume/, `stale claim: ${claim.trim()}`);
   }
 });
 

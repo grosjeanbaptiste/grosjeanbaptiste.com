@@ -217,7 +217,7 @@ def _daily_life(resume: Resume) -> dict[str, Any] | None:
 
 def emit(resume: Resume) -> dict[str, Any]:
     payload: dict[str, Any] = {
-        "_note": "Generated from resume.grosjean by dsl/compile.py. Do not hand-edit.",
+        "_note": "Generated from grosjeanbaptiste.resume by dsl/compile.py. Do not hand-edit.",
     }
     if (extras := _work_extras(resume)):
         payload["work"] = extras

@@ -10,7 +10,7 @@ sys.path.insert(0, str(DSL_DIR))
 
 from parser import parse_file  # noqa: E402
 
-RESUME = parse_file(DSL_DIR / "resume.grosjean")
+RESUME = parse_file(DSL_DIR / "grosjeanbaptiste.resume")
 MASTER = next(e for e in RESUME.education if e.institution == "UMons")
 FOUNDER = next(w for w in RESUME.work if str(w.at) == "Acteble")
 DISSERTATION = next(p for p in RESUME.projects if p.key == "MemoireMaster")

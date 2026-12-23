@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """One-shot migration: assets/data/resume.json (+ overlays + overrides)
-→ dsl/resume.grosjean skeleton.
+→ dsl/grosjeanbaptiste.resume skeleton.
 
 The output is intentionally not idempotent-diff-clean; the goal is a
 fast bootstrap that you then hand-review for idiomatic ordering and
@@ -17,7 +17,7 @@ from pathlib import Path
 
 _HERE = Path(__file__).resolve().parent
 DATA = _HERE.parent / "assets" / "data"
-DEFAULT_OUT = _HERE / "resume.grosjean"
+DEFAULT_OUT = _HERE / "grosjeanbaptiste.resume"
 LANGS = ("fr", "nl", "es", "de", "zh")
 
 

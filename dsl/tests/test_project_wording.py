@@ -61,8 +61,8 @@ def test_a_project_worded_in_one_language_only_has_no_overlay():
 
 
 def test_every_type_of_the_cv_is_translated_into_french():
-    projects = i18n_overlays.emit_for_lang(parse_file(DSL_DIR / "resume.grosjean"), "fr")["projects"]
-    english = jsonresume.emit(parse_file(DSL_DIR / "resume.grosjean"))["projects"]
+    projects = i18n_overlays.emit_for_lang(parse_file(DSL_DIR / "grosjeanbaptiste.resume"), "fr")["projects"]
+    english = jsonresume.emit(parse_file(DSL_DIR / "grosjeanbaptiste.resume"))["projects"]
     # A type that reads the same in French (API, CLI, Framework) needs no entry.
     same = {"API", "CLI", "Framework"}
     untranslated = [
@@ -74,8 +74,8 @@ def test_every_type_of_the_cv_is_translated_into_french():
 
 
 def test_every_role_of_the_cv_is_translated_into_french():
-    projects = i18n_overlays.emit_for_lang(parse_file(DSL_DIR / "resume.grosjean"), "fr")["projects"]
-    english = jsonresume.emit(parse_file(DSL_DIR / "resume.grosjean"))["projects"]
+    projects = i18n_overlays.emit_for_lang(parse_file(DSL_DIR / "grosjeanbaptiste.resume"), "fr")["projects"]
+    english = jsonresume.emit(parse_file(DSL_DIR / "grosjeanbaptiste.resume"))["projects"]
     untranslated = [
         e["name"]
         for e, o in zip(english, projects + [None] * len(english))

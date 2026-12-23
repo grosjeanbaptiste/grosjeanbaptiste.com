@@ -60,7 +60,7 @@ JSON_RESUME_SECTIONS = {
 
 
 def test_the_json_resume_file_holds_json_resume_sections_only():
-    resume = jsonresume.emit(parse_file(DSL_DIR / "resume.grosjean"))
+    resume = jsonresume.emit(parse_file(DSL_DIR / "grosjeanbaptiste.resume"))
     assert set(resume) <= JSON_RESUME_SECTIONS
 
 
@@ -110,10 +110,10 @@ def test_an_unknown_course_is_refused():
 
 
 def test_no_project_of_the_cv_is_a_course_unit():
-    resume = jsonresume.emit(parse_file(DSL_DIR / "resume.grosjean"))
+    resume = jsonresume.emit(parse_file(DSL_DIR / "grosjeanbaptiste.resume"))
     assert [p["name"] for p in resume["projects"] if p.get("type") == "Course unit"] == []
 
 
 def test_the_cv_carries_its_fifty_course_units_as_courses():
-    extras = site_extras.emit(parse_file(DSL_DIR / "resume.grosjean"))
+    extras = site_extras.emit(parse_file(DSL_DIR / "grosjeanbaptiste.resume"))
     assert len(extras["courses"]) == 50

@@ -59,17 +59,19 @@ const under = (g, group) => [
   })),
 ];
 
-// The roles of one employer stand together, in one block of rows that nothing
-// else crosses, so that an outline can hold them all: a lane's units are its
-// entries, except that the experiences of one employer make a single unit,
-// their groups packed inside it. `members` is set on such a unit.
+// The roles of an employer that held several stand together, in one block of
+// rows that nothing else crosses, so that an outline can hold them all: a
+// lane's units are its entries, except that the experiences of one multi-role
+// employer make a single unit, their groups packed inside it. `members` is set
+// on such a unit. A single-role employer stays a plain entry — no double frame
+// when it carried projects, and no box around a lone bar when it did not.
 const EMPLOYER_KIND = 'work';
 function employerUnits(measuredGroups) {
   const work = (g) => g.head.kind === EMPLOYER_KIND;
   const roles = (name) => measuredGroups.filter((g) => work(g) && g.head.name === name);
   const done = new Set();
   return measuredGroups.flatMap((g) => {
-    if (!work(g)) return [g];
+    if (!work(g) || roles(g.head.name).length < 2) return [g];
     if (done.has(g.head.name)) return [];
     done.add(g.head.name);
     const members = roles(g.head.name);

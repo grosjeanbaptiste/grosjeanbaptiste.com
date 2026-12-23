@@ -1,4 +1,4 @@
-"""Compile hide/display overrides declared inline in .grosjean into
+"""Compile hide/display overrides declared inline in .resume into
 the sidecar ``assets/data/site-overrides.json`` consumed by the
 existing Node pipeline.
 """
@@ -52,7 +52,7 @@ def _resolve_display_target(entries, key: str) -> str | None:
 
 def emit(resume: Resume) -> dict[str, Any]:
     payload: dict[str, Any] = {
-        "_note": "Generated from resume.grosjean by dsl/compile.py. Do not hand-edit.",
+        "_note": "Generated from grosjeanbaptiste.resume by dsl/compile.py. Do not hand-edit.",
         "hideOnHtml": {},
         "hideOnPdf": {},
         "displayOverrides": {},

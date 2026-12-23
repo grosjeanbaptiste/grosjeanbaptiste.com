@@ -1,6 +1,6 @@
 // Guard for .github/workflows/dsl.yml.
 //
-// That workflow's real job is the sync gate: recompile dsl/resume.grosjean and
+// That workflow's real job is the sync gate: recompile dsl/grosjeanbaptiste.resume and
 // fail if the committed assets/data artifacts differ. It is the only thing
 // standing between the repo and a silent revert, because resume.json and the
 // i18n overlays are generated output that is committed.

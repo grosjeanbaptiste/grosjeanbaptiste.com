@@ -18,7 +18,7 @@ RACES = {
 
 
 def events() -> dict:
-    resume = parse_file(DSL_DIR / "resume.grosjean")
+    resume = parse_file(DSL_DIR / "grosjeanbaptiste.resume")
     return {e.key: e for e in resume.competitions}
 
 

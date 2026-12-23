@@ -94,7 +94,7 @@ test('the experiences of one employer stand side by side in one solid outline', 
     1,
   );
   const employers = groups.filter((g) => g.employer === true);
-  assert.equal(employers.length, 2, 'every employer is outlined, one role or several');
+  assert.equal(employers.length, 1, 'only an employer with several roles gets an employer outline');
   const [a, b] = groups.filter((g) => g.employer === 'Acme');
   assert.ok(b.x0 >= a.x1 - 1e-6 || a.x0 >= b.x1 - 1e-6);
   assert.ok(employers[0].x0 <= Math.min(a.x0, b.x0) && employers[0].x1 >= Math.max(a.x1, b.x1));

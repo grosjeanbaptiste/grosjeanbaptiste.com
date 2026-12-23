@@ -1,4 +1,4 @@
-"""Semantic validation of a parsed .grosjean :class:`nodes.Resume`.
+"""Semantic validation of a parsed .resume :class:`nodes.Resume`.
 
 Each :func:`validate` returns a list of :class:`ValidationError`. The
 list is empty when the tree is semantically consistent.

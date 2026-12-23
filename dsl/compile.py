@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""End-to-end compiler for the .grosjean resume DSL.
+"""End-to-end compiler for the .resume DSL.
 
 Usage:
-    python compile.py [SOURCE=resume.grosjean] [--out=../assets/data]
+    python compile.py [SOURCE=grosjeanbaptiste.resume] [--out=../assets/data]
 
 Reads SOURCE, parses to an AST, runs semantic validation, then writes
 four artifacts under the output directory:
@@ -42,7 +42,7 @@ def _write_json(path: Path, data) -> bool:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("source", nargs="?", default=str(_HERE / "resume.grosjean"))
+    ap.add_argument("source", nargs="?", default=str(_HERE / "grosjeanbaptiste.resume"))
     ap.add_argument("--out", default=str(_HERE.parent / "assets" / "data"))
     args = ap.parse_args()
 

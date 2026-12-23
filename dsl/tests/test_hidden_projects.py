@@ -52,7 +52,7 @@ def test_the_side_projects_of_the_cv_are_shown_everywhere():
     # Baba, KAG, LL and Actrack were hidden while they belonged to no
     # experience; the author files them under Acteble and shows them, as
     # Actindexer, Polytech and ActConverge.
-    payload = site_overrides.emit(parse_file(DSL_DIR / "resume.grosjean"))
+    payload = site_overrides.emit(parse_file(DSL_DIR / "grosjeanbaptiste.resume"))
     side = {"Baba", "KAG", "LL", "Actrack", "Actindexer", "Polytech", "ActConverge"}
     for target in ("hideOnHtml", "hideOnPdf"):
         assert not side & set(payload.get(target, {}).get("projects", []))

@@ -43,6 +43,14 @@ test('the toolbar stays on screen while a zoomed page grows the frame', () => {
   assert.match(css, /\.pdf-toolbar \{[^}]*position: sticky/);
 });
 
+test('on a phone the toolbar scrolls away and each choice row scrolls sideways', () => {
+  const css = fs.readFileSync('css/pdf-reader.css', 'utf8');
+  const phone = css.match(/@media \(max-width: 51\.25em\) \{[\s\S]*?\n\}/)?.[0] || '';
+  assert.match(phone, /\.pdf-toolbar \{[^}]*position: static/);
+  assert.match(phone, /\.pdf-choice \{[^}]*flex-wrap: nowrap/);
+  assert.match(phone, /\.pdf-choice \{[^}]*overflow-x: auto/);
+});
+
 test('the reader maps the vertical wheel to its sideways scroll, in both readers', () => {
   for (const file of ['js/xslt-pdf-parts.js', 'react/src/infrastructure/pdfjs-renderer.ts']) {
     const src = fs.readFileSync(path.join(__dirname, '..', '..', file), 'utf8');

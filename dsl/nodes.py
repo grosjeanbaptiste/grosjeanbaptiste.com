@@ -1,4 +1,4 @@
-"""AST for the .grosjean resume DSL.
+"""AST for the .resume DSL.
 
 Every node is a frozen dataclass. Immutability keeps compilers simple
 (no mutation-based rewrites) and hashable, so intermediate results can
