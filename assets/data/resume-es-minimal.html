@@ -303,30 +303,36 @@
             /* The verso: the timeline, then the references, on a last sheet
                turned to landscape as in the PDF — the timeline needs the
                width. The script below sets the two there; the references run
-               in four columns, as \begin{multicols}{4} sets them. */
-            #print-verso { break-before: page; page: verso; font-size: 7pt; line-height: 1.15; }
-            #print-verso .refs { columns: 4; column-gap: 0.6cm; }
-            #print-verso h2 { column-span: all; margin: 6pt 0 3pt; }
-            #print-verso .row { margin-bottom: 3pt; }
-            #print-verso .ref-author { margin: 0 0 1pt; }
-            #print-verso blockquote { margin: 0 0 3pt; padding-left: 4pt; }
+               in four columns, as \begin{multicols}{4} sets them. Sizing both
+               directly on #timeline and .refs (not only inside #print-verso)
+               keeps the pre- and post-beforeprint page counts equal so Chrome
+               never leaves trailing blank portrait sheets after the verso. */
+            #print-verso, .refs { break-before: page; page: verso; font-size: 7pt; line-height: 1.15; }
+            #print-verso .refs { break-before: auto; page: auto; }
+            .refs { columns: 4; column-gap: 0.6cm; }
+            #print-verso h2, .refs h2 { column-span: all; margin: 6pt 0 3pt; }
+            #print-verso .row, .refs .row { margin-bottom: 3pt; }
+            #print-verso .ref-author, .refs .ref-author { margin: 0 0 1pt; }
+            #print-verso blockquote, .refs blockquote { margin: 0 0 3pt; padding-left: 4pt; }
             /* One sheet, so the timeline is set as tightly as the classic
                theme prints it. !important: the zoom writes the width inline. */
-            #print-verso .tl-scroll { padding: 0; }
-            #print-verso .tl-zoom, #print-verso .tl-search-open,
-            #print-verso a[data-timeline-pdf] { display: none; }
-            #print-verso .tl-grid { --row-height: 8pt; --lane-label: 2.2cm; gap: 3pt; }
-            #print-verso .tl-years { height: 8pt; font-size: 6pt; }
-            #print-verso .tl-legend { margin: 2pt 0 0; font-size: 6pt; }
-            #print-verso .tl-lane-label {
+            #timeline .tl-scroll { padding: 0; }
+            #timeline .tl-zoom, #timeline .tl-search-open,
+            a[data-timeline-pdf] { display: none; }
+            #timeline .tl-grid { --row-height: 8pt; --lane-label: 2.2cm; gap: 3pt; }
+            #timeline .tl-years { height: 8pt; font-size: 6pt; }
+            #timeline .tl-legend { margin: 2pt 0 0; font-size: 6pt; }
+            #timeline .tl-lane-label {
               position: static; padding: 0 4pt 0 0; background: none; font-size: 6.5pt;
             }
-            #print-verso .tl-bar {
+            #timeline .tl-bar {
               height: calc(var(--row-height) - 2pt); padding-inline: 2pt;
               font-size: 6pt; outline: none; transform: none;
             }
             /* Nothing follows the verso, not even the page's own foot: its
-               padding alone would be given a sheet to itself. */
+               padding or footer note alone would force a portrait sheet after
+               the landscape verso (both before and after beforeprint). */
+            .stylesheet-note { display: none; }
             body { padding-bottom: 0; margin-bottom: 0; }
           }
           /* A4, as every version of the CV; the verso on its side. */
